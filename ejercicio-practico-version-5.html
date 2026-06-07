@@ -1,0 +1,2590 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Introducción a Python 3 y al marco web Flask a través de ejemplos">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/es-python-flask-sept-2020/ejercicio-practico-version-5.html">
+      
+      
+        <link rel="prev" href="uso-de-orm-sqlalchemy.html">
+      
+      
+        <link rel="next" href="funciones-de-internet.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>20. Ejercicio práctico: version 5 - Introducción a Python 3 y al marco web Flask a través de ejemplos</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Introducción a Python 3 y al marco web Flask a través de ejemplos";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#20-ejercicio-practico-version-5" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Introducción a Python 3 y al marco web Flask a través de ejemplos" class="md-header__button md-logo" aria-label="Introducción a Python 3 y al marco web Flask a través de ejemplos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Introducción a Python 3 y al marco web Flask a través de ejemplos
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              20. Ejercicio práctico: version 5
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/es-python-flask-sept-2020" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Introducción a Python 3 y al marco web Flask a través de ejemplos" class="md-nav__button md-logo" aria-label="Introducción a Python 3 y al marco web Flask a través de ejemplos" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Introducción a Python 3 y al marco web Flask a través de ejemplos
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/es-python-flask-sept-2020" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bienvenidos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="prologo.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Prólogo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="configuracion-de-un-entorno-de-trabajo.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Configuración de un entorno de trabajo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="fundamentos-de-python.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Fundamentos de Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="las-cadenas-de-caracteres.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Las cadenas de caracteres
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="las-excepciones.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Las excepciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="las-funciones.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Las funciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="los-archivos-de-texto.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Los archivos de texto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-de-aplicacion---version-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Ejercicio de aplicación – version 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="las-importaciones.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Las importaciones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Ejercicio práctico: version 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-3.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Ejercicio práctico: version 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="las-clases-y-los-objetos.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Las clases y los objetos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="las-clases-genericas-baseentity-y-myexception.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Las clases genéricas [BaseEntity] y [MyException]
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="arquitectura-por-capas-y-programacion-por-interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Arquitectura por capas y programación por interfaces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico---version-4.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. Ejercicio práctico - version 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="uso-de-sgbd-mysql.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. Uso de SGBD MySQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="uso-de-sgbd-postgresql.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. Uso de SGBD PostgreSQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="escribir-codigo-independiente-de-sgbd.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    18. Escribir código independiente de SGBD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="uso-de-orm-sqlalchemy.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19. Uso de ORM SQLALCHEMY
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20. Ejercicio práctico: version 5
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="ejercicio-practico-version-5.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    20. Ejercicio práctico: version 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#201-aplicacion-1-inicializacion-de-la-base-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.1. Aplicación 1: inicialización de la base de datos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="20.1. Aplicación 1: inicialización de la base de datos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2011-el-archivo-admindatajson" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.1.1. El archivo [admindata.json]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2012-creacion-de-las-bases-de-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.1.2. Creación de las bases de datos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2013-las-entidades-mapeadas-por-sqlalchemy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.1.3. Las entidades mapeadas por [sqlalchemy]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2014-el-archivo-de-configuracion-de-sqlalchemy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.1.4. El archivo de configuración de [sqlalchemy]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2015-la-capa-dao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.1.5. La capa [dao]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2016-configuracion-de-la-aplicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.1.6. Configuración de la aplicación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2017-el-script-main-de-la-aplicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.1.7. El script [main] de la aplicación
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#202-aplicacion-2-calculo-del-impuesto-en-modo-batch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.2. Aplicación 2: cálculo del impuesto en modo batch
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="20.2. Aplicación 2: cálculo del impuesto en modo batch">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2021-arquitectura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.2.1. Arquitectura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2022-configuracion-de-la-aplicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.2.2. Configuración de la aplicación
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2023-la-capa-dao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.2.3. La capa [dao]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2024-prueba-de-la-capa-dao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.2.4. Prueba de la capa [dao]
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2025-el-script-principal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.2.5. El script principal
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#203-aplicacion-3-calculo-del-impuesto-en-modo-interactivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20.3. Aplicación 3: cálculo del impuesto en modo interactivo
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="funciones-de-internet.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    21. Funciones de Internet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="servicios-web-con-el-framework-flask.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    22. Servicios web con el framework Flask
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-6.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    23. Ejercicio práctico: version 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-7.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    24. Ejercicio práctico: version 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="-ejercicio-practico-version-8.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    25.  Ejercicio práctico: version 8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="del-diccionario-a-xml-y-viceversa.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26. Del diccionario a XML y viceversa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-9.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    27. Ejercicio práctico: version 9
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-10.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    28. Ejercicio práctico: version 10
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-de-aplicacion-version-11.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    29. Ejercicio de aplicación: version 11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-12.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30. Ejercicio práctico: version 12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="clients-web-para-los-servicios-json-y-xml-de-version-12.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    31. Clients web para los servicios jSON y XML de version 12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="el-modo-html-de-version-12.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    32. El modo HTML de version 12
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-13.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    33. Ejercicio práctico: version 13
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-de-aplicacion-version-14.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    34. Ejercicio de aplicación: version 14
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    35. Ejercicio de aplicación: version 15
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-de-aplicacion-version-16.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    36. Ejercicio de aplicación: version 16
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-practico-version-17.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    37. Ejercicio práctico: version 17
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="ejercicio-de-aplicacion-version-18-.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    38. Ejercicio de aplicación: version 18 
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="conclusion.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    39. Conclusión
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p><span id="toc48549090" name="toc48549090" class="odt-bookmark-anchor"></span>
+<span id="exercicedapplication-copie-1" name="exercicedapplication-copie-1" class="odt-bookmark-anchor"></span></p>
+<h1 id="20-ejercicio-practico-version-5">20. <span style="color: #365f91">Ejercicio práctico: version 5</span></h1>
+<p><img src="images/100000000000016E0000029AE558FCD0.png" width="144" height="262" style="width:3.812cm;height:6.936cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016E0000029AE558FCD0.png" /></p>
+<p>Vamos a desarrollar tres aplicaciones:</p>
+<ul>
+<li>la aplicación 1 inicializará la base de datos que sustituirá al archivo <strong>[admindata.json]</strong> de version 4;</li>
+<li>la aplicación 2 realizará el cálculo de los impuestos en modo batch;</li>
+<li>la aplicación 3 realizará el cálculo de los impuestos en modo interactivo;
+<span id="toc48549091" name="toc48549091" class="odt-bookmark-anchor"></span></li>
+</ul>
+<h2 id="201-aplicacion-1-inicializacion-de-la-base-de-datos">20.1. <span style="color: #4f81bd">Aplicación 1: inicialización de la base de datos</span></h2>
+<p>La aplicación 1 tendrá la siguiente arquitectura:</p>
+<p><img src="images/1000000000000474000002D64D661730.png" width="497" height="316" style="width:13.139cm;height:8.368cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000474000002D64D661730.png" /></p>
+<p>Se trata de una evolución de la arquitectura de version 4 (apartado <a href="ejercicio-de-aplicacion---version-1.html#exercicedapplication-"><u><span style="color: #0563c1">|Version</span></u></a> 4|): los datos fiscales se encontrarán en una base de datos en lugar de estar en un archivo jSON. La capa <strong>[dao]</strong> se actualizará para implementar este cambio.</p>
+<p><span id="toc48549092" name="toc48549092" class="odt-bookmark-anchor"></span></p>
+<h3 id="2011-el-archivo-admindatajson">20.1.1. <span style="color: #4f81bd"><strong>El archivo</strong> [admindata.json]</span></h3>
+<p><img src="images/100000000000017B00000129792FF6BF.png" width="166" height="130" style="width:4.382cm;height:3.433cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017B00000129792FF6BF.png" /></p>
+<p>El archivo <strong>[admindata.json]</strong> es el mismo que en el version 4:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">{</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;limites&quot;</span>: <span style="font-weight:bold">[9964, 27519, 73779, 156244, 0]</span>,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;coeffr&quot;</span>: <span style="font-weight:bold">[0, 0.14, 0.3, 0.41, 0.45]</span>,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;coeffn&quot;</span>: <span style="font-weight:bold">[0, 1394.96, 5798, 13913.69, 20163.45]</span>,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;plafond_qf_demi_part&quot;</span>: 1551,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;plafond_revenus_celibataire_pour_reduction&quot;</span>: 21037,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;plafond_revenus_couple_pour_reduction&quot;</span>: 42074,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;valeur_reduc_demi_part&quot;</span>: 3797,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;plafond_decote_celibataire&quot;</span>: 1196,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;plafond_decote_couple&quot;</span>: 1970,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;plafond_impot_couple_pour_decote&quot;</span>: 2627,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;plafond_impot_celibataire_pour_decote&quot;</span>: 1595,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;abattement_dixpourcent_max&quot;</span>: 12502,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#2e75b6">&quot;abattement_dixpourcent_min&quot;</span>: 437</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
+</code></pre></div>
+
+<p>Vamos a utilizar como columnas de la base de datos las claves de este diccionario.</p>
+<p><span id="toc48549093" name="toc48549093" class="odt-bookmark-anchor"></span></p>
+<h3 id="2012-creacion-de-las-bases-de-datos">20.1.2. <span style="color: #4f81bd">Creación de las bases de datos</span></h3>
+<p>Tal y como se ha mostrado en el apartado <a href="uso-de-sgbd-mysql.html#creationdunebase"><u><span style="color: #0563c1">|creación de una base de datos</span></u></a> MySQL|, creamos una base de datos MySQL denominada <strong>[dbimpots-2019],</strong> propiedad del usuario <strong>[admimpots]</strong> con contraseña <strong>[mdpimpots]</strong>. En <strong>[phpMyAdmin]</strong> esto da como resultado lo siguiente:</p>
+<p><img src="images/100000000000059B000001889F0F7712.png" width="627" height="171" style="width:16.581cm;height:4.53cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000059B000001889F0F7712.png" /></p>
+<p>Del mismo modo, tal y como se ha mostrado en el apartado <a href="uso-de-sgbd-postgresql.html#administrerpostgresqlavec"><u><span style="color: #0563c1">|creación de una base de datos</span></u></a> PostgreSQL|, creamos una base de datos PostgreSQL denominada <strong>[dbimpots-2019],</strong> propiedad del usuario <strong>[admimpots]</strong> con la contraseña <strong>[mdpimpots]</strong>. En <strong>[pgAdmin]</strong> esto da como resultado lo siguiente:</p>
+<p><img src="images/10000000000005540000021DD77E89EE.png" width="596" height="236" style="width:15.76cm;height:6.251cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005540000021DD77E89EE.png" /></p>
+<p>Las bases de datos se han creado, pero por el momento no tienen ninguna tabla. Estas serán creadas por ORM <strong>[sqlalchemy]</strong>.</p>
+<p><span id="toc48549094" name="toc48549094" class="odt-bookmark-anchor"></span></p>
+<h3 id="2013-las-entidades-mapeadas-por-sqlalchemy">20.1.3. <span style="color: #4f81bd"><strong>Las entidades mapeadas por</strong> [sqlalchemy]</span></h3>
+<p>Vamos a crear dos tablas para encapsular los datos de <strong>[admindata.json]</strong>:</p>
+<p>Definida por <strong>[sqlalchemy],</strong> la tabla <strong>[tbtranches]</strong> recopilará los datos de las tablas <strong>[limites, coeffr, coeffn]</strong> del diccionario <strong>[admindata.json]</strong>:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># la tabla de tramos impositivos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    tranches_table = Table(</span><span style="color:#a31515">&quot;tbtranches&quot;</span><span style="color:#000000">, metadata,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                           Column(</span><span style="color:#a31515">&#x27;id&#x27;</span><span style="color:#000000">, Integer, primary_key=</span><span style="color:#0000ff">True</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                           Column(</span><span style="color:#a31515">&#x27;limite&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                           Column(</span><span style="color:#a31515">&#x27;coeffr&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                           Column(</span><span style="color:#a31515">&#x27;coeffn&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                           )</span></span>
+</code></pre></div>
+
+<p>Definida por <strong>[sqlalchemy],</strong> la tabla <strong>[tbconstantes]</strong> recopilará las constantes del diccionario <strong>[admindata.json]</strong>:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># la tabla de constantes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    constantes_table = Table(</span><span style="color:#a31515">&quot;tbconstantes&quot;</span><span style="color:#000000">, metadata,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;id&#x27;</span><span style="color:#000000">, Integer, primary_key=</span><span style="color:#0000ff">True</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_qf_demi_part&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_revenus_celibataire_pour_reduction&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_revenus_couple_pour_reduction&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;valeur_reduc_demi_part&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_decote_celibataire&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_decote_couple&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_impot_celibataire_pour_decote&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_impot_couple_pour_decote&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;abattement_dixpourcent_max&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;abattement_dixpourcent_min&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             )</span></span>
+</code></pre></div>
+
+<p>Las entidades que se asignarán a estas dos tablas serán las siguientes:</p>
+<p><img src="images/100000000000013F0000014DF6407E52.png" width="139" height="145" style="width:3.679cm;height:3.84cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013F0000014DF6407E52.png" /></p>
+<p>La entidad <strong>[Constantes]</strong> encapsula las constantes del diccionario <strong>[admindata.json]</strong>:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> <span style="color:#6f008a">BaseEntity</span> <span style="color:#0000ff">import</span> BaseEntity</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># clase de contenedor de datos de la administración fiscal</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> <span style="color:#2b91af">Constantes</span>(BaseEntity):</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # claves excluidas del estado de la clase</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    excluded_keys = <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;_sa_instance_state&quot;</span><span style="font-weight:bold">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # llaves autorizadas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    @<span style="color:#2b91af">staticmethod</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> get_allowed_keys() -&gt; <span style="color:#2b91af">list</span>:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;id&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;plafond_qf_demi_part&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;plafond_revenus_celibataire_pour_reduction&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;plafond_revenus_couple_pour_reduction&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;valeur_reduc_demi_part&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;plafond_decote_celibataire&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;plafond_decote_couple&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;plafond_decote_couple&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;plafond_impot_celibataire_pour_decote&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;plafond_impot_couple_pour_decote&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;abattement_dixpourcent_max&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                </span><span style="font-weight:bold;color:#a31515">&quot;abattement_dixpourcent_min&quot;</span><span style="font-weight:bold">]</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>línea 5: la clase <strong>[Constantes]</strong> extiende la clase <strong>[BaseEntity]</strong>;</li>
+<li>línea 7: mediante la asignación <strong>[sqlalchemy]</strong>, la clase <strong>[Constante]</strong> recibirá la propiedad <strong>[_sa_instance_state]</strong>. La excluimos del diccionario <strong>[asdict]</strong> de la entidad;</li>
+<li>líneas 11-23: las propiedades de la entidad. Hemos retomado los nombres utilizados en el diccionario <strong>[admindata.json]</strong> para facilitar la escritura del código;</li>
+</ul>
+<p>La entidad <strong>[Tranche]</strong> encapsula una línea de las tres tablas <strong>[limites, coeffr, coeffn]</strong> del diccionario <strong>[admindata.json]</strong>:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> <span style="color:#6f008a">BaseEntity</span> <span style="color:#0000ff">import</span> BaseEntity</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># clase de contenedor de datos de la administración fiscal</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> <span style="color:#2b91af">Tranche</span>(BaseEntity):</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # claves excluidas del estado de la clase</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    excluded_keys = <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;_sa_instance_state&quot;</span><span style="font-weight:bold">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # llaves autorizadas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    @<span style="color:#2b91af">staticmethod</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> get_allowed_keys() -&gt; <span style="color:#2b91af">list</span>:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;id&quot;</span><span style="font-weight:bold">, </span><span style="font-weight:bold;color:#a31515">&quot;limite&quot;</span><span style="font-weight:bold">, </span><span style="font-weight:bold;color:#a31515">&quot;coeffr&quot;</span><span style="font-weight:bold">, </span><span style="font-weight:bold;color:#a31515">&quot;coeffn&quot;</span><span style="font-weight:bold">]</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>línea 5: la clase <strong>[Tranche]</strong> extiende la clase <strong>[BaseEntity]</strong>;</li>
+<li>línea 7: se excluye de las propiedades del diccionario <strong>[asdict]</strong> de la entidad la propiedad <strong>[_sa_instance_state]</strong> añadida por <strong>[sqlalchemy]</strong>;</li>
+<li>líneas 10-12: las propiedades de la clase;</li>
+</ul>
+<p>La correspondencia entre las entidades <strong>[Constantes, Tranche]</strong> y las tablas <strong>[constantes, tranches]</strong> será la siguiente:</p>
+<p><img src="images/10000000000001AB000002060FD6F2A5.png" width="167" height="203" style="width:4.429cm;height:5.375cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001AB000002060FD6F2A5.png" /></p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># la tabla de constantes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    constantes_table = Table(</span><span style="color:#a31515">&quot;tbconstantes&quot;</span><span style="color:#000000">, metadata,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;id&#x27;</span><span style="color:#000000">, Integer, primary_key=</span><span style="color:#0000ff">True</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_qf_demi_part&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_revenus_celibataire_pour_reduction&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_revenus_couple_pour_reduction&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;valeur_reduc_demi_part&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_decote_celibataire&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_decote_couple&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_impot_celibataire_pour_decote&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;plafond_impot_couple_pour_decote&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;abattement_dixpourcent_max&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             Column(</span><span style="color:#a31515">&#x27;abattement_dixpourcent_min&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             )</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># la tabla de tramos impositivos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    tranches_table = Table(</span><span style="color:#a31515">&quot;tbtranches&quot;</span><span style="color:#000000">, metadata,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                           Column(</span><span style="color:#a31515">&#x27;id&#x27;</span><span style="color:#000000">, Integer, primary_key=</span><span style="color:#0000ff">True</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                           Column(</span><span style="color:#a31515">&#x27;limite&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                           Column(</span><span style="color:#a31515">&#x27;coeffr&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">),</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                           Column(</span><span style="color:#a31515">&#x27;coeffn&#x27;</span><span style="color:#000000">, Float, nullable=</span><span style="color:#0000ff">False</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                           )</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># asignaciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Tranche</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> Tranche</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    mapper(Tranche, tranches_table)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Constantes</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> Constantes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    mapper(Constantes, constantes_table)</span></span>
+</code></pre></div>
+
+<ul>
+<li>Las asignaciones se realizan en las líneas 24-29. Se ha omitido establecer las correspondencias entre las propiedades de las entidades asignadas y las tablas de la base de datos. Esto es posible cuando los nombres de las columnas de las tablas son los mismos que los de las propiedades a las que deben asociarse. Por este motivo, hemos incluido en las tablas los nombres de las propiedades de las entidades asignadas. Esto facilita la escritura del código y su comprensión;
+<span id="refheadingtoc822323439697744" name="refheadingtoc822323439697744" class="odt-bookmark-anchor"></span>
+<span id="toc48549095" name="toc48549095" class="odt-bookmark-anchor"></span>
+<span id="lefichierde" name="lefichierde" class="odt-bookmark-anchor"></span></li>
+</ul>
+<h3 id="2014-el-archivo-de-configuracion-de-sqlalchemy">20.1.4. <span style="color: #4f81bd"><strong>El archivo de configuración de</strong> [sqlalchemy]</span></h3>
+<p><img src="images/10000000000001AB000002060FD6F2A5.png" width="167" height="203" style="width:4.429cm;height:5.375cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001AB000002060FD6F2A5.png" /></p>
+<p>Acabamos de detallar una parte de la configuración de <strong>[sqlalchemy]</strong>. El archivo <strong>[config_database]</strong> en su totalidad es el siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(<span style="color:#808080">config</span>: <span style="color:#2b91af">dict</span>) -&gt; <span style="color:#2b91af">dict</span>:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # configuración de sqlalchemy</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">sqlalchemy</span> <span style="color:#0000ff">import</span> create_engine, Table, Column, Integer, MetaData, Float</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">sqlalchemy</span>.<span style="color:#6f008a">orm</span> <span style="color:#0000ff">import</span> mapper, sessionmaker</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # cadenas de conexión a las bases de datos utilizadas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    connection_strings = {</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;mysql&#x27;: &quot;mysql+mysqlconnector://admimpots:mdpimpots@localhost/dbimpots-2019&quot;,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        &#x27;pgres&#x27;: &quot;postgresql+psycopg2://admimpots:mdpimpots@localhost/dbimpots-2019&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # cadena de conexión a la base de datos utilizada</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    engine = create_engine(connection_strings<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#808080">config</span><span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;sgbd&#x27;</span><span style="font-weight:bold">]</span>])</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # metadatos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    metadata = MetaData()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # la tabla de constantes</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    constantes_table = Table(<span style="color:#a31515">&quot;tbconstantes&quot;</span>, metadata,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;id&#x27;</span>, Integer, primary_key=<span style="color:#0000ff">True</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;plafond_qf_demi_part&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;plafond_revenus_celibataire_pour_reduction&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;plafond_revenus_couple_pour_reduction&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;valeur_reduc_demi_part&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;plafond_decote_celibataire&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;plafond_decote_couple&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;plafond_impot_celibataire_pour_decote&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;plafond_impot_couple_pour_decote&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;abattement_dixpourcent_max&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             Column(<span style="color:#a31515">&#x27;abattement_dixpourcent_min&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                             )</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # la tabla de tramos impositivos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    tranches_table = Table(<span style="color:#a31515">&quot;tbtranches&quot;</span>, metadata,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                           Column(<span style="color:#a31515">&#x27;id&#x27;</span>, Integer, primary_key=<span style="color:#0000ff">True</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                           Column(<span style="color:#a31515">&#x27;limite&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                           Column(<span style="color:#a31515">&#x27;coeffr&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>),</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                           Column(<span style="color:#a31515">&#x27;coeffn&#x27;</span>, Float, nullable=<span style="color:#0000ff">False</span>)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                           )</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # asignaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">Tranche</span> <span style="color:#0000ff">import</span> Tranche</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    mapper(Tranche, tranches_table)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">Constantes</span> <span style="color:#0000ff">import</span> Constantes</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    mapper(Constantes, constantes_table)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # la sesión de la fábrica</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    session_factory = sessionmaker()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    session_factory.configure(bind=engine)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # una sesión</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    session = session_factory()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # registramos cierta información</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#808080">config</span><span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;database&#x27;</span><span style="font-weight:bold">]</span> = {<span style="color:#a31515">&quot;engine&quot;</span>: engine, <span style="color:#a31515">&quot;metadata&quot;</span>: metadata, <span style="color:#a31515">&quot;tranches_table&quot;</span>: tranches_table,</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                          <span style="color:#a31515">&quot;constantes_table&quot;</span>: constantes_table, <span style="color:#a31515">&quot;session&quot;</span>: session}</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # resultado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#808080">config</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>línea 1: la función <strong>[configure]</strong> recibe como parámetro un diccionario cuya clave <strong>[sgbd]</strong> le indica qué SGBD debe utilizar: MySQL (mysql) o PostgreSQL (pgres);</li>
+<li>líneas 6-12: se selecciona la base de datos solicitada por la configuración;</li>
+<li>líneas 14-44: asignaciones de entidades/tablas. Estas asignaciones son sencillas, ya que no existe ningún vínculo entre las tablas <strong>[tranches]</strong> y <strong>[constantes]</strong>. Son independientes. Por lo tanto, no hay que gestionar ninguna clave externa de una sobre la otra;</li>
+<li>líneas 46-51: se crea la sesión de trabajo <strong>[session]</strong> de la aplicación;</li>
+<li>líneas 53-58: la información útil se introduce en el diccionario de configuración y este se devuelve;
+<span id="toc48549096" name="toc48549096" class="odt-bookmark-anchor"></span></li>
+</ul>
+<h3 id="2015-la-capa-dao">20.1.5. <span style="color: #4f81bd"><strong>La capa</strong> [dao]</span></h3>
+<p>Volvamos a la arquitectura de la aplicación 1 que hay que construir:</p>
+<p><img src="images/1000000000000474000002D64D661730.png" width="497" height="316" style="width:13.139cm;height:8.368cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000474000002D64D661730.png" /></p>
+<p>La capa <strong>[dao] [1]</strong> debe leer el archivo <strong>[admindata.json] [2]</strong> y transferir su contenido a una de las bases <strong>[3, 4]</strong>;</p>
+<p><img src="images/100000000000022F000001FDE6D0F33E.png" width="244" height="222" style="width:6.459cm;height:5.883cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022F000001FDE6D0F33E.png" /></p>
+<p>La capa <strong>[dao]</strong> presenta la interfaz <strong>[1]</strong> y está implementada por la clase <strong>[2]</strong>.</p>
+<p>La interfaz <strong>[InterfaceDao4TransferAdminData2Database]</strong> es la siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">abc</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">ABC</span><span style="color:#000000">, abstractmethod</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># interfaz InterfaceImpôtsUI</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">InterfaceDao4TransferAdminData2Database</span><span style="color:#000000">(</span><span style="color:#2b91af">ABC</span><span style="color:#000000">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia de datos fiscales a una base de datos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    @abstractmethod</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> transfer_admindata_in_database(</span><span style="color:#808080">self</span><span style="color:#000000">:</span><span style="color:#2b91af">object</span><span style="color:#000000">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">pass</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>líneas 8-10: la interfaz solo presenta un método <strong>[transfer_admindata_in_database]</strong> sin parámetros. Dado que este método necesita parámetros (¿qué archivo?, ¿qué base de datos?), esto significa que estos se pasarán al constructor de las clases que implementan esta interfaz;</li>
+</ul>
+<p>La clase <strong>[DaoTransferAdminDataFromJsonFile2Database]</strong> implementa la interfaz <strong>[InterfaceDao4TransferAdminData2Database]</strong> de la siguiente manera:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">json</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">sqlalchemy</span><span style="color:#000000">.</span><span style="color:#6f008a">exc</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> DatabaseError, IntegrityError, InterfaceError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Constantes</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> Constantes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> ImpôtsError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">InterfaceDao4TransferAdminData2Database</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> InterfaceDao4TransferAdminData2Database</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Tranche</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> Tranche</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">DaoTransferAdminDataFromJsonFile2Database</span><span style="color:#000000">(InterfaceDao4TransferAdminData2Database):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fabricante</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">config</span><span style="color:#000000">: </span><span style="color:#2b91af">dict</span><span style="color:#000000">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.config = </span><span style="color:#808080">config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> transfer_admindata_in_database(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#0000ff">None</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># inicializaciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        session = </span><span style="color:#0000ff">None</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        config = </span><span style="color:#808080">self</span><span style="color:#000000">.config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># obtenemos datos de las autoridades fiscales</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">with</span><span style="color:#000000"> </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;admindataFilename&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;r&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;utf8&quot;</span><span style="color:#000000">) </span><span style="color:#0000ff">as</span><span style="color:#000000"> fd:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># transferir contenidos a un diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                admindata = </span><span style="color:#6f008a">json</span><span style="color:#000000">.load(fd)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># recuperar la configuración de la base de datos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            database = config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;database&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># eliminar las dos tablas de la base de datos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># checkfirst=True: comprueba primero que la tabla existe</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            database</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;tranches_table&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">.drop(database</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;engine&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">, checkfirst=</span><span style="color:#0000ff">True</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            database</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;constantes_table&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">.drop(database</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;engine&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">, checkfirst=</span><span style="color:#0000ff">True</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># recreación de tablas a partir de mapeados</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            database</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;metadata&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">.create_all(database</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;engine&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># la sesión [sqlalchemy] actual</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            session = database</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;session&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># rellenar la tabla de tramos impositivos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            limites = admindata</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;limites&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            coeffr = admindata</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;coeffr&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            coeffn = admindata</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;coeffn&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">for</span><span style="color:#000000"> i </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#2b91af">range</span><span style="color:#000000">(len(limites)):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                session.add(Tranche().fromdict(</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                    {</span><span style="color:#a31515">&quot;limite&quot;</span><span style="color:#000000">: limites</span><span style="font-weight:bold;color:#000000">[i]</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;coeffr&quot;</span><span style="color:#000000">: coeffr</span><span style="font-weight:bold;color:#000000">[i]</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;coeffn&quot;</span><span style="color:#000000">: coeffn</span><span style="font-weight:bold;color:#000000">[i]</span><span style="color:#000000">}))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># rellenar la tabla de constantes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            session.add(Constantes().fromdict({</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;plafond_qf_demi_part&#x27;: admindata[&quot;plafond_qf_demi_part&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;plafond_revenus_celibataire_pour_reduction&#x27;: admindata[&quot;plafond_revenus_celibataire_pour_reduction&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;plafond_revenus_couple_pour_reduction&#x27;: admindata[&quot;plafond_revenus_couple_pour_reduction&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;valeur_reduc_demi_part&#x27;: admindata[&quot;valeur_reduc_demi_part&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;plafond_decote_celibataire&#x27;: admindata[&quot;plafond_decote_celibataire&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;plafond_decote_couple&#x27;: admindata[&quot;plafond_decote_couple&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;plafond_impot_celibataire_pour_decote&#x27;: admindata[&quot;plafond_impot_celibataire_pour_decote&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;plafond_impot_couple_pour_decote&#x27;: admindata[&quot;plafond_impot_couple_pour_decote&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;abattement_dixpourcent_max&#x27;: admindata[&quot;abattement_dixpourcent_max&quot;],</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;abattement_dixpourcent_min&#x27;: admindata[&quot;abattement_dixpourcent_min&quot;]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            }))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># validación de sesión [sqlalchemy]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            session.commit()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">except</span><span style="color:#000000"> (IntegrityError, DatabaseError, InterfaceError) </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># la excepción se relanza de otra forma</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> ImpôtsError(17, </span><span style="color:#a31515">f&quot;{erreur}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># liberamos los recursos de la sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> session:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                session.close()</span></span>
+</code></pre></div>
+
+<ul>
+<li>línea 13: la clase <strong>[DaoTransferAdminDataFromJsonFile2Database]</strong> implementa la interfaz <strong>[InterfaceDao4TransferAdminData2Database]</strong>;</li>
+<li>líneas 15-17: el constructor de la clase recibe como parámetro el diccionario de configuración. Se utilizarán las siguientes claves:<ul>
+<li><strong>[admindataFilename]</strong> (línea 27): el nombre del archivo jSON que contiene los datos de la administración tributaria que se van a transferir a la base de datos;</li>
+<li><strong>[database],</strong> línea 32: la configuración <strong>[sqlalchemy]</strong> de la aplicación;</li>
+</ul>
+</li>
+<li>líneas 34-37: eliminación de las tablas <strong>[constantes]</strong> y <strong>[tranches]</strong> si existen;</li>
+<li>líneas 39-40: recreación de las dos tablas;</li>
+<li>línea 43: se recupera la sesión <strong>[sqlalchemy]</strong> presente en la configuración;</li>
+<li>líneas 45-51: las tablas <strong>[limites, coeffr, coeffn]</strong> del diccionario <strong>[admindata]</strong> se colocan en la sesión. Para ello, se colocan en la sesión instancias de la entidad <strong>[Tranche]</strong>;</li>
+<li>líneas 52-64: se introduce en la sesión una instancia de la entidad <strong>[Constantes]</strong>;</li>
+<li>líneas 66-67: se valida la sesión. Si los datos de la sesión aún no estaban en la base de datos, se introducen en ese momento;</li>
+<li>líneas 68-70: gestión de un posible error;</li>
+<li>líneas 71-74: se cierra la sesión. Esto es posible porque la capa <strong>[dao]</strong> solo se utiliza una vez;
+<span id="toc48549097" name="toc48549097" class="odt-bookmark-anchor"></span></li>
+</ul>
+<h3 id="2016-configuracion-de-la-aplicacion">20.1.6. <span style="color: #4f81bd">Configuración de la aplicación</span></h3>
+<p><img src="images/1000000000000185000002053F5226B4.png" width="169" height="225" style="width:4.48cm;height:5.955cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000185000002053F5226B4.png" /></p>
+<p>La aplicación se configura mediante tres archivos <strong>[1]</strong>:</p>
+<ul>
+<li><strong>[config]</strong> es el archivo de configuración general. Es el que configura la aplicación <strong>[main]</strong>. Para ello, se ayuda de los otros dos archivos:<ul>
+<li><strong>[config_database],</strong> que ya hemos analizado y que configura ORM y <strong>[sqlalchemy]</strong>;</li>
+<li><strong>[config_layers],</strong> que configura las capas de la aplicación;</li>
+</ul>
+</li>
+</ul>
+<p>El archivo <strong>[config]</strong> es el siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(config: dict) -&gt; dict:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># [config] tiene la clave [sgbd]:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># [mysql] para gestionar una base de datos MySQL</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># [pgres] para gestionar una base de datos PostgreSQL</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> os</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># paso 1 ---</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># configurar el Path Python de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ruta absoluta de la carpeta de este script</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    script_dir = os.path.dirname(os.path.abspath(__file__))</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># root_dir (puede que haya que cambiarlo)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    root_dir = </span>&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># rutas de dependencia absolutas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    absolute_dependencies = <span style="font-weight:bold">[</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold"># InterfaceImpôtsDao, InterfaceImpôtsMétier, InterfaceImpôtsUi</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold">&quot;</span><span style="font-weight:bold;color:#000000">{root_dir}</span><span style="font-weight:bold">/impots/v04/interfaces&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold"># AbstractImpôtsDao, ImpôtsConsole, ImpôtsMétier</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold">&quot;</span><span style="font-weight:bold;color:#000000">{root_dir}</span><span style="font-weight:bold">/impots/v04/services&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold"># AdminData, ImpôtsError, TaxPayer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold">&quot;</span><span style="font-weight:bold;color:#000000">{root_dir}</span><span style="font-weight:bold">/impots/v04/entities&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold"># BaseEntity, MyException</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold">&quot;</span><span style="font-weight:bold;color:#000000">{root_dir}</span><span style="font-weight:bold">/classes/02/entities&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold"># archivos locales</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">/../../interfaces&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">/../../services&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">/../../entities&quot;</span><span style="font-weight:bold">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># establecer el syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> myutils <span style="color:#0000ff">import</span> set_syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    set_syspath(absolute_dependencies)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># paso 2 ------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># completar la configuración de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    config.update({</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># rutas absolutas para los archivos de datos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>&quot;admindataFilename&quot;<span style="color:#000000">: </span><span style="color:#0000ff">f</span>&quot;<span style="color:#000000">{script_dir}</span>/../../data/input/admindata.json&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    })</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># etapa 3 ------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># configuración de la base de datos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> config_database</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    config = config_database.configure(config)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># etapa 4 ------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># instanciación de capas de aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> config_layers</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    config = config_layers.configure(config)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se devuelve el config</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> config</span></span>
+</code></pre></div>
+
+<ul>
+<li>líneas 8-36: se compila el Python Path de la aplicación;</li>
+<li>líneas 38-43: se introduce en la configuración la ruta del archivo <strong>[admindata.json]</strong>;</li>
+<li>líneas 45-48: configuración de <strong>[sqlalchemy]</strong>;</li>
+<li>líneas 50-53: instanciación de las capas de la aplicación;</li>
+<li>línea 56: se devuelve la configuración general;</li>
+</ul>
+<p>El archivo <strong>[config_layers]</strong> es el siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(<span style="color:#808080">config</span>: <span style="color:#2b91af">dict</span>) -&gt; <span style="color:#2b91af">dict</span>:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # capa de instanciación [dao]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">DaoTransferAdminDataFromJsonFile2Database</span> <span style="color:#0000ff">import</span> DaoTransferAdminDataFromJsonFile2Database</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#808080">config</span><span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;dao&#x27;</span><span style="font-weight:bold">]</span> = DaoTransferAdminDataFromJsonFile2Database(<span style="color:#808080">config</span>)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # se devuelve el config</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#808080">config</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>líneas 3-4: instanciación de la capa <strong>[dao]</strong>. Hemos visto que el constructor de la clase <strong>[DaoTransferAdminDataFromJsonFile2Database]</strong> esperaba como parámetro el diccionario de la configuración general de la aplicación;</li>
+<li>línea 4: la referencia a la capa <strong>[dao]</strong> se incluye en la configuración;</li>
+<li>línea 7: se devuelve la configuración;
+<span id="toc48549098" name="toc48549098" class="odt-bookmark-anchor"></span></li>
+</ul>
+<h3 id="2017-el-script-main-de-la-aplicacion">20.1.7. <span style="color: #4f81bd"><strong>El script</strong> [main] <strong>de la aplicación</strong></span></h3>
+<p><img src="images/100000000000018E000002054838D98A.png" width="157" height="203" style="width:4.142cm;height:5.38cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018E000002054838D98A.png" /></p>
+<p><img src="images/100000010000032E00000215DF1A35C4.png" width="523" height="342" style="width:13.831cm;height:9.056cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000032E00000215DF1A35C4.png" /></p>
+<p>El script principal <strong>[main]</strong> es el siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># se espera un parámetro mysql o pgres</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">syntaxe = </span><span style="color:#a31515">f&quot;{sys.argv</span><span style="font-weight:bold;color:#a31515">[0]</span><span style="color:#a31515">} mysql / pgres&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">erreur = len(</span><span style="color:#6f008a">sys</span><span style="color:#000000">.argv) != 2</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    sgbd = </span><span style="color:#6f008a">sys</span><span style="color:#000000">.argv</span><span style="font-weight:bold;color:#000000">[1]</span><span style="color:#000000">.lower()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    erreur = sgbd != </span><span style="color:#a31515">&quot;mysql&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">and</span><span style="color:#000000"> sgbd != </span><span style="color:#a31515">&quot;pgres&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;syntaxe : {syntaxe}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure({</span><span style="color:#a31515">&#x27;sgbd&#x27;</span><span style="color:#000000">: sgbd})</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - puede importar</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> ImpôtsError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># recuperar la capa [dao]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">dao = </span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;dao&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># código</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia de datos a la base de datos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    dao.transfer_admindata_in_database()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> ImpôtsError </span><span style="color:#0000ff">as</span><span style="color:#000000"> ex1:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur 1 suivante s&#x27;est produite : {ex1}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> ex2:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur 2 suivante s&#x27;est produite : {ex2}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fin</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">&quot;Terminé...&quot;</span><span style="color:#000000">)</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>líneas 1-10: se espera un parámetro. Se comprueba que esté presente y sea correcto;</li>
+<li>líneas 12-14: se configura la aplicación (general, SQLAlchemy, capas) pasando como parámetro el tipo de SGBD elegido;</li>
+<li>líneas 19-20: vamos a necesitar la capa <strong>[dao]</strong>. La recuperamos;</li>
+<li>línea 25: se realiza la transferencia a la base de datos. Toda la información necesaria para el método <strong>[transfer_admindata_in_database]</strong> está disponible en las propiedades de la capa <strong>[dao]</strong> de la línea 20. Es ahí donde la buscará;</li>
+</ul>
+<p>Tras la ejecución con la base MySQL, esta contiene los siguientes elementos (phpMyAdmin):</p>
+<p><img src="images/10000000000002560000042A6C088693.png" width="261" height="465" style="width:6.9cm;height:12.3cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002560000042A6C088693.png" /></p>
+<p><img src="images/10000001000003FC0000012874B7E25A.png" width="662" height="192" style="width:17.521cm;height:5.085cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003FC0000012874B7E25A.png" /></p>
+<p><img src="images/1000000100000239000001CA5BAB3F52.png" width="363" height="292" style="width:9.61cm;height:7.735cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000239000001CA5BAB3F52.png" /></p>
+<p>En la columna <strong>[3]</strong> se ven los valores asignados por MySQL a la clave primaria <strong>[id]</strong>. La numeración comienza en 1. La captura de pantalla anterior se obtuvo tras varias ejecuciones del script.</p>
+<p><img src="images/10000001000003FA000001298DD2231E.png" width="662" height="193" style="width:17.51cm;height:5.108cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003FA000001298DD2231E.png" /></p>
+<p><img src="images/10000001000003920000012381489F31.png" width="585" height="186" style="width:15.469cm;height:4.925cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003920000012381489F31.png" /></p>
+<p>Con la base PostgreSQL, los resultados son los siguientes:</p>
+<p><img src="images/10000001000003DF0000016993076DEB.png" width="621" height="226" style="width:16.439cm;height:5.988cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003DF0000016993076DEB.png" /></p>
+<ul>
+<li>Hacemos clic con el botón derecho en <strong>[1]</strong> y, a continuación, en <strong>[2-3]</strong>;</li>
+<li>en <strong>[4]</strong>, se ven correctamente los datos de los tramos impositivos;</li>
+</ul>
+<p><span style="color: #000000">Repetimos el mismo proceso para la tabla de constantes </span><strong><span style="color: #000000">[tbconstantes]</span></strong><span style="color: #000000">:</span></p>
+<p><img src="images/100000010000030C000000FE9B9CCE88.png" width="497" height="162" style="width:13.152cm;height:4.283cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000030C000000FE9B9CCE88.png" /></p>
+<p><img src="images/10000001000002F8000000FEDB45024E.png" width="496" height="166" style="width:13.13cm;height:4.389cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000002F8000000FEDB45024E.png" /></p>
+<p><img src="images/100000010000031F000000FCF159E5CB.png" width="522" height="165" style="width:13.822cm;height:4.359cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000031F000000FCF159E5CB.png" /></p>
+<p><span id="toc48549099" name="toc48549099" class="odt-bookmark-anchor"></span>
+<span id="application2" name="application2" class="odt-bookmark-anchor"></span></p>
+<h2 id="202-aplicacion-2-calculo-del-impuesto-en-modo-batch">20.2. <span style="color: #4f81bd">Aplicación 2: cálculo del impuesto en modo batch</span></h2>
+<p><img src="images/10000000000001850000023E1A30A3E3.png" width="170" height="251" style="width:4.493cm;height:6.629cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001850000023E1A30A3E3.png" /></p>
+<p><span id="refheading399281881943603" name="refheading399281881943603" class="odt-bookmark-anchor"></span>
+<span id="toc48549100" name="toc48549100" class="odt-bookmark-anchor"></span></p>
+<h3 id="2021-arquitectura">20.2.1. <span style="color: #4f81bd">Arquitectura</span></h3>
+<p>La aplicación de cálculo de impuestos de version 4 utilizaba la siguiente arquitectura:</p>
+<p><img src="images/1000000100000257000000DAE081E99C.png" width="382" height="139" style="width:10.119cm;height:3.683cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000257000000DAE081E99C.png" /></p>
+<p><span style="color: #000000">La capa </span><strong><span style="color: #000000">[dao] </span></strong><span style="color: #000000">implementa una interfaz </span><strong><span style="color: #000000">[InterfaceImpôtsDao]</span></strong><span style="color: #000000">. Hemos creado una clase que implementa esta interfaz:</span></p>
+<ul>
+<li><strong><span style="color: #000000">[ImpôtsDaoWithAdminDataInJsonFile], </span></strong><span style="color: #000000">que recuperaba los datos fiscales de un archivo jSON. Se trataba de la version 3;</span></li>
+</ul>
+<p><span style="color: #000000">Vamos a implementar la interfaz </span><strong><span style="color: #000000">[InterfaceImpôtsDao] </span></strong><span style="color: #000000">mediante una nueva clase </span><strong><span style="color: #000000">[ImpotsDaoWithTaxAdminDataInDatabase] </span></strong><span style="color: #000000">que recuperará los datos de la administración tributaria de una base de datos. La capa </span><strong><span style="color: #000000">[dao]</span></strong><span style="color: #000000">, al igual que antes, escribirá los resultados en un archivo jSON y buscará los datos de los contribuyentes en un archivo de texto. Sabemos que si seguimos respetando la interfaz </span><strong><span style="color: #000000">[InterfaceImpôtsDao]</span></strong><span style="color: #000000">, la capa </span><strong><span style="color: #000000">[métier] </span></strong><span style="color: #000000">no tendrá que modificarse.</span></p>
+<p><span style="color: #000000">La nueva arquitectura será la siguiente:</span></p>
+<p><img src="images/10000000000003B5000002BD8D4E698A.png" width="414" height="306" style="width:10.95cm;height:8.087cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003B5000002BD8D4E698A.png" /></p>
+<p><span id="refheadingtoc900743955410047" name="refheadingtoc900743955410047" class="odt-bookmark-anchor"></span></p>
+<p><span id="toc48549101" name="toc48549101" class="odt-bookmark-anchor"></span>
+<span id="configurationdelapplication" name="configurationdelapplication" class="odt-bookmark-anchor"></span></p>
+<h3 id="2022-configuracion-de-la-aplicacion">20.2.2. <span style="color: #4f81bd">Configuración de la aplicación</span></h3>
+<p><img src="images/100000000000019500000206ACE6D19A.png" width="159" height="203" style="width:4.202cm;height:5.373cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019500000206ACE6D19A.png" /></p>
+<p>El archivo de configuración <strong>[config_database]</strong> sigue siendo el mismo que en la aplicación 1. La configuración <strong>[config]</strong> incorpora nuevos elementos:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># paso 2 ------</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># completar la configuración de la aplicación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#808080">config</span><span style="color:#000000">.update({</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># rutas absolutas para los archivos de datos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#a31515">&quot;admindataFilename&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">f&quot;{script_dir}/../../data/input/admindata.json&quot;</span><span style="color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#a31515">&quot;taxpayersFilename&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">f&quot;{script_dir}/../../data/input/taxpayersdata.txt&quot;</span><span style="color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#a31515">&quot;errorsFilename&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">f&quot;{script_dir}/../../data/output/errors.txt&quot;</span><span style="color:#000000">,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#a31515">&quot;resultsFilename&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">f&quot;{script_dir}/../../data/output/résultats.json&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    })</span></span>
+</code></pre></div>
+
+<ul>
+<li>líneas 6-8: las rutas absolutas de los archivos de texto utilizados por la aplicación 2;</li>
+</ul>
+<p>La configuración de las capas <strong>[config_layers]</strong> evoluciona de la siguiente manera:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(<span style="color:#808080">config</span>: <span style="color:#2b91af">dict</span>) -&gt; <span style="color:#2b91af">dict</span>:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # capa de instanciación dao</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">ImpotsDaoWithAdminDataInDatabase</span> <span style="color:#0000ff">import</span> ImpotsDaoWithAdminDataInDatabase</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#808080">config</span><span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;dao&quot;</span><span style="font-weight:bold">]</span> = ImpotsDaoWithAdminDataInDatabase(<span style="color:#808080">config</span>)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # capa de instanciación [métier]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">ImpôtsMétier</span> <span style="color:#0000ff">import</span> ImpôtsMétier</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#808080">config</span><span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;métier&#x27;</span><span style="font-weight:bold">]</span> = ImpôtsMétier()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # se devuelve el config</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#808080">config</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>líneas 3-4: la capa <strong>[dao]</strong> ahora está implementada por la clase <strong>[ImpotsDaoWithAdminDataInDatabase]</strong>. Esta clase es nueva, pero implementa la misma interfaz <strong>[InterfaceDao]</strong> que la <a href="ejercicio-practico---version-4.html#linterfaceinterfaceimpotsdao"><u><span style="color: #0563c1">version 4 del ejercicio de aplicación</span></u></a>;</li>
+<li>líneas 7-8: la capa <strong>[métier]</strong> está implementada por la clase <strong>[ImpôtsMétier]</strong>. Es la clase utilizada en la version 4 del ejercicio práctico;
+<span id="toc48549102" name="toc48549102" class="odt-bookmark-anchor"></span>
+<span id="lacouchedao" name="lacouchedao" class="odt-bookmark-anchor"></span></li>
+</ul>
+<h3 id="2023-la-capa-dao">20.2.3. <span style="color: #4f81bd"><strong>La capa</strong> [dao]</span></h3>
+<p>La clase de implementación <strong>[ImpotsDaoWithAdminDataInDatabase]</strong> de la interfaz <strong>[InterfaceImpôtsDao]</strong> será la siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">sqlalchemy</span><span style="color:#000000">.</span><span style="color:#6f008a">exc</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> DatabaseError, IntegrityError, InterfaceError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">AbstractImpôtsDao</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> AbstractImpôtsDao</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">AdminData</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> AdminData</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Constantes</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> Constantes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> ImpôtsError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Tranche</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> Tranche</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpotsDaoWithAdminDataInDatabase</span><span style="color:#000000">(AbstractImpôtsDao):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fabricante</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">config</span><span style="color:#000000">: </span><span style="color:#2b91af">dict</span><span style="color:#000000">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># config[&quot;taxPayersFilename&quot;]: el nombre del archivo de texto del contribuyente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># config[&quot;taxPayersResultsFilename&quot;]: el nombre del archivo de resultados jSON</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># config[&quot;errorsFilename&quot;]: errores de registro encontrados en taxPayersFilename</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># config[&quot;database&quot;]: configuración de la base de datos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># inicialización de la clase Parent</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        AbstractImpôtsDao.__init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">config</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># memoria de parámetros</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.__config = </span><span style="color:#808080">config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># admindata</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.__admindata = </span><span style="color:#0000ff">None</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># implementación de la interfaz</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> get_admindata(</span><span style="color:#808080">self</span><span style="color:#000000">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿Se ha memorizado admindata?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__admindata:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__admindata</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># hacer una consulta en BD</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        session = </span><span style="color:#0000ff">None</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        config = </span><span style="color:#808080">self</span><span style="color:#000000">.__config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># una sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            database_config = config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;database&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            session = database_config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;session&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># leer la tabla de tramos impositivos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            tranches = session.query(Tranche).all()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># leer la tabla de constantes (sólo 1 línea)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            constantes = session.query(Constantes).first()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># crear la instancia admindata</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            admindata = AdminData()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># creamos las matrices limtes, coeffR, coeffN</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            limites = admindata.limites = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            coeffr = admindata.coeffr = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            coeffn = admindata.coeffn = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">for</span><span style="color:#000000"> tranche </span><span style="color:#0000ff">in</span><span style="color:#000000"> tranches:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                limites.append(</span><span style="color:#2b91af">float</span><span style="color:#000000">(tranche.limite))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                coeffr.append(</span><span style="color:#2b91af">float</span><span style="color:#000000">(tranche.coeffr))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                coeffn.append(</span><span style="color:#2b91af">float</span><span style="color:#000000">(tranche.coeffn))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># añadir las constantes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            admindata.fromdict(constantes.asdict())</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># admindata se memoriza</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__admindata = admindata</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># devolvemos el valor</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__admindata</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">except</span><span style="color:#000000"> (IntegrityError, DatabaseError, InterfaceError) </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># la excepción se relanza de otra forma</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> ImpôtsError(27, </span><span style="color:#a31515">f&quot;{erreur}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># cerrar la sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> session:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                session.close()</span></span>
+</code></pre></div>
+
+<p><strong><span style="color: #000000">Notas</span></strong></p>
+<ul>
+<li>línea 11: la clase <strong>[ImpotsDaoWithAdminDataInDatabase]</strong> hereda de la clase [AbstractImpôtsDao] presentada en la version 4. Sabemos que esta última implementa la interfaz [InterfaceDao] presentada en esta misma version. Es el cumplimiento de esta interfaz lo que nos permite no cambiar la capa <strong>[métier]</strong>;</li>
+<li>línea 13: el constructor de la clase recibe como parámetro el diccionario de configuración de la aplicación;</li>
+<li>línea 20: se inicializa la clase padre <strong>[]</strong>. Esta implementa parcialmente la interfaz <strong>[InterfaceDao]</strong>:<ul>
+<li><strong>[get_taxpayers_data]</strong> lee el archivo <strong>[taxpayersdata.txt],</strong> que contiene los datos de los contribuyentes;</li>
+<li><strong>[write_taxpayers_results]</strong> escribe los resultados en el archivo jSON <strong>[résultats.json]</strong>;</li>
+<li><strong>[get_admindata]</strong> no está implementada;</li>
+</ul>
+</li>
+<li>línea 22: se almacena la configuración pasada como parámetros;</li>
+<li>línea 27: implementación del método <strong>[get_admindata]</strong> de la interfaz <strong>[InterfaceDao]</strong>:</li>
+<li>líneas 28-30: el método <strong>[get_admindata]</strong> recupera los datos de la administración tributaria en un objeto de tipo <strong>[AdminData]</strong> y almacena este objeto en <strong>[self.__admindata]</strong>. Si se llama al método <strong>[get_admindata]</strong> varias veces, no se consulta la base de datos varias veces. Solo se consulta la primera vez. Las veces siguientes, se devuelve el objeto <strong>[self.__admindata]</strong>;</li>
+<li>líneas 36-37: se recupera la sesión <strong>[sqlalchemy]</strong> que se creó durante la configuración de la aplicación mediante <strong>[config_database]</strong>;</li>
+<li>líneas 40: se recuperan los tramos del impuesto en una lista;</li>
+<li>líneas 43: se recuperan las constantes del cálculo del impuesto;</li>
+<li>línea 46: se crea una instancia de la clase [AdminData]. Recordemos que deriva de <strong>[BaseEntity]</strong>;</li>
+<li>líneas 48-54: se inicializan las tablas <strong>[limites, coeffr, coeffn]</strong> de la instancia <strong>[AdminData]</strong>;</li>
+<li>líneas 55-56: se inicializan las demás propiedades de <strong>[AdminData]</strong> con las constantes del cálculo del impuesto. Se ha tenido cuidado de dar los mismos nombres a las propiedades de las clases <strong>[AdminData]</strong> y <strong>[Constantes]</strong>, lo que simplifica el código;</li>
+<li>líneas 57-58: la instancia <strong>[AdminData]</strong> se almacena en la capa <strong>[dao]</strong> para devolverla en las próximas llamadas al método <strong>[get_admindata]</strong>;</li>
+<li>línea 60: se devuelve el valor solicitado por el código llamante;</li>
+<li>líneas 61-63: gestión de un posible error;</li>
+<li>líneas 64-67: la base de datos solo es objeto de una única consulta. Por lo tanto, se puede cerrar la sesión <strong>[sqlalchemy]</strong>;
+<span id="refheadingtoc822343439697744" name="refheadingtoc822343439697744" class="odt-bookmark-anchor"></span>
+<span id="toc48549103" name="toc48549103" class="odt-bookmark-anchor"></span>
+<span id="lescriptprincipal1" name="lescriptprincipal1" class="odt-bookmark-anchor"></span></li>
+</ul>
+<h3 id="2024-prueba-de-la-capa-dao">20.2.4. <span style="color: #4f81bd"><strong>Prueba de la capa</strong> [dao]</span></h3>
+<p>En la version 4 de esta aplicación, habíamos creado una <a href="ejercicio-practico---version-4.html#testsdescouches"><u><span style="color: #0563c1">clase de prueba</span></u></a> de la capa <strong>[métier]</strong>. Más concretamente, esta clase probaba tanto las capas <strong>[métier]</strong> como <strong>[dao]</strong>. Retomamos esta prueba para verificar que la capa <strong>[dao]</strong> funciona según lo esperado. De hecho, la capa <strong>[métier]</strong> no cambia.</p>
+<p><img src="images/100000000000017E000001A74483DEE4.png" width="150" height="167" style="width:3.979cm;height:4.406cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017E000001A74483DEE4.png" /></p>
+<p><img src="images/100000000000047B00000345B54A307A.png" width="501" height="365" style="width:13.25cm;height:9.67cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000047B00000345B54A307A.png" /></p>
+<p>La prueba <strong>[TestDaoMétier]</strong> es la siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span>unittest</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">TestDaoMétier</span><span style="color:#000000">(</span>unittest<span style="color:#000000">.</span><span style="color:#2b91af">TestCase</span><span style="color:#000000">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> test_1(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#0000ff">None</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>TaxPayer<span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> TaxPayer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># { &#x27;casado&#x27;: &#x27;sí&#x27;, &#x27;hijos&#x27;: 2, &#x27;salario&#x27;: 55555,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># impuesto: 2814, recargo: 0, descuento: 0, reducción: 0, tipo: 0,14}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        taxpayer = TaxPayer().fromdict({</span><span style="color:#a31515">&quot;marié&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;oui&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;enfants&quot;</span><span style="color:#000000">: 2, </span><span style="color:#a31515">&quot;salaire&quot;</span><span style="color:#000000">: 55555})</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        métier.calculate_tax(taxpayer, admindata)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># consulte</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertAlmostEqual(taxpayer.impôt, 2815, delta=1)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertEqual(taxpayer.décôte, 0)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertEqual(taxpayer.réduction, 0)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertAlmostEqual(taxpayer.taux, 0.14, delta=0.01)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertEqual(taxpayer.surcôte, 0)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">…</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> test_11(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#0000ff">None</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>TaxPayer<span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> TaxPayer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># { &#x27;casado&#x27;: &#x27;sí&#x27;, &#x27;hijos&#x27;: 3, &#x27;sueldo&#x27;: 200000,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># impuesto: 42842, recargo: 17283, descuento: 0, reducción: 0, tasa: 0,41}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        taxpayer = TaxPayer().fromdict({</span><span style="color:#a31515">&#x27;marié&#x27;</span><span style="color:#000000">: </span><span style="color:#a31515">&#x27;oui&#x27;</span><span style="color:#000000">, </span><span style="color:#a31515">&#x27;enfants&#x27;</span><span style="color:#000000">: 3, </span><span style="color:#a31515">&#x27;salaire&#x27;</span><span style="color:#000000">: 200000})</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        métier.calculate_tax(taxpayer, admindata)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># comprueba</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertAlmostEqual(taxpayer.impôt, 42842, 1)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertEqual(taxpayer.décôte, 0)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertEqual(taxpayer.réduction, 0)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertAlmostEqual(taxpayer.taux, 0.41, delta=0.01)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertAlmostEqual(taxpayer.surcôte, 17283, delta=1)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> __name__ == </span><span style="color:#a31515">&#x27;__main__&#x27;</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se espera un parámetro mysql o pgres</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span>sys</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    syntaxe = </span><span style="color:#a31515">f&quot;{sys.argv</span><span style="font-weight:bold;color:#a31515">[0]</span><span style="color:#a31515">} mysql / pgres&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    erreur = len(</span>sys<span style="color:#000000">.argv) != 2</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        sgbd = </span>sys<span style="color:#000000">.argv</span><span style="font-weight:bold;color:#000000">[1]</span><span style="color:#000000">.lower()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        erreur = sgbd != </span><span style="color:#a31515">&quot;mysql&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">and</span><span style="color:#000000"> sgbd != </span><span style="color:#a31515">&quot;pgres&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        print(</span><span style="color:#a31515">f&quot;syntaxe : {syntaxe}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>sys<span style="color:#000000">.exit()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># configurar la aplicación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span>config</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>config<span style="color:#000000"> = </span>config<span style="color:#000000">.configure({</span><span style="color:#a31515">&#x27;sgbd&#x27;</span><span style="color:#000000">: sgbd})</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># capa empresarial</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    métier = </span>config<span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;métier&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># admindata</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        admindata = </span>config<span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;dao&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">.get_admindata()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> ex:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># mostrar</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        print((</span><span style="color:#a31515">f&quot;L&#x27;erreur suivante s&#x27;est produite : {ex}&quot;</span><span style="color:#000000">))</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># fin</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>sys<span style="color:#000000">.exit()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># tomamos el parámetro recibido por el script</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>sys<span style="color:#000000">.argv.pop()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecutar los métodos de prueba</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">&quot;tests en cours...&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">   </span>unittest<span style="color:#000000">.</span>main<span style="color:#000000">()</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>No volvemos sobre las 11 pruebas descritas en el apartado <a href="ejercicio-practico---version-4.html#testsdescouches"><u><span style="color: #0563c1">|prueba de la capa [métier] version</span></u></a> 4| ;</li>
+<li>líneas 37-66: vamos a ejecutar el script de pruebas como una aplicación normal y no como una prueba UnitTest. Es la línea 66 la que activará el framework UnitTest. En las pruebas anteriores, utilizábamos el método <strong>[setUp]</strong> para configurar la ejecución de cada prueba. Repetíamos 11 veces la misma configuración, ya que la función <strong>[setUp]</strong> se ejecuta antes de cada prueba. Aquí, realizamos la configuración una sola vez. Consiste en definir las variables globales <strong>[métier]</strong> en la línea 53 y <strong>[admindata]</strong> en la línea 56, que luego serán utilizadas por los métodos de <strong>[TestDaoMétier]</strong>, por ejemplo, en la línea 12;</li>
+<li>líneas 39-47: el script de prueba espera un parámetro <strong>[mysql / pgres]</strong> que indica si se utiliza una base MySQL o PostgreSQL;</li>
+<li>líneas 50-51: se configura la prueba;</li>
+<li>línea 53: se recupera la capa <strong>[métier]</strong> de la configuración;</li>
+<li>línea 56: se hace lo mismo con la capa <strong>[dao]</strong>. A continuación, se recupera la instancia <strong>[admindata]</strong> que encapsula los datos necesarios para el cálculo del impuesto;</li>
+<li>Las pruebas han demostrado que el método <strong>[unittest.main()]</strong> de la línea 66 no ignoraba el parámetro <strong>[mysql / pgres]</strong> recibido por el script, sino que le atribuía un significado diferente. La línea 63 hace que este método ya no tenga ningún parámetro;</li>
+</ul>
+<p>Creamos dos <a href="arquitectura-por-capas-y-programacion-por-interfaces.html#lescriptprincipal2"><u><span style="color: #0563c1">configuraciones de ejecución</span></u></a>:</p>
+<p><img src="images/1000000000000517000002697CC32661.png" width="568" height="269" style="width:15.032cm;height:7.117cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000517000002697CC32661.png" /></p>
+<p><img src="images/1000000000000513000002406E8B8A1E.png" width="567" height="252" style="width:15.011cm;height:6.655cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000513000002406E8B8A1E.png" /></p>
+<p>Si ejecutamos una de estas dos configuraciones, obtenemos los siguientes resultados:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/impots/v05/tests/<span style="background-color:#fff2cc">TestDaoMétier.py mysql</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">tests en cours...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">...........</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">----------------------------------------------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">Ran 11 tests in 0.001s</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">OK</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
+</code></pre></div>
+
+<ul>
+<li>líneas 5 y 7: las 11 pruebas se han superado;</li>
+</ul>
+<p>Recordemos que estas pruebas solo verifican 11 casos del cálculo del impuesto. No obstante, su éxito puede bastar para que confiemos en la capa <strong>[dao]</strong>.</p>
+<p><span id="toc48549104" name="toc48549104" class="odt-bookmark-anchor"></span>
+<span id="lescriptprincipal5" name="lescriptprincipal5" class="odt-bookmark-anchor"></span></p>
+<h3 id="2025-el-script-principal">20.2.5. <span style="color: #4f81bd">El script principal</span></h3>
+<p><img src="images/10000000000001A1000002152583529E.png" width="164" height="210" style="width:4.339cm;height:5.547cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A1000002152583529E.png" /></p>
+<p><img src="images/100000000000039F000002AD82466924.png" width="404" height="299" style="width:10.702cm;height:7.908cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000039F000002AD82466924.png" /></p>
+<p>El script principal <strong>[main]</strong> es el mismo que en el version 4:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># se espera un parámetro mysql o pgres</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">syntaxe = </span><span style="color:#a31515">f&quot;{sys.argv</span><span style="font-weight:bold;color:#a31515">[0]</span><span style="color:#a31515">} mysql / pgres&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">erreur = len(</span><span style="color:#6f008a">sys</span><span style="color:#000000">.argv) != 2</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    sgbd = </span><span style="color:#6f008a">sys</span><span style="color:#000000">.argv</span><span style="font-weight:bold;color:#000000">[1]</span><span style="color:#000000">.lower()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    erreur = sgbd != </span><span style="color:#a31515">&quot;mysql&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">and</span><span style="color:#000000"> sgbd != </span><span style="color:#a31515">&quot;pgres&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;syntaxe : {syntaxe}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure({</span><span style="color:#a31515">&#x27;sgbd&#x27;</span><span style="color:#000000">: sgbd})</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - puede importar</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> ImpôtsError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># recuperamos las capas de aplicación (ya están instanciadas)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">dao = </span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;dao&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">métier = </span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;métier&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># recuperación de los tramos impositivos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    admindata = dao.get_admindata()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># lectura de los datos de los contribuyentes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    taxpayers = dao.get_taxpayers_data()</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;taxpayers&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ¿contribuyentes?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> taxpayers:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">raise</span><span style="color:#000000"> ImpôtsError(57, </span><span style="color:#a31515">f&quot;Pas de contribuables valides dans le fichier {config</span><span style="font-weight:bold;color:#a31515">[&#x27;taxpayersFilename&#x27;]</span><span style="color:#a31515">}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo del impuesto para los contribuyentes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">for</span><span style="color:#000000"> taxPayer </span><span style="color:#0000ff">in</span><span style="color:#000000"> taxpayers:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># taxPayer es a la vez un parámetro de entrada y de salida</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># taxPayer se modificará</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        métier.calculate_tax(taxPayer, admindata)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># escribir los resultados en un archivo de texto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    dao.write_taxpayers_results(taxpayers)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> ImpôtsError </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de errores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur suivante s&#x27;est produite : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># completado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">&quot;Travail terminé...&quot;</span><span style="color:#000000">)</span></span></span>
+</code></pre></div>
+
+<p><strong><span style="color: #000000">Notas</span></strong></p>
+<ul>
+<li>líneas 1-10: se recupera el parámetro <strong>[mysql / pgres]</strong> que indica el SGBD que se debe utilizar;</li>
+<li>líneas 12-14: se configura la aplicación;</li>
+<li>líneas 16-17: se importa la clase <strong>[ImpôtsError]</strong>. La necesitamos en la línea 38;</li>
+<li>líneas 19-21: se recuperan referencias de las capas de la aplicación;</li>
+<li>línea 25: se solicitan a la capa <strong>[dao]</strong> los datos de la administración tributaria. La capa <strong>[métier]</strong> los necesita para el cálculo del impuesto;</li>
+<li>línea 27: se recuperan en una lista los datos (id, estado civil, hijos, salario) de los contribuyentes;</li>
+<li>líneas 29-30: si esta lista está vacía, se lanza una excepción;</li>
+<li>líneas 32-35: cálculo del impuesto de los elementos de la lista <strong>[taxpayers]</strong>;</li>
+<li>línea 37: escritura de los resultados en el archivo <strong>jSON[résultats.json]</strong>;</li>
+<li>líneas 38-40: gestión de posibles errores;</li>
+</ul>
+<p><span style="color: #000000">Para la ejecución del script, se crean dos </span><a href="arquitectura-por-capas-y-programacion-por-interfaces.html#lescriptprincipal2"><u><span style="color: #0563c1">|configuraciones de</span></u></a><span style="color: #000000"> ejecución|:</span></p>
+<p><img src="images/10000000000003D2000001DC25ED70E5.png" width="426" height="207" style="width:11.269cm;height:5.486cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003D2000001DC25ED70E5.png" /></p>
+<p><span style="color: #000000">Los resultados obtenidos en el archivo </span><strong><span style="color: #000000">[résultats.json] </span></strong><span style="color: #000000">son los de version 4.</span></p>
+<p><img src="images/10000000000003D2000001D660C57B6C.png" width="426" height="205" style="width:11.269cm;height:5.415cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003D2000001D660C57B6C.png" /></p>
+<p><span id="toc48549105" name="toc48549105" class="odt-bookmark-anchor"></span>
+<span id="application3" name="application3" class="odt-bookmark-anchor"></span></p>
+<h2 id="203-aplicacion-3-calculo-del-impuesto-en-modo-interactivo">20.3. <span style="color: #4f81bd"><strong>Aplicación 3: cálculo del impuesto en modo interactivo</strong></span></h2>
+<p>Ahora presentamos la aplicación que permite calcular el impuesto de forma interactiva. Se trata de una adaptación de la<a href="ejercicio-practico---version-4.html#version4-"><u><span style="color: #0563c1"> aplicación 2</span></u></a> de version 4.</p>
+<p><img src="images/100000000000018500000205A7925E38.png" width="153" height="203" style="width:4.052cm;height:5.383cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018500000205A7925E38.png" /></p>
+<p><img src="images/1000000000000422000003317DC9988A.png" width="462" height="357" style="width:12.233cm;height:9.446cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000422000003317DC9988A.png" /></p>
+<ul>
+<li>el script <strong>[main]</strong> inicia el diálogo con el usuario mediante el método <strong>[ui.run]</strong> de la capa <strong>[ui]</strong>;</li>
+<li>la capa <strong>[ui]</strong>:<ul>
+<li>utiliza la capa <strong>[dao]</strong> para obtener los datos necesarios para calcular el impuesto;</li>
+<li>solicita al usuario la información relativa al contribuyente cuyo impuesto se desea calcular;</li>
+<li>utiliza la capa <strong>[métier]</strong> para realizar dicho cálculo;</li>
+</ul>
+</li>
+</ul>
+<p>El archivo <strong>[config_layers]</strong> instancia una capa adicional:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(<span style="color:#808080">config</span>: <span style="color:#2b91af">dict</span>) -&gt; <span style="color:#2b91af">dict</span>:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # capa de instanciación dao</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">ImpotsDaoWithAdminDataInDatabase</span> <span style="color:#0000ff">import</span> ImpotsDaoWithAdminDataInDatabase</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#808080">config</span><span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;dao&quot;</span><span style="font-weight:bold">]</span> = ImpotsDaoWithAdminDataInDatabase(<span style="color:#808080">config</span>)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # capa de instanciación [métier]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">ImpôtsMétier</span> <span style="color:#0000ff">import</span> ImpôtsMétier</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#808080">config</span><span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;métier&#x27;</span><span style="font-weight:bold">]</span> = ImpôtsMétier()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # ui</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">ImpôtsConsole</span> <span style="color:#0000ff">import</span> ImpôtsConsole</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#808080">config</span><span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;ui&#x27;</span><span style="font-weight:bold">]</span> = ImpôtsConsole(<span style="color:#808080">config</span>)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # se devuelve el config</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#808080">config</span></span></span>
+</code></pre></div>
+
+<p>La clase <strong>[ImpôtsConsole]</strong>, líneas 11-12, es la misma que en la <a href="ejercicio-practico---version-4.html#laclasseimpotsconsole"><u><span style="color: #0563c1">|version</span></u></a> 4|.</p>
+<p>El script principal <strong>[main]</strong> es el siguiente:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># se espera un parámetro mysql o pgres</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">syntaxe = </span><span style="color:#a31515">f&quot;{sys.argv</span><span style="font-weight:bold;color:#a31515">[0]</span><span style="color:#a31515">} mysql / pgres&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">erreur = len(</span><span style="color:#6f008a">sys</span><span style="color:#000000">.argv) != 2</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    sgbd = </span><span style="color:#6f008a">sys</span><span style="color:#000000">.argv</span><span style="font-weight:bold;color:#000000">[1]</span><span style="color:#000000">.lower()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    erreur = sgbd != </span><span style="color:#a31515">&quot;mysql&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">and</span><span style="color:#000000"> sgbd != </span><span style="color:#a31515">&quot;pgres&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;syntaxe : {syntaxe}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure({</span><span style="color:#a31515">&#x27;sgbd&#x27;</span><span style="color:#000000">: sgbd})</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> ImpôtsError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># recuperar la capa [ui]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">ui = </span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;ui&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># código</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecución de la capa [ui]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    ui.run()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> ImpôtsError </span><span style="color:#0000ff">as</span><span style="color:#000000"> ex1:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># aparece el mensaje de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur 1 suivante s&#x27;est produite : {ex1}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> ex2:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># aparece el mensaje de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur 2 suivante s&#x27;est produite : {ex2}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># realizado en todos los casos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">&quot;Travail terminé...&quot;</span><span style="color:#000000">)</span></span></span>
+</code></pre></div>
+
+<ul>
+<li>líneas 1-10: el script espera un parámetro <strong>[mysql / pgres]</strong> que indique el SGBD que se debe utilizar;</li>
+<li>líneas 12-14: se configura la aplicación;</li>
+<li>líneas 19-20: se recupera la capa <strong>[ui]</strong> de la configuración;</li>
+<li>línea 25: se ejecuta;</li>
+</ul>
+<p>Los resultados son idénticos a los del <a href="ejercicio-practico---version-4.html#lescriptprincipal4"><u><span style="color: #0563c1">|version</span></u></a> 4|. No podía ser de otra manera, ya que todas las interfaces del version 4 se han respetado en el version 5.</p>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Este tutorial, escrito por <strong>Serge Tahé</strong>, se pone a disposición del público bajo los términos de la
+<em>Creative Commons Reconocimiento – No comercial –
+Compartir igual 3.0 Unported</em>.
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>

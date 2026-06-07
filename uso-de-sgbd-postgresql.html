@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-python-flask-sept-2020/uso-del-sgbd-postgresql.html">
+        <link rel="canonical" href="https://stahe.github.io/es-python-flask-sept-2020/uso-de-sgbd-postgresql.html">
       
       
-        <link rel="prev" href="uso-del-sgbd-mysql.html">
+        <link rel="prev" href="uso-de-sgbd-mysql.html">
       
       
-        <link rel="next" href="escribir-codigo-independiente-del-sgbd.html">
+        <link rel="next" href="escribir-codigo-independiente-de-sgbd.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>17. Uso del SGBD PostgreSQL - Introducción a Python 3 y al marco web Flask a través de ejemplos</title>
+        <title>17. Uso de SGBD PostgreSQL - Introducción a Python 3 y al marco web Flask a través de ejemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#17-uso-del-sgbd-postgresql" class="md-skip">
+        <a href="#17-uso-de-sgbd-postgresql" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              17. Uso del SGBD PostgreSQL
+              17. Uso de SGBD PostgreSQL
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configuracion-de-un-entorno-de-desarrollo.html" class="md-nav__link">
+      <a href="configuracion-de-un-entorno-de-trabajo.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configuración de un entorno de desarrollo
+    2. Configuración de un entorno de trabajo
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="conceptos-basicos-de-python.html" class="md-nav__link">
+      <a href="fundamentos-de-python.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Conceptos básicos de Python
+    3. Fundamentos de Python
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="cadenas.html" class="md-nav__link">
+      <a href="las-cadenas-de-caracteres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Cadenas
+    4. Las cadenas de caracteres
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="excepciones.html" class="md-nav__link">
+      <a href="las-excepciones.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Excepciones
+    5. Las excepciones
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="funciones.html" class="md-nav__link">
+      <a href="las-funciones.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Funciones
+    6. Las funciones
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="archivos-de-texto.html" class="md-nav__link">
+      <a href="los-archivos-de-texto.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Archivos de texto
+    7. Los archivos de texto
   
 
     
@@ -492,14 +494,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-practico---version-1.html" class="md-nav__link">
+      <a href="ejercicio-de-aplicacion---version-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. Ejercicio práctico – versión 1
+    8. Ejercicio de aplicación – version 1
   
 
     
@@ -519,14 +521,14 @@
   
   
     <li class="md-nav__item">
-      <a href="importaciones.html" class="md-nav__link">
+      <a href="las-importaciones.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Importaciones
+    9. Las importaciones
   
 
     
@@ -553,7 +555,7 @@
   <span class="md-ellipsis">
     
   
-    10. Ejercicio práctico: Versión 2
+    10. Ejercicio práctico: version 2
   
 
     
@@ -580,7 +582,7 @@
   <span class="md-ellipsis">
     
   
-    11. Ejercicio práctico: Versión 3
+    11. Ejercicio práctico: version 3
   
 
     
@@ -600,14 +602,14 @@
   
   
     <li class="md-nav__item">
-      <a href="clases-y-objetos.html" class="md-nav__link">
+      <a href="las-clases-y-los-objetos.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Clases y objetos
+    12. Las clases y los objetos
   
 
     
@@ -654,14 +656,14 @@
   
   
     <li class="md-nav__item">
-      <a href="arquitectura-en-capas-y-programacion-basada-en-interfaces.html" class="md-nav__link">
+      <a href="arquitectura-por-capas-y-programacion-por-interfaces.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Arquitectura en capas y programación basada en interfaces
+    14. Arquitectura por capas y programación por interfaces
   
 
     
@@ -681,14 +683,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion---version-4.html" class="md-nav__link">
+      <a href="ejercicio-practico---version-4.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    15. Ejercicio de aplicación - Versión 4
+    15. Ejercicio práctico - version 4
   
 
     
@@ -708,14 +710,14 @@
   
   
     <li class="md-nav__item">
-      <a href="uso-del-sgbd-mysql.html" class="md-nav__link">
+      <a href="uso-de-sgbd-mysql.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Uso del SGBD MySQL
+    16. Uso de SGBD MySQL
   
 
     
@@ -751,7 +753,7 @@
   <span class="md-ellipsis">
     
   
-    17. Uso del SGBD PostgreSQL
+    17. Uso de SGBD PostgreSQL
   
 
     
@@ -762,14 +764,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="uso-del-sgbd-postgresql.html" class="md-nav__link md-nav__link--active">
+      <a href="uso-de-sgbd-postgresql.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Uso del SGBD PostgreSQL
+    17. Uso de SGBD PostgreSQL
   
 
     
@@ -795,10 +797,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#171-instalacion-del-sgbd-postgresql" class="md-nav__link">
+  <a href="#171-instalacion-de-sgbd-postgresql" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.1. Instalación del SGBD PostgreSQL
+        17.1. Instalación de SGBD PostgreSQL
       
     </span>
   </a>
@@ -806,10 +808,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#172-administracion-de-postgresql-con-la-herramienta-pgadmin" class="md-nav__link">
+  <a href="#172-administre-postgresql-con-la-herramienta-pgadmin" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.2. Administración de PostgreSQL con la herramienta [pgAdmin]
+        17.2. Administre PostgreSQL con la herramienta [pgAdmin]
       
     </span>
   </a>
@@ -817,10 +819,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#173-instalacion-del-conector-de-python-para-el-sgbd-postgresql" class="md-nav__link">
+  <a href="#173-instalacion-del-conector-python-de-sgbd-postgresql" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.3. Instalación del conector de Python para el SGBD PostgreSQL
+        17.3. Instalación del conector Python de SGBD PostgreSQL
       
     </span>
   </a>
@@ -828,22 +830,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#174-portar-scripts-de-mysql-a-scripts-de-postgresql" class="md-nav__link">
+  <a href="#174-migracion-de-los-scripts-mysql-a-los-scripts-postgresql" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.4. Portar scripts de MySQL a scripts de PostgreSQL
+        17.4. Migración de los scripts MySQL a los scripts PostgreSQL
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="17.4. Portar scripts de MySQL a scripts de PostgreSQL">
+    <nav class="md-nav" aria-label="17.4. Migración de los scripts MySQL a los scripts PostgreSQL">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#1741-pgres_module" class="md-nav__link">
+  <a href="#1741-modulo-pgres_module" class="md-nav__link">
     <span class="md-ellipsis">
       
-        17.4.1. [pgres_module]
+        17.4.1. módulo [pgres_module]
       
     </span>
   </a>
@@ -936,14 +938,14 @@
   
   
     <li class="md-nav__item">
-      <a href="escribir-codigo-independiente-del-sgbd.html" class="md-nav__link">
+      <a href="escribir-codigo-independiente-de-sgbd.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    18. Escribir código independiente del SGBD
+    18. Escribir código independiente de SGBD
   
 
     
@@ -963,14 +965,14 @@
   
   
     <li class="md-nav__item">
-      <a href="uso-del-orm-de-sqlalchemy.html" class="md-nav__link">
+      <a href="uso-de-orm-sqlalchemy.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Uso del ORM de SQLAlchemy
+    19. Uso de ORM SQLALCHEMY
   
 
     
@@ -990,14 +992,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-5.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-5.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    20. Ejercicio de aplicación: versión 5
+    20. Ejercicio práctico: version 5
   
 
     
@@ -1044,14 +1046,14 @@
   
   
     <li class="md-nav__item">
-      <a href="servicios-web-con-el-marco-flask.html" class="md-nav__link">
+      <a href="servicios-web-con-el-framework-flask.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    22. Servicios web con el marco Flask
+    22. Servicios web con el framework Flask
   
 
     
@@ -1078,7 +1080,7 @@
   <span class="md-ellipsis">
     
   
-    23. Ejercicio práctico: Versión 6
+    23. Ejercicio práctico: version 6
   
 
     
@@ -1105,7 +1107,7 @@
   <span class="md-ellipsis">
     
   
-    24. Ejercicio práctico: Versión 7
+    24. Ejercicio práctico: version 7
   
 
     
@@ -1125,14 +1127,14 @@
   
   
     <li class="md-nav__item">
-      <a href="-ejercicio-de-aplicacion-version-8.html" class="md-nav__link">
+      <a href="-ejercicio-practico-version-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    25.  Ejercicio de aplicación: Versión 8
+    25.  Ejercicio práctico: version 8
   
 
     
@@ -1152,14 +1154,14 @@
   
   
     <li class="md-nav__item">
-      <a href="de-diccionario-a-xml-y-viceversa.html" class="md-nav__link">
+      <a href="del-diccionario-a-xml-y-viceversa.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    26. De diccionario a XML y viceversa
+    26. Del diccionario a XML y viceversa
   
 
     
@@ -1179,14 +1181,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-9.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-9.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    27. Ejercicio de aplicación: Versión 9
+    27. Ejercicio práctico: version 9
   
 
     
@@ -1206,14 +1208,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-10.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-10.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    28. Ejercicio de aplicación: versión 10
+    28. Ejercicio práctico: version 10
   
 
     
@@ -1240,7 +1242,7 @@
   <span class="md-ellipsis">
     
   
-    29. Ejercicio de aplicación: versión 11
+    29. Ejercicio de aplicación: version 11
   
 
     
@@ -1267,7 +1269,7 @@
   <span class="md-ellipsis">
     
   
-    30. Ejercicio práctico: Versión 12
+    30. Ejercicio práctico: version 12
   
 
     
@@ -1287,14 +1289,14 @@
   
   
     <li class="md-nav__item">
-      <a href="clientes-web-para-los-servicios-json-y-xml-de-la-version-12.html" class="md-nav__link">
+      <a href="clients-web-para-los-servicios-json-y-xml-de-version-12.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    31. Clientes web para los servicios JSON y XML de la versión 12
+    31. Clients web para los servicios jSON y XML de version 12
   
 
     
@@ -1314,14 +1316,14 @@
   
   
     <li class="md-nav__item">
-      <a href="modo-html-en-la-version-12.html" class="md-nav__link">
+      <a href="el-modo-html-de-version-12.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    32. Modo HTML en la versión 12
+    32. El modo HTML de version 12
   
 
     
@@ -1341,14 +1343,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-13.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-13.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    33. Ejercicio de aplicación: Versión 13
+    33. Ejercicio práctico: version 13
   
 
     
@@ -1368,14 +1370,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-practico-version-14.html" class="md-nav__link">
+      <a href="ejercicio-de-aplicacion-version-14.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    34. Ejercicio práctico: Versión 14
+    34. Ejercicio de aplicación: version 14
   
 
     
@@ -1402,7 +1404,7 @@
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: versión 15
+    35. Ejercicio de aplicación: version 15
   
 
     
@@ -1422,14 +1424,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-la-aplicacion-version-16.html" class="md-nav__link">
+      <a href="ejercicio-de-aplicacion-version-16.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    36. Ejercicio de la aplicación: Versión 16
+    36. Ejercicio de aplicación: version 16
   
 
     
@@ -1456,7 +1458,7 @@
   <span class="md-ellipsis">
     
   
-    37. Ejercicio práctico: Versión 17
+    37. Ejercicio práctico: version 17
   
 
     
@@ -1476,14 +1478,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-practico-version-18-.html" class="md-nav__link">
+      <a href="ejercicio-de-aplicacion-version-18-.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    38. Ejercicio práctico: Versión 18 
+    38. Ejercicio de aplicación: version 18 
   
 
     
@@ -1540,130 +1542,97 @@
 
 
 
-<p><a id="refheadingtoc2522132924280206"></a>
-<a id="toc48549058"></a>
-<a id="utilisationdusgbd1"></a></p>
-<h1 id="17-uso-del-sgbd-postgresql">17. <span style="color: #365f91">Uso del SGBD PostgreSQL</span></h1>
-<p>El SGBD PostgreSQL es de libre acceso. Es una alternativa a la versión «comunitaria» de MySQL.</p>
-<p>Lo estamos utilizando aquí para demostrar que es bastante sencillo migrar scripts de Python/MySQL a scripts de Python/PostgreSQL.</p>
+<p><span id="toc48549058" name="toc48549058" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc2522132924280206" name="refheadingtoc2522132924280206" class="odt-bookmark-anchor"></span>
+<span id="utilisationdusgbd1" name="utilisationdusgbd1" class="odt-bookmark-anchor"></span></p>
+<h1 id="17-uso-de-sgbd-postgresql">17. <span style="color: #365f91">Uso de SGBD PostgreSQL</span></h1>
+<p>El SGBD PostgreSQL está disponible gratuitamente. Es una alternativa a la «comunidad» version de MySQL.</p>
+<p>Lo utilizamos aquí para demostrar que es bastante sencillo migrar scripts de Python / MySQL a scripts de Python / PostgreSQL.</p>
 <p>Con el SGBD MySQL, la arquitectura de nuestros scripts era la siguiente:</p>
-<p><img src="images/100000010000030B000000835DDD29BD.png" width="447" height="75" style="width:11.839cm;height:1.991cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000030B000000835DDD29BD.png" /></p>
-<p>Con el SGBD PostgreSQL, será la siguiente:</p>
+<p>Con SGBD y PostgreSQL, será la siguiente:</p>
 <p><img src="images/10000001000003050000007C8CC0D4B2.png" width="448" height="72" style="width:11.852cm;height:1.901cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003050000007C8CC0D4B2.png" /></p>
-<p><a id="refheadingtoc822383439697744"></a>
-<a id="toc48549059"></a>
-<a id="installationdu"></a></p>
-<h2 id="171-instalacion-del-sgbd-postgresql">17.1. <span style="color: #4f81bd"><span style="color: #4f81bd">Instalación del SGBD PostgreSQL</span></span></h2>
-<p>Las distribuciones del SGBD PostgreSQL están disponibles en la URL <strong>[https://www.postgresql.org/download/]</strong> (mayo de 2019). Mostramos la instalación de la versión para Windows de 64 bits:</p>
+<p><span id="toc48549059" name="toc48549059" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc822383439697744" name="refheadingtoc822383439697744" class="odt-bookmark-anchor"></span>
+<span id="installationdu" name="installationdu" class="odt-bookmark-anchor"></span></p>
+<h2 id="171-instalacion-de-sgbd-postgresql">17.1. <span style="color: #4f81bd">Instalación de  SGBD PostgreSQL</span></h2>
+<p>Las distribuciones de SGBD y PostgreSQL están disponibles en URL y <strong>[https://www.postgresql.org/download/]</strong> (mayo de 2019). A continuación mostramos la instalación de version para Windows de 64 bits:</p>
 <p><img src="images/10000001000003CD000000F6CE4428BA.png" width="621" height="157" style="width:16.431cm;height:4.154cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003CD000000F6CE4428BA.png" /></p>
 <p><img src="images/100000010000042300000087DE31BDCE.png" width="661" height="84" style="width:17.5cm;height:2.231cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000042300000087DE31BDCE.png" /></p>
 <ul>
-  <li>En <b>[1-4]</b>, descargue el instalador del SGBD;
-  </li>
+<li>en <strong>[1-4]</strong>, se descarga el instalador de SGBD;</li>
 </ul>
-
-<p>Ejecute el instalador descargado:</p>
+<p>Ejecutamos el instalador descargado:</p>
 <p><img src="images/100000010000040B000001ADD7DF18EE.png" width="663" height="275" style="width:17.542cm;height:7.271cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000040B000001ADD7DF18EE.png" /></p>
 <ul>
-  <li>En <b>[6]</b>, especifique un directorio de instalación;
-  </li>
+<li>en <strong>[6]</strong>, indique una carpeta de instalación;</li>
 </ul>
-
 <p><img src="images/100000010000040E000001A20CE035B5.png" width="663" height="267" style="width:17.542cm;height:7.064cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000040E000001A20CE035B5.png" /></p>
 <ul>
-  <li>En <b>[8]</b>, la opción<b> [Stack Builder] </b>no es necesaria para lo que estamos haciendo aquí;
-  </li>
-  <li>en <b>[10]</b>, deje el valor predeterminado;
-  </li>
+<li>en <strong>[8]</strong>, el option <strong>[Stack Builder]</strong> no es necesario para lo que queremos hacer aquí;</li>
+<li>en <strong>[10]</strong>, deje el valor que se le mostrará;</li>
 </ul>
-
 <p><img src="images/100000010000040B0000019F5729834B.png" width="663" height="266" style="width:17.53cm;height:7.029cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000040B0000019F5729834B.png" /></p>
 <ul>
-  <li>En <b>[12-13]</b>, hemos introducido aquí la contraseña <b>[root]</b>. Esta será la contraseña del administrador del SGBD, cuyo nombre es <b>[postgres]</b>. PostgreSQL también se refiere a él como el superusuario;
-  </li>
-  <li>En <b>[15]</b>, deja el valor predeterminado: este es el puerto de escucha del SGBD;
-  </li>
+<li>En <strong>[12-13]</strong>, hemos introducido aquí la contraseña <strong>[root]</strong>. Esta será la contraseña del administrador de SGBD, que se llama <strong>[postgres]</strong>. PostgreSQL también lo llama superusuario;</li>
+<li>en <strong>[15]</strong>, deja el valor por defecto: es el puerto de escucha de SGBD;</li>
 </ul>
-
 <p><img src="images/100000010000040B000001A00B7E151F.png" width="662" height="266" style="width:17.521cm;height:7.041cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000040B000001A00B7E151F.png" /></p>
 <ul>
-  <li>en <b>[17]</b>, deje el valor predeterminado;
-  </li>
-  <li>En <b>[19]</b>, el resumen de la configuración de la instalación;
-  </li>
+<li>en <strong>[17]</strong>, deje el valor por defecto;</li>
+<li>en <strong>[19]</strong>, el resumen de la configuración de la instalación;</li>
 </ul>
-
 <p><img src="images/10000001000004080000019BDDDDFC89.png" width="663" height="264" style="width:17.53cm;height:6.981cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000004080000019BDDDDFC89.png" /></p>
 <p><img src="images/1000000100000363000001C0262BCE72.png" width="607" height="314" style="width:16.073cm;height:8.304cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000363000001C0262BCE72.png" /></p>
-<p><a id="service-windows-postgresql"></a>En Windows, el SGBD PostgreSQL se instala como un servicio de Windows que se inicia automáticamente. La mayoría de las veces, esto no es lo deseable. Modificaremos esta configuración. Escriba <strong>[servicios]</strong> en la barra de búsqueda de Windows <strong>[24-26]</strong>:</p>
+<p><span id="service-windows-postgresql" name="service-windows-postgresql" class="odt-bookmark-anchor"></span>En Windows, SGBD PostgreSQL se instala como un servicio de Windows que se inicia automáticamente. En la mayoría de los casos, esto no es deseable. Vamos a modificar esta configuración. Escriba <strong>[services]</strong> en la barra de búsqueda de Windows <strong>[24-26]</strong>:</p>
 <p><img src="images/1000000100000423000001A9DCE190B9.png" width="663" height="266" style="width:17.53cm;height:7.034cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000423000001A9DCE190B9.png" /></p>
 <ul>
-  <li>En <b>[29]</b>, puede ver que el servicio del SGBD PostgreSQL está configurado en modo automático. Cambie esto accediendo a las propiedades del servicio <b>[30]</b>:
-  </li>
+<li>en <strong>[29]</strong>, vemos que el servicio de SGBD PostgreSQL está en modo automático. Cambiamos esto accediendo a las propiedades del servicio <strong>[30]</strong>:</li>
 </ul>
-
 <p><img src="images/1000000100000433000001BB5D7EFFCF.png" width="711" height="293" style="width:18.8cm;height:7.747cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000433000001BB5D7EFFCF.png" /></p>
 <ul>
-  <li>En <b>[31-32]</b>, establezca el tipo de inicio en Manual;
-  </li>
-  <li>en <b>[33]</b>, detenga el servicio;
-  </li>
+<li>en <strong>[31-32]</strong>, configure el inicio en modo manual;</li>
+<li>en <strong>[33]</strong>, detenga el servicio;</li>
 </ul>
-
-<p>Si desea iniciar el SGBD manualmente, vuelva a la aplicación <strong>[servicios]</strong>, haga clic con el botón derecho del ratón en el servicio <strong>[postgresql]</strong> (34) e inícielo (35).</p>
-<p><a id="refheadingtoc900783955410047"></a>
-<a id="toc48549060"></a>
-<a id="administrerpostgresqlavec"></a></p>
-<h2 id="172-administracion-de-postgresql-con-la-herramienta-pgadmin">17.2. <span style="color: #4f81bd">Administración de PostgreSQL con la herramienta [pgAdmin]</span></h2>
-<p>Inicie el servicio de Windows para el SGBD PostgreSQL (véase el párrafo anterior). A continuación, del mismo modo que inició la herramienta <strong>[Servicios]</strong>, inicie la herramienta <strong>[pgAdmin]</strong>, que le permite administrar el SGBD PostgreSQL <strong>[1-3]</strong>:</p>
+<p>Cuando desee iniciar manualmente el SGBD, vuelva a la aplicación <strong>[services]</strong>, haga clic con el botón derecho del ratón en el servicio <strong>[postgresql]</strong> (34) e inícielo (35).</p>
+<p><span id="toc48549060" name="toc48549060" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc900783955410047" name="refheadingtoc900783955410047" class="odt-bookmark-anchor"></span>
+<span id="administrerpostgresqlavec" name="administrerpostgresqlavec" class="odt-bookmark-anchor"></span></p>
+<h2 id="172-administre-postgresql-con-la-herramienta-pgadmin">17.2. <span style="color: #4f81bd"><strong>Administre PostgreSQL con la herramienta</strong> [pgAdmin]</span></h2>
+<p>Inicie el servicio de Windows SGBD PostgreSQL (párrafo anterior). A continuación, del mismo modo que inició la herramienta <strong>[services]</strong>, inicie la herramienta <strong>[pgadmin],</strong> que permite administrar SGBD, PostgreSQL y <strong>[1-3]</strong>:</p>
 <p><img src="images/1000000100000348000001C7000F1039.png" width="552" height="299" style="width:14.61cm;height:7.915cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000348000001C7000F1039.png" /></p>
-<p>Es posible que en algún momento se le solicite la contraseña de superusuario. El superusuario se llama <strong>[postgres]</strong>. Esta contraseña se establece durante la instalación del SGBD. En este documento, asignamos la contraseña <strong>[root]</strong> al superusuario durante la instalación.</p>
+<p>Es posible que en algún momento se le solicite la contraseña del superusuario. Esta se llama <strong>[postgres]</strong>. Usted definió su contraseña durante la instalación de SGBD. En este documento, hemos asignado la contraseña <strong>[root]</strong> al superusuario durante la instalación.</p>
 <ul>
-  <li>En <b>[4]</b>, <b>[pgAdmin] </b>es una aplicación web;
-  </li>
-  <li>en <b>[5]</b>, la lista de servidores PostgreSQL detectados por <b>[pgAdmin]</b>, aquí 1;
-  </li>
-  <li>en <b>[6]</b>, el servidor PostgreSQL que hemos iniciado;
-  </li>
-  <li>en <b>[7]</b>, las bases de datos del SGBD, aquí 1;
-  </li>
-  <li>en <b>[8]</b>, la base de datos<b> [postgresql] </b>es gestionada por el superusuario <b>[postgres]</b>;
-  </li>
+<li>en <strong>[4]</strong>, <strong>[pgAdmin]</strong> es una aplicación web;</li>
+<li>en <strong>[5]</strong>, la lista de servidores PostgreSQL detectados por <strong>[pgAdmin]</strong>, aquí 1;</li>
+<li>en <strong>[6]</strong>, el servidor PostgreSQL que hemos iniciado;</li>
+<li>en <strong>[7]</strong>, las bases de datos de SGBD, aquí 1;</li>
+<li>en <strong>[8]</strong>, la base <strong>[postgresql]</strong> es gestionada por el superusuario <strong>[postgres]</strong>;</li>
 </ul>
-
 <p>En primer lugar, creemos un usuario <strong>[admpersonnes]</strong> con la contraseña <strong>[nobody]</strong>:</p>
 <p><img src="images/10000001000003F0000000D0D345E5AE.png" width="663" height="137" style="width:17.53cm;height:3.618cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003F0000000D0D345E5AE.png" /></p>
-<p><img src="images/10000001000003940000017EBA90D246.png" width="584" height="244" style="width:15.46cm;height:6.447cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003940000017EBA90D246.png" /></p>
+<p><img src="images/10000001000003940000017EBA90D246.png" width="584" height="244" style="width:15.46cm;height:6.449cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003940000017EBA90D246.png" /></p>
 <ul>
-  <li>en <b>[17]</b>, introdujimos <b>[nobody]</b>;
-  </li>
+<li>en <strong>[17]</strong>, hemos puesto <strong>[nobody]</strong>;</li>
 </ul>
-
 <p><img src="images/10000001000003A900000118EAB796D2.png" width="585" height="175" style="width:15.482cm;height:4.627cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003A900000118EAB796D2.png" /></p>
 <ul>
-  <li>en <b>[21]</b>, el código SQL que la herramienta<b> [pgAdmin] </b>enviará al SGBD PostgreSQL. Esta es una forma de aprender el lenguaje SQL propio de PostgreSQL;
-  </li>
-  <li>En <b>[22]</b>, tras confirmar con el asistente<b> [Guardar]</b>, se ha creado el usuario <b>[admpersonnes]</b>;
-  </li>
+<li>en <strong>[21]</strong>, el código SQL que emitirá la herramienta <strong>[pgAdmin]</strong> hacia el SGBD PostgreSQL. Es una forma de aprender el lenguaje SQL, propiedad de PostgreSQL;</li>
+<li>en <strong>[22]</strong>, tras la validación del asistente <strong>[Save]</strong>, se ha creado el usuario <strong>[admpersonnes]</strong>;</li>
 </ul>
-
 <p>Ahora creamos la base de datos <strong>[dbpersonnes]</strong>:</p>
 <p><img src="images/1000000100000399000000DED7F1A0C3.png" width="585" height="141" style="width:15.49cm;height:3.734cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000399000000DED7F1A0C3.png" /></p>
-<p>Haga clic con el botón derecho en <strong>[23]</strong> y, a continuación, en <strong>[24-25]</strong> para crear una nueva base de datos. En la pestaña <strong>[26]</strong>, defina el nombre de la base de datos <strong>[27]</strong> y su propietario <strong>[admpersonnes] [28]</strong>.</p>
-<p><img src="images/10000001000003450000017741FD8F12.png" width="523" height="234" style="width:13.839cm;height:6.2cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003450000017741FD8F12.png" /></p>
+<p>Hacemos clic con el botón derecho en <strong>[23]</strong> y, a continuación, en <strong>[24-25]</strong> para crear una nueva base de datos. En la pestaña <strong>[26]</strong>, definimos el nombre de la base de datos <strong>[27]</strong> y su propietario <strong>[admpersonnes] [28]</strong>.</p>
+<p><img src="images/10000001000003450000017741FD8F12.png" width="523" height="234" style="width:13.839cm;height:6.202cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003450000017741FD8F12.png" /></p>
 <ul>
-  <li>En <b>[30]</b>, el código SQL para crear la base de datos;
-  </li>
-  <li>En <b>[31]</b>, tras confirmar con el asistente<b> [Guardar]</b>, se crea la base de datos <b>[dbpersonnes]</b>;
-  </li>
+<li>en <strong>[30]</strong>, el código SQL de creación de la base;</li>
+<li>en <strong>[31]</strong>, tras la validación del asistente <strong>[Save]</strong>, se crea la base <strong>[dbpersonnes]</strong>;</li>
 </ul>
-
-<p>Utilizaremos la base de datos <strong>[dbpersonnes]</strong> con scripts de Python.</p>
-<p><a id="toc48549061"></a>
-<a id="refheadingtoc2522152924280206"></a></p>
-<h2 id="173-instalacion-del-conector-de-python-para-el-sgbd-postgresql">17.3. <span style="color: #4f81bd">Instalación del conector de Python para el SGBD PostgreSQL</span></h2>
+<p>Vamos a utilizar la base <strong>[dbpersonnes]</strong> con scripts de Python.</p>
+<p><span id="toc48549061" name="toc48549061" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc2522152924280206" name="refheadingtoc2522152924280206" class="odt-bookmark-anchor"></span></p>
+<h2 id="173-instalacion-del-conector-python-de-sgbd-postgresql">17.3. <span style="color: #4f81bd">Instalación del conector Python de SGBD PostgreSQL</span></h2>
 <p><img src="images/10000001000003050000007C8CC0D4B2.png" width="448" height="72" style="width:11.852cm;height:1.901cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000003050000007C8CC0D4B2.png" /></p>
-<p>El diagrama anterior muestra un conector que vincula scripts de Python con el SGBD PostgreSQL. Hay varios disponibles. Instalaremos el conector <strong>[psycopg2]</strong>. Esto se realiza en un terminal de Python (independientemente del directorio en el que se abra el terminal). El conector se instala mediante el comando <strong>[pip install psycopg2]</strong>:</p>
+<p>En el esquema anterior se muestra un conector que establece el enlace entre los scripts de Python y SGBD PostgreSQL. Existen varios. Instalamos el conector <strong>[psycopg2]</strong>. Esto se hace en un terminal de Python (no importa en qué carpeta esté abierto dicho terminal). El conector se instala mediante el comando <strong>[pip install psycopg2]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content">(venv) C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\troiscouches\v01\tests&gt;<span style="background-color:#fff2cc">pip install psycopg2</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Collecting psycopg2</span></span>
@@ -1673,194 +1642,155 @@
 <span class="odt-code-line"><span class="odt-code-line-content">Successfully installed psycopg2-2.8.5</span></span>
 </code></pre></div>
 
-<p><a id="toc48549062"></a></p>
-<h2 id="174-portar-scripts-de-mysql-a-scripts-de-postgresql">17.4. <span style="color: #4f81bd">Portar scripts de MySQL a scripts de PostgreSQL</span></h2>
+<p><span id="toc48549062" name="toc48549062" class="odt-bookmark-anchor"></span></p>
+<h2 id="174-migracion-de-los-scripts-mysql-a-los-scripts-postgresql">17.4. <span style="color: #4f81bd">Migración de los scripts MySQL a los scripts PostgreSQL</span></h2>
 <p><img src="images/10000000000004CC0000021C60DF9970.png" width="537" height="236" style="width:14.199cm;height:6.244cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004CC0000021C60DF9970.png" /></p>
 <ul>
-  <li>Se duplica la carpeta <b>[1] </b>que contiene los scripts de MySQL (Ctrl-C / Ctrl-V) y, a continuación, se cambian los nombres de los archivos para que coincidan con su contenido;
-  </li>
+<li>La carpeta <strong>[1]</strong> de los scripts MySQL se duplica (Ctrl-C / Ctrl-V) y, a continuación, se cambian los nombres de los archivos, pero no su contenido;
+<span id="refheadingtoc2522172924280206" name="refheadingtoc2522172924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48549063" name="toc48549063" class="odt-bookmark-anchor"></span></li>
 </ul>
-<p><a id="refheadingtoc2522172924280206"></a>
-<a id="toc48549063"></a></p>
-<h3 id="1741-pgres_module">17.4.1. <span style="color: #4f81bd">[pgres_module]</span></h3>
-<p>Este módulo es una copia del módulo <strong>[mysql_module]</strong> (véase la sección <u><span style="color: #0563c1">|script </span></u><strong>[mysql-04]</strong><u><span style="color: #0563c1">: ejecución de un </span></u>archivo<u><span style="color: #0563c1"> de comandos </span></u>SQL|). Cambie las importaciones:</p>
+<h3 id="1741-modulo-pgres_module">17.4.1. <span style="color: #4f81bd"><strong>módulo</strong> [pgres_module]</span></h3>
+<p>Este módulo es una copia del módulo <strong>[mysql_module]</strong> (véase el apartado <u><span style="color: #0563c1">|script </span></u><strong>[mysql-04]</strong><u><span style="color: #0563c1">: ejecución de un archivo de comandos </span></u>SQL|). Se modifican las importaciones:</p>
 <p>En lugar de:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
-<span class="normal"><a href="#__codelineno-0-2">2</a></span>
-<span class="normal"><a href="#__codelineno-0-3">3</a></span>
-<span class="normal"><a href="#__codelineno-0-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="c1">#  imports</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">mysql.connector</span><span class="w"> </span><span class="kn">import</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">mysql.connector.connection</span><span class="w"> </span><span class="kn">import</span> <span class="n">MySQLConnection</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="kn">from</span><span class="w"> </span><span class="nn">mysql.connector.cursor</span><span class="w"> </span><span class="kn">import</span> <span class="n">MySQLCursor</span>
-</code></pre></div></td></tr></table></div>
-<p>escribimos:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
-<span class="normal"><a href="#__codelineno-1-2">2</a></span>
-<span class="normal"><a href="#__codelineno-1-3">3</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="c1">#  imports</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">psycopg2</span><span class="w"> </span><span class="kn">import</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">psycopg2.extensions</span><span class="w"> </span><span class="kn">import</span> <span class="n">connection</span><span class="p">,</span> <span class="n">cursor</span>
-</code></pre></div></td></tr></table></div>
-<p>La firma de la función <strong>[</strong><strong><span style="color: #000000">display_info</span></strong><strong>]</strong> era:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">mysql</span><span style="color:#000000">.</span><span style="color:#6f008a">connector</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> DatabaseError, InterfaceError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">mysql</span><span style="color:#000000">.</span><span style="color:#6f008a">connector</span><span style="color:#000000">.</span><span style="color:#6f008a">connection</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> MySQLConnection</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">mysql</span><span style="color:#000000">.</span><span style="color:#6f008a">connector</span><span style="color:#000000">.</span><span style="color:#6f008a">cursor</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> MySQLCursor</span></span></span>
+</code></pre></div>
+
+<p>se escribe:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">psycopg2</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> DatabaseError, InterfaceError</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">psycopg2</span><span style="color:#000000">.</span><span style="color:#6f008a">extensions</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> connection, cursor</span></span></span>
+</code></pre></div>
+
+<p>La firma de la función <strong>[afficher_infos]</strong> era:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> afficher_infos(<span style="color:#808080">curseur</span>: <span style="background-color:#fff2cc">MySQLCursor</span>):</span></span>
 </code></pre></div>
 
-<p>Queda así:</p>
+<p>Ahora es:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> afficher_infos(<span style="color:#808080">curseur</span>: <span style="background-color:#fff2cc">cursor</span>)</span></span>
 </code></pre></div>
 
-<p>La firma de la función <strong>[</strong><strong><span style="color: #000000">execute_list_of_commands</span></strong><strong>]</strong> era:</p>
+<p>La firma de la función <strong>[execute_list_of_commands]</strong> era:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> execute_list_of_commands(<span style="color:#808080">connexion</span>: <span style="background-color:#fff2cc">MySQLConnection</span>, <span style="color:#808080">sql_commands</span>: <span style="color:#2b91af">list</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                             <span style="color:#808080">suivi</span>: <span style="color:#2b91af">bool</span> = <span style="color:#0000ff">False</span>, <span style="color:#808080">arrêt</span>: <span style="color:#2b91af">bool</span> = <span style="color:#0000ff">True</span>, <span style="color:#808080">with_transaction</span>: <span style="color:#2b91af">bool</span> = <span style="color:#0000ff">True</span>)</span></span>
 </code></pre></div>
 
-<p>Ahora queda así:</p>
+<p>Pasa a ser:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> execute_list_of_commands(<span style="color:#808080">connexion</span>: <span style="background-color:#fff2cc">connection</span>, <span style="color:#808080">sql_commands</span>: <span style="color:#2b91af">list</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                             <span style="color:#808080">suivi</span>: <span style="color:#2b91af">bool</span> = <span style="color:#0000ff">False</span>, <span style="color:#808080">arrêt</span>: <span style="color:#2b91af">bool</span> = <span style="color:#0000ff">True</span>, <span style="color:#808080">with_transaction</span>: <span style="color:#2b91af">bool</span> = <span style="color:#0000ff">True</span>):</span></span>
 </code></pre></div>
 
-<p>Por lo demás, no hay más cambios.</p>
-<p><a id="refheadingtoc2522192924280206"></a>
-<a id="toc48549064"></a></p>
-<h3 id="1742-script-pgres_01">17.4.2. <span style="color: #4f81bd">script [pgres_01]</span></h3>
-<p>El script <strong>[pgres_01]</strong> es una copia del script <strong>[mysql_01]</strong> (véase la sección <u><span style="color: #0563c1">|script </span></u><strong>[mysql-01]</strong><u><span style="color: #0563c1">: conexión a una base de datos MySQL -</span></u> 1|). Se realizan los siguientes cambios:</p>
+<p>Por lo demás, no cambia nada.</p>
+<p><span id="refheadingtoc2522192924280206" name="refheadingtoc2522192924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48549064" name="toc48549064" class="odt-bookmark-anchor"></span></p>
+<h3 id="1742-script-pgres_01">17.4.2. <span style="color: #4f81bd"><strong>script</strong> [pgres_01]</span></h3>
+<p>El script <strong>[pgres_01]</strong> es una copia del script <strong>[mysql_01]</strong> (véase el apartado <u><span style="color: #0563c1">|script </span></u><strong>[mysql-01]</strong><u><span style="color: #0563c1">: conexión a una base de datos MySQL -</span></u> 1|). En él se realizan las siguientes modificaciones:</p>
 <p>En lugar de:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
-<span class="normal"><a href="#__codelineno-2-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="c1">#  import module mysql.connector</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">mysql.connector</span><span class="w"> </span><span class="kn">import</span> <span class="n">connect</span><span class="p">,</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span>
-</code></pre></div></td></tr></table></div>
-<p>Escribimos:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
-<span class="normal"><a href="#__codelineno-3-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="c1">#  psycopg2 module import</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">psycopg2</span><span class="w"> </span><span class="kn">import</span> <span class="n">connect</span><span class="p">,</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span>
-</code></pre></div></td></tr></table></div>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importación del módulo mysql.connector</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">mysql</span><span style="color:#000000">.</span><span style="color:#6f008a">connector</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> connect, DatabaseError, InterfaceError</span></span></span>
+</code></pre></div>
+
+<p>se escribe:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importación del módulo psycopg2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">psycopg2</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> connect, DatabaseError, InterfaceError</span></span></span>
+</code></pre></div>
+
 <p>El resto no cambia. Los resultados son los mismos que con MySQL.</p>
-<p><a id="refheadingtoc2522212924280206"></a>
-<a id="toc48549065"></a></p>
-<h3 id="1743-script-pgres_02">17.4.3. <span style="color: #4f81bd">script [pgres_02]</span></h3>
-<p>El script <strong>[pgres_02]</strong> es una copia del script <strong>[mysql_02]</strong> (véase la sección <u><span style="color: #0563c1">|script </span></u><strong>[mysql-02]</strong><u><span style="color: #0563c1">: conexión a una base de datos MySQL -</span></u> 2|). Realice los siguientes cambios:</p>
+<p><span id="refheadingtoc2522212924280206" name="refheadingtoc2522212924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48549065" name="toc48549065" class="odt-bookmark-anchor"></span></p>
+<h3 id="1743-script-pgres_02">17.4.3. <span style="color: #4f81bd"><strong>script</strong> [pgres_02]</span></h3>
+<p>El script <strong>[pgres_02]</strong> es una copia del script <strong>[mysql_02]</strong> (véase el apartado <u><span style="color: #0563c1">|script </span></u><strong>[mysql-02]</strong><u><span style="color: #0563c1">: conexión a una base de datos MySQL -</span></u> 2|). Se realizan las siguientes modificaciones:</p>
 <p>En lugar de:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1">1</a></span>
-<span class="normal"><a href="#__codelineno-4-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="c1">#  import module mysql.connector</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">mysql.connector</span><span class="w"> </span><span class="kn">import</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span><span class="p">,</span> <span class="n">connect</span>
-</code></pre></div></td></tr></table></div>
-<p>escribimos:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-5-1">1</a></span>
-<span class="normal"><a href="#__codelineno-5-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1"></a><span class="c1">#  psycopg2 module import</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">psycopg2</span><span class="w"> </span><span class="kn">import</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span><span class="p">,</span> <span class="n">connect</span>
-</code></pre></div></td></tr></table></div>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importación del módulo mysql.connector</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">mysql</span><span style="color:#000000">.</span><span style="color:#6f008a">connector</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> DatabaseError, InterfaceError, connect</span></span></span>
+</code></pre></div>
+
+<p>se escribe:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importación del módulo psycopg2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">psycopg2</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> DatabaseError, InterfaceError, connect</span></span></span>
+</code></pre></div>
+
 <p>Los resultados no son los mismos que los del script <strong>[mysql_02]</strong>:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-6-1">1</a></span>
-<span class="normal"><a href="#__codelineno-6-2">2</a></span>
-<span class="normal"><a href="#__codelineno-6-3">3</a></span>
-<span class="normal"><a href="#__codelineno-6-4">4</a></span>
-<span class="normal"><a href="#__codelineno-6-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1"></a>C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/databases/postgresql/pgres_02.py
-<a id="__codelineno-6-2" name="__codelineno-6-2"></a>Connexion MySQL réussie à la base database=dbpersonnes, host=localhost sous l&#39;identité user=admpersonnes, passwd=nobody
-<a id="__codelineno-6-3" name="__codelineno-6-3"></a>Déconnexion MySQL réussie
-<a id="__codelineno-6-4" name="__codelineno-6-4"></a>
-<a id="__codelineno-6-5" name="__codelineno-6-5"></a>Process finished with exit code 0
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span>
+<span class="normal"><a href="#__codelineno-0-3">3</a></span>
+<span class="normal"><a href="#__codelineno-0-4">4</a></span>
+<span class="normal"><a href="#__codelineno-0-5">5</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/databases/postgresql/pgres_02.py
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a>Connexion MySQL réussie à la base database=dbpersonnes, host=localhost sous l&#39;identité user=admpersonnes, passwd=nobody
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a>Déconnexion MySQL réussie
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a>
+<a id="__codelineno-0-5" name="__codelineno-0-5"></a>Process finished with exit code 0
 </code></pre></div></td></tr></table></div>
 <p>El script <strong>[pgres_02]</strong> es el siguiente:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-7-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-7-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-7-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-7-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-7-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-7-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-7-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-7-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-7-10">10</a></span>
-<span class="normal"><a href="#__codelineno-7-11">11</a></span>
-<span class="normal"><a href="#__codelineno-7-12">12</a></span>
-<span class="normal"><a href="#__codelineno-7-13">13</a></span>
-<span class="normal"><a href="#__codelineno-7-14">14</a></span>
-<span class="normal"><a href="#__codelineno-7-15">15</a></span>
-<span class="normal"><a href="#__codelineno-7-16">16</a></span>
-<span class="normal"><a href="#__codelineno-7-17">17</a></span>
-<span class="normal"><a href="#__codelineno-7-18">18</a></span>
-<span class="normal"><a href="#__codelineno-7-19">19</a></span>
-<span class="normal"><a href="#__codelineno-7-20">20</a></span>
-<span class="normal"><a href="#__codelineno-7-21">21</a></span>
-<span class="normal"><a href="#__codelineno-7-22">22</a></span>
-<span class="normal"><a href="#__codelineno-7-23">23</a></span>
-<span class="normal"><a href="#__codelineno-7-24">24</a></span>
-<span class="normal"><a href="#__codelineno-7-25">25</a></span>
-<span class="normal"><a href="#__codelineno-7-26">26</a></span>
-<span class="normal"><a href="#__codelineno-7-27">27</a></span>
-<span class="normal"><a href="#__codelineno-7-28">28</a></span>
-<span class="normal"><a href="#__codelineno-7-29">29</a></span>
-<span class="normal"><a href="#__codelineno-7-30">30</a></span>
-<span class="normal"><a href="#__codelineno-7-31">31</a></span>
-<span class="normal"><a href="#__codelineno-7-32">32</a></span>
-<span class="normal"><a href="#__codelineno-7-33">33</a></span>
-<span class="normal"><a href="#__codelineno-7-34">34</a></span>
-<span class="normal"><a href="#__codelineno-7-35">35</a></span>
-<span class="normal"><a href="#__codelineno-7-36">36</a></span>
-<span class="normal"><a href="#__codelineno-7-37">37</a></span>
-<span class="normal"><a href="#__codelineno-7-38">38</a></span>
-<span class="normal"><a href="#__codelineno-7-39">39</a></span>
-<span class="normal"><a href="#__codelineno-7-40">40</a></span>
-<span class="normal"><a href="#__codelineno-7-41">41</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1"></a><span class="c1">#  import module mysql.connector</span>
-<a id="__codelineno-7-2" name="__codelineno-7-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">psycopg2</span><span class="w"> </span><span class="kn">import</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span><span class="p">,</span> <span class="n">connect</span>
-<a id="__codelineno-7-3" name="__codelineno-7-3"></a>
-<a id="__codelineno-7-4" name="__codelineno-7-4"></a>
-<a id="__codelineno-7-5" name="__codelineno-7-5"></a><span class="c1"># ---------------------------------------------------------------------------------</span>
-<a id="__codelineno-7-6" name="__codelineno-7-6"></a><span class="k">def</span><span class="w"> </span><span class="nf">connexion</span><span class="p">(</span><span class="n">host</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">database</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">login</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">pwd</span><span class="p">:</span> <span class="nb">str</span><span class="p">):</span>
-<a id="__codelineno-7-7" name="__codelineno-7-7"></a>    <span class="c1">#  connects then disconnects (login,pwd) from the [database] server [host]</span>
-<a id="__codelineno-7-8" name="__codelineno-7-8"></a>    <span class="c1">#  throws DatabaseError exception if problem occurs</span>
-<a id="__codelineno-7-9" name="__codelineno-7-9"></a>    <span class="n">connexion</span> <span class="o">=</span> <span class="kc">None</span>
-<a id="__codelineno-7-10" name="__codelineno-7-10"></a>    <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-7-11" name="__codelineno-7-11"></a>        <span class="c1">#  connection</span>
-<a id="__codelineno-7-12" name="__codelineno-7-12"></a>        <span class="n">connexion</span> <span class="o">=</span> <span class="n">connect</span><span class="p">(</span><span class="n">host</span><span class="o">=</span><span class="n">host</span><span class="p">,</span> <span class="n">user</span><span class="o">=</span><span class="n">login</span><span class="p">,</span> <span class="n">password</span><span class="o">=</span><span class="n">pwd</span><span class="p">,</span> <span class="n">database</span><span class="o">=</span><span class="n">database</span><span class="p">)</span>
-<a id="__codelineno-7-13" name="__codelineno-7-13"></a>        <span class="nb">print</span><span class="p">(</span>
-<a id="__codelineno-7-14" name="__codelineno-7-14"></a>            <span class="sa">f</span><span class="s2">&quot;Connexion réussie à la base database=</span><span class="si">{</span><span class="n">database</span><span class="si">}</span><span class="s2">, host=</span><span class="si">{</span><span class="n">host</span><span class="si">}</span><span class="s2"> sous l&#39;identité user=</span><span class="si">{</span><span class="n">login</span><span class="si">}</span><span class="s2">, passwd=</span><span class="si">{</span><span class="n">pwd</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<a id="__codelineno-7-15" name="__codelineno-7-15"></a>    <span class="k">finally</span><span class="p">:</span>
-<a id="__codelineno-7-16" name="__codelineno-7-16"></a>        <span class="c1">#  close the connection if it has been opened</span>
-<a id="__codelineno-7-17" name="__codelineno-7-17"></a>        <span class="k">if</span> <span class="n">connexion</span><span class="p">:</span>
-<a id="__codelineno-7-18" name="__codelineno-7-18"></a>            <span class="n">connexion</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
-<a id="__codelineno-7-19" name="__codelineno-7-19"></a>            <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Déconnexion réussie</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span>
-<a id="__codelineno-7-20" name="__codelineno-7-20"></a>
-<a id="__codelineno-7-21" name="__codelineno-7-21"></a>
-<a id="__codelineno-7-22" name="__codelineno-7-22"></a><span class="c1">#  ---------------------------------------------- main</span>
-<a id="__codelineno-7-23" name="__codelineno-7-23"></a><span class="c1">#  login credentials</span>
-<a id="__codelineno-7-24" name="__codelineno-7-24"></a><span class="n">USER</span> <span class="o">=</span> <span class="s2">&quot;admpersonnes&quot;</span>
-<a id="__codelineno-7-25" name="__codelineno-7-25"></a><span class="n">PASSWD</span> <span class="o">=</span> <span class="s2">&quot;nobody&quot;</span>
-<a id="__codelineno-7-26" name="__codelineno-7-26"></a><span class="n">HOST</span> <span class="o">=</span> <span class="s2">&quot;localhost&quot;</span>
-<a id="__codelineno-7-27" name="__codelineno-7-27"></a><span class="n">DATABASE</span> <span class="o">=</span> <span class="s2">&quot;dbpersonnes&quot;</span>
-<a id="__codelineno-7-28" name="__codelineno-7-28"></a>
-<a id="__codelineno-7-29" name="__codelineno-7-29"></a><span class="c1">#  existing user login</span>
-<a id="__codelineno-7-30" name="__codelineno-7-30"></a><span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-7-31" name="__codelineno-7-31"></a>    <span class="n">connexion</span><span class="p">(</span><span class="n">host</span><span class="o">=</span><span class="n">HOST</span><span class="p">,</span> <span class="n">login</span><span class="o">=</span><span class="n">USER</span><span class="p">,</span> <span class="n">pwd</span><span class="o">=</span><span class="n">PASSWD</span><span class="p">,</span> <span class="n">database</span><span class="o">=</span><span class="n">DATABASE</span><span class="p">)</span>
-<a id="__codelineno-7-32" name="__codelineno-7-32"></a><span class="k">except</span> <span class="p">(</span><span class="n">InterfaceError</span><span class="p">,</span> <span class="n">DatabaseError</span><span class="p">)</span> <span class="k">as</span> <span class="n">erreur</span><span class="p">:</span>
-<a id="__codelineno-7-33" name="__codelineno-7-33"></a>    <span class="c1">#  error is displayed</span>
-<a id="__codelineno-7-34" name="__codelineno-7-34"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">erreur</span><span class="p">)</span>
-<a id="__codelineno-7-35" name="__codelineno-7-35"></a>
-<a id="__codelineno-7-36" name="__codelineno-7-36"></a><span class="c1">#  non-existent user login</span>
-<a id="__codelineno-7-37" name="__codelineno-7-37"></a><span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-7-38" name="__codelineno-7-38"></a>    <span class="n">connexion</span><span class="p">(</span><span class="n">host</span><span class="o">=</span><span class="n">HOST</span><span class="p">,</span> <span class="n">login</span><span class="o">=</span><span class="s2">&quot;xx&quot;</span><span class="p">,</span> <span class="n">pwd</span><span class="o">=</span><span class="s2">&quot;yy&quot;</span><span class="p">,</span> <span class="n">database</span><span class="o">=</span><span class="n">DATABASE</span><span class="p">)</span>
-<a id="__codelineno-7-39" name="__codelineno-7-39"></a><span class="k">except</span> <span class="p">(</span><span class="n">InterfaceError</span><span class="p">,</span> <span class="n">DatabaseError</span><span class="p">)</span> <span class="k">as</span> <span class="n">erreur</span><span class="p">:</span>
-<a id="__codelineno-7-40" name="__codelineno-7-40"></a>    <span class="c1">#  error is displayed</span>
-<a id="__codelineno-7-41" name="__codelineno-7-41"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">erreur</span><span class="p">)</span>
-</code></pre></div></td></tr></table></div>
-<p>Aunque las líneas 36-41 deberían haber mostrado un mensaje de error indicando que la conexión al SGBD falló, no se muestra nada. De hecho, tras investigar más a fondo, vemos que el código sí entra en el bloque <strong>[except]</strong> de las líneas 35-37, pero la variable <strong>[error]</strong> se establece en <strong>[None]</strong>. Esto ocurre con la versión 2.8.4 del conector <strong>[</strong><strong><span style="color: #6f008a">psycopg2</span></strong><strong>]</strong>.</p>
-<p>Podemos solucionar este problema escribiendo un mensaje genérico, aunque menos preciso:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-8-1">1</a></span>
-<span class="normal"><a href="#__codelineno-8-2">2</a></span>
-<span class="normal"><a href="#__codelineno-8-3">3</a></span>
-<span class="normal"><a href="#__codelineno-8-4">4</a></span>
-<span class="normal"><a href="#__codelineno-8-5">5</a></span>
-<span class="normal"><a href="#__codelineno-8-6">6</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1"></a><span class="c1">#  non-existent user login</span>
-<a id="__codelineno-8-2" name="__codelineno-8-2"></a><span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-8-3" name="__codelineno-8-3"></a>    <span class="n">connexion</span><span class="p">(</span><span class="n">host</span><span class="o">=</span><span class="n">HOST</span><span class="p">,</span> <span class="n">login</span><span class="o">=</span><span class="s2">&quot;xx&quot;</span><span class="p">,</span> <span class="n">pwd</span><span class="o">=</span><span class="s2">&quot;yy&quot;</span><span class="p">,</span> <span class="n">database</span><span class="o">=</span><span class="n">DATABASE</span><span class="p">)</span>
-<a id="__codelineno-8-4" name="__codelineno-8-4"></a><span class="k">except</span> <span class="p">(</span><span class="n">InterfaceError</span><span class="p">,</span> <span class="n">DatabaseError</span><span class="p">)</span> <span class="k">as</span> <span class="n">erreur</span><span class="p">:</span>
-<a id="__codelineno-8-5" name="__codelineno-8-5"></a>    <span class="c1">#  error is displayed</span>
-<a id="__codelineno-8-6" name="__codelineno-8-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Erreur de connexion à la base [</span><span class="si">{</span><span class="n">DATABASE</span><span class="si">}</span><span class="s2">] par l&#39;utilisateur [xx/yy]&quot;</span><span class="p">)</span>
-</code></pre></div></td></tr></table></div>
-<p>Los resultados son los siguientes:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importación del módulo mysql.connector</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">psycopg2</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> DatabaseError, InterfaceError, connect</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------------------------------------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> connexion(</span><span style="color:#808080">host</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">database</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">login</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">pwd</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># conecta y luego desconecta (login,pwd) la base de datos [database] del servidor [host]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># lanza la excepción DatabaseError si hay algún problema</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    connexion = </span><span style="color:#0000ff">None</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># conexión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        connexion = connect(host=</span><span style="color:#808080">host</span><span style="color:#000000">, user=</span><span style="color:#808080">login</span><span style="color:#000000">, password=</span><span style="color:#808080">pwd</span><span style="color:#000000">, database=</span><span style="color:#808080">database</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        print(</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#a31515">f&quot;Connexion réussie à la base database={database}, host={host} sous l&#x27;identité user={login}, passwd={pwd}&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cerrar la conexión si se ha abierto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> connexion:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            connexion.close()</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            print(</span><span style="color:#a31515">&quot;Déconnexion réussie\n&quot;</span><span style="color:#000000">)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------------------- main</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># datos de acceso</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">USER = </span><span style="color:#a31515">&quot;admpersonnes&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">PASSWD = </span><span style="color:#a31515">&quot;nobody&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">HOST = </span><span style="color:#a31515">&quot;localhost&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">DATABASE = </span><span style="color:#a31515">&quot;dbpersonnes&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># conectar un usuario existente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    connexion(host=HOST, login=USER, pwd=PASSWD, database=DATABASE)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> (InterfaceError, DatabaseError) </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># conexión de un usuario inexistente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    connexion(host=HOST, login=</span><span style="color:#a31515">&quot;xx&quot;</span><span style="color:#000000">, pwd=</span><span style="color:#a31515">&quot;yy&quot;</span><span style="color:#000000">, database=DATABASE)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> (InterfaceError, DatabaseError) </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
+</code></pre></div>
+
+<p>Aunque las líneas 36-41 deberían haber mostrado un mensaje de error indicando que la conexión con SGBD había fallado, no se muestra nada. De hecho, al investigar el asunto, se observa que se pasa correctamente al <strong>[except]</strong> de las líneas 35-37, pero que la variable <strong>[erreur]</strong> tiene el valor <strong>[None]</strong>. Esto ocurre con la versión 2.8.4 del conector <strong>[psycopg2]</strong>.</p>
+<p>Se puede solucionar este problema escribiendo un mensaje genérico, aunque menos preciso:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># conexión de un usuario inexistente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    connexion(host=HOST, login=</span><span style="color:#a31515">&quot;xx&quot;</span><span style="color:#000000">, pwd=</span><span style="color:#a31515">&quot;yy&quot;</span><span style="color:#000000">, database=DATABASE)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> (InterfaceError, DatabaseError) </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;Erreur de connexion à la base </span><span style="font-weight:bold;color:#a31515">[{DATABASE}]</span><span style="color:#a31515"> par l&#x27;utilisateur </span><span style="font-weight:bold;color:#a31515">[xx/yy]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
+</code></pre></div>
+
+<p>Los resultados son entonces los siguientes:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/databases/postgresql/pgres_02.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Connexion réussie à la base database=dbpersonnes, host=localhost sous l&#x27;identité user=admpersonnes, passwd=nobody</span></span>
@@ -1871,23 +1801,23 @@
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc2522232924280206"></a>
-<a id="toc48549066"></a></p>
-<h3 id="1744-script-pgres_03">17.4.4. <span style="color: #4f81bd">script [pgres_03]</span></h3>
-<p>El script <strong>[pgres_03]</strong> es una copia del script <strong>[mysql_03]</strong> (véase la sección <u><span style="color: #0563c1">|script </span></u><strong>[mysql-03]</strong><u><span style="color: #0563c1">: creación de una </span></u>tabla MySQL|). Se le han realizado los siguientes cambios:</p>
+<p><span id="refheadingtoc2522232924280206" name="refheadingtoc2522232924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48549066" name="toc48549066" class="odt-bookmark-anchor"></span></p>
+<h3 id="1744-script-pgres_03">17.4.4. <span style="color: #4f81bd"><strong>script</strong> [pgres_03]</span></h3>
+<p>El script <strong>[pgres_03]</strong> es una copia del script <strong>[mysql_03]</strong> (véase el apartado <u><span style="color: #0563c1">|script </span></u><strong>[mysql-03]</strong><u><span style="color: #0563c1">: creación de una tabla </span></u>MySQL|). En él se realizan las siguientes modificaciones:</p>
 <p>En lugar de:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> <span style="color:#6f008a">mysql</span>.<span style="color:#6f008a">connector</span> <span style="color:#0000ff">import</span> DatabaseError, InterfaceError, connect</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> <span style="color:#6f008a">mysql</span>.<span style="color:#6f008a">connector</span>.<span style="color:#6f008a">connection</span> <span style="color:#0000ff">import</span> MySQLConnection</span></span>
 </code></pre></div>
 
-<p>escribimos:</p>
+<p>se escribe:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> <span style="color:#6f008a">psycopg2</span> <span style="color:#0000ff">import</span> DatabaseError, InterfaceError, connect</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> <span style="color:#6f008a">psycopg2</span>.<span style="color:#6f008a">extensions</span> <span style="color:#0000ff">import</span> connection</span></span>
 </code></pre></div>
 
-<p>Además, la firma de la función <strong>[</strong><strong><span style="color: #000000">execute_sql</span></strong><strong>]</strong>, que era:</p>
+<p>Por otra parte, la firma de la función <strong>[execute_sql],</strong> que era:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> execute_sql(<span style="color:#808080">connexion</span>: MySQLConnection, <span style="color:#808080">update</span>: <span style="color:#2b91af">str</span>):</span></span>
 </code></pre></div>
@@ -1897,7 +1827,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> execute_sql(<span style="color:#808080">connexion</span>: connection, <span style="color:#808080">update</span>: <span style="color:#2b91af">str</span>):</span></span>
 </code></pre></div>
 
-<p>El resto permanece sin cambios. El resultado es el siguiente:</p>
+<p>El resto no cambia. El resultado es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/databases/postgresql/pgres_03.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">create table personnes (id int PRIMARY KEY, prenom varchar(30) NOT NULL, nom varchar(30) NOT NULL, age integer NOT NULL, unique(nom,prenom))  : <span style="background-color:#fff2cc">requête réussie</span></span></span>
@@ -1905,33 +1835,27 @@
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
-<p>Puede verificar la existencia de la tabla <strong>[people]</strong> utilizando la herramienta de administración <strong>[pgAdmin]</strong>:</p>
+<p>Se puede comprobar la presencia de la tabla <strong>[personnes]</strong> con la herramienta de administración <strong>[pgAdmin]</strong>:</p>
 <p><img src="images/10000000000004DE0000046766E0BCA6.png" width="559" height="506" style="width:14.79cm;height:13.377cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004DE0000046766E0BCA6.png" /></p>
-<p><a id="refheadingtoc2522252924280206"></a>
-<a id="toc48549067"></a></p>
-<h3 id="1745-script-pgres_04">17.4.5. <span style="color: #4f81bd">script [pgres_04]</span></h3>
-<p>El script <strong>[pgres_04]</strong> es una copia del script <strong>[mysql_04]</strong> (véase la sección <u><span style="color: #0563c1">|script </span></u><strong>[mysql-04]</strong><u><span style="color: #0563c1">: ejecución de un </span></u>archivo<u><span style="color: #0563c1"> de comandos </span></u>SQL|). Utiliza el módulo <strong>[</strong><strong><span style="color: #6f008a">pgres_module</span></strong><strong>]</strong>:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-9-1">1</a></span>
-<span class="normal"><a href="#__codelineno-9-2">2</a></span>
-<span class="normal"><a href="#__codelineno-9-3">3</a></span>
-<span class="normal"><a href="#__codelineno-9-4">4</a></span>
-<span class="normal"><a href="#__codelineno-9-5">5</a></span>
-<span class="normal"><a href="#__codelineno-9-6">6</a></span>
-<span class="normal"><a href="#__codelineno-9-7">7</a></span>
-<span class="normal"><a href="#__codelineno-9-8">8</a></span>
-<span class="normal"><a href="#__codelineno-9-9">9</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1"></a><span class="c1">#  retrieve application configuration</span>
-<a id="__codelineno-9-2" name="__codelineno-9-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">config_04</span>
-<a id="__codelineno-9-3" name="__codelineno-9-3"></a>
-<a id="__codelineno-9-4" name="__codelineno-9-4"></a><span class="n">config</span> <span class="o">=</span> <span class="n">config_04</span><span class="o">.</span><span class="n">configure</span><span class="p">()</span>
-<a id="__codelineno-9-5" name="__codelineno-9-5"></a>
-<a id="__codelineno-9-6" name="__codelineno-9-6"></a><span class="c1">#  syspath is configured - imports can be made</span>
-<a id="__codelineno-9-7" name="__codelineno-9-7"></a><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
-<a id="__codelineno-9-8" name="__codelineno-9-8"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pgres_module</span><span class="w"> </span><span class="kn">import</span> <span class="n">execute_file_of_commands</span>
-<a id="__codelineno-9-9" name="__codelineno-9-9"></a><span class="kn">from</span><span class="w"> </span><span class="nn">psycopg2</span><span class="w"> </span><span class="kn">import</span> <span class="n">connect</span><span class="p">,</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span>
-</code></pre></div></td></tr></table></div>
-<p>El resto permanece sin cambios.</p>
-<p>Creamos una configuración <strong>[pgres pgres-04 without_transaction]</strong> tal y como se hizo en la sección <a href="#scriptmysql-04"><u><span style="color: #0563c1">|script [mysql-04]: ejecución de un</span></u></a> archivo<a href="#scriptmysql-04"><u><span style="color: #0563c1"> de comandos</span></u></a> SQL|. También creamos una configuración <strong>[pgres pgres-04 with_transaction]</strong>.</p>
-<p>Al ejecutar la configuración <strong>[pgres pgres-04 without_transaction]</strong> se obtienen los siguientes resultados:</p>
+<p><span id="refheadingtoc2522252924280206" name="refheadingtoc2522252924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48549067" name="toc48549067" class="odt-bookmark-anchor"></span></p>
+<h3 id="1745-script-pgres_04">17.4.5. <span style="color: #4f81bd"><strong>script</strong> [pgres_04]</span></h3>
+<p>El script <strong>[pgres_04]</strong> es una copia del script <strong>[mysql_04]</strong> (véase el apartado <u><span style="color: #0563c1">|script </span></u><strong>[mysql-04]</strong><u><span style="color: #0563c1">: ejecución de un archivo de órdenes </span></u>SQL|). Utiliza el módulo <strong>[pgres_module]</strong>:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># recuperar la configuración de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config_04</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">config = </span><span style="color:#6f008a">config_04</span><span style="color:#000000">.configure()</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="background-color:#fff2cc;color:#6f008a">pgres_module</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> execute_file_of_commands</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="background-color:#fff2cc;color:#6f008a">psycopg2</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> connect, DatabaseError, InterfaceError</span></span></span>
+</code></pre></div>
+
+<p>El resto no cambia.</p>
+<p>Se crea una configuración <strong>[pgres pgres-04 without_transaction]</strong> tal y como se hizo en el apartado <a href="uso-de-sgbd-mysql.html#scriptmysql-04"><u><span style="color: #0563c1">|script [mysql-04]: ejecución de un archivo de órdenes</span></u></a> SQL|. Del mismo modo, se crea una configuración <strong>[pgres pgres-04 with_transaction]</strong>.</p>
+<p>La ejecución de la configuración <strong>[pgres pgres-04 without_transaction]</strong> da los siguientes resultados:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/databases/postgresql/<span style="background-color:#fff2cc">pgres_04.py false</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">--------------------------------------------------------------------</span></span>
@@ -2013,13 +1937,11 @@
 </code></pre></div>
 
 <ul>
-  <li>Línea 5: Tuvimos que modificar el comando para eliminar la tabla<b> [people]</b>. A diferencia del conector MySQL, el conector PostgreSQL lanza una excepción si la tabla que se va a eliminar no existe. El comando<b> [drop table] </b>tiene una variante<b>, [drop table if exists], </b>que no lanza una excepción si la tabla no existe. La hemos utilizado aquí. Este es un ejemplo en el que dos SGBD no se comportan de la misma manera en situaciones similares;
-  </li>
+<li>línea 5: ha sido necesario modificar el comando de eliminación de la tabla <strong>[personnes]</strong>. A diferencia del conector de MySQL, el conector de PostgreSQL lanza una excepción si la tabla que se va a eliminar no existe. El comando <strong>[drop table]</strong> tiene una variante, <strong>[drop table if exists],</strong> que no lanza una excepción si la tabla no existe. La hemos utilizado aquí. Se trata de un ejemplo en el que dos SGBD no se comportan de la misma manera en situaciones análogas;</li>
 </ul>
-
-<p>La tabla <strong>[people]</strong> en la herramienta <strong>[pgAdmin]</strong> es la siguiente:</p>
-<p><img src="images/10000000000006310000022E6AD52E07.png" width="691" height="243" style="width:18.292cm;height:6.44cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006310000022E6AD52E07.png" /></p>
-<p>Al ejecutar la configuración <strong>[pgres pgres_04 with_transaction]</strong> se obtienen los siguientes resultados:</p>
+<p>La tabla <strong>[personnes]</strong> en la herramienta <strong>[pgAdmin]</strong> es la siguiente:</p>
+<p><img src="images/10000000000006310000022E6AD52E07.png" width="691" height="243" style="width:18.292cm;height:6.438cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000006310000022E6AD52E07.png" /></p>
+<p>La ejecución de la configuración <strong>[pgres pgres_04 with_transaction]</strong> da los siguientes resultados:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/databases/postgresql/<span style="background-color:#fff2cc">pgres_04.py true</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">--------------------------------------------------------------------</span></span>
@@ -2055,44 +1977,41 @@
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
-<p>La tabla <strong>[people]</strong> en la herramienta <strong>[pgAdmin]</strong> es la siguiente:</p>
+<p>La tabla <strong>[personnes]</strong> en la herramienta <strong>[pgAdmin]</strong> es la siguiente:</p>
 <p><img src="images/10000000000003F6000002C0A2F89F20.png" width="442" height="307" style="width:11.689cm;height:8.116cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003F6000002C0A2F89F20.png" /></p>
-<p>Aquí, el resultado difiere del obtenido con MySQL. Si ejecutamos los scripts en las mismas condiciones —es decir, tras ejecutar el script sin una transacción—, obtenemos los siguientes resultados:</p>
+<p>En este caso, el resultado es diferente al obtenido con MySQL. Si se ejecutan los scripts en las mismas condiciones, es decir, tras ejecutar el script sin transacción, se obtienen los siguientes resultados:</p>
 <ul>
-  <li>Con MySQL, la tabla<b> [people] </b>está vacía;
-  </li>
-  <li>con PostgreSQL, la tabla<b> [people] </b>no está vacía;
-  </li>
+<li>con MySQL, la tabla <strong>[personnes]</strong> está vacía;</li>
+<li>con PostgreSQL, la tabla <strong>[personnes]</strong> no lo está;</li>
 </ul>
-
-<p>La diferencia radica en las distintas formas en que estos dos SGBD revierten la transacción:</p>
+<p>La diferencia radica en las distintas formas en que estos dos SGBD deshacen la transacción:</p>
 <ul>
-  <li>MySQL no revierte los comandos <b>[drop table] </b>y <b>[create table]</b>. Al final, nos quedamos con una tabla<b> [people] </b>vacía;
-  </li>
-  <li>PostgreSQL revierte los comandos <b>[drop table] </b>y <b>[create table]</b>. La tabla se restaura al estado en el que se encontraba antes de que se ejecutara el script con una transacción;
-  </li>
+<li>MySQL no revoca las órdenes <strong>[drop table]</strong> y <strong>[create table]</strong>. Nos encontramos con una tabla <strong>[personnes]</strong> vacía;</li>
+<li>PostgreSQL revoca las órdenes <strong>[drop table]</strong> y <strong>[create table]</strong>. La tabla vuelve al estado en el que se encontraba antes de la ejecución del script con transacción;
+<span id="refheadingtoc2522272924280206" name="refheadingtoc2522272924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48549068" name="toc48549068" class="odt-bookmark-anchor"></span></li>
 </ul>
-<p><a id="refheadingtoc2522272924280206"></a>
-<a id="toc48549068"></a></p>
-<h3 id="1746-script-pgres_05">17.4.6. <span style="color: #4f81bd">script [pgres_05]</span></h3>
-<p>El script <strong>[pgres_05]</strong> es una copia del script <strong>[mysql_05]</strong> (véase la sección <u><span style="color: #0563c1">|script </span></u><strong>[mysql-05]</strong><u><span style="color: #0563c1">: uso de </span></u>consultas parametrizadas|). El script se modifica de la siguiente manera:</p>
+<h3 id="1746-script-pgres_05">17.4.6. <span style="color: #4f81bd"><strong>script</strong> [pgres_05]</span></h3>
+<p>El script <strong>[pgres_05]</strong> es una copia del script <strong>[mysql_05]</strong> (véase el apartado <u><span style="color: #0563c1">|script </span></u><strong>[mysql-05]</strong><u><span style="color: #0563c1">: uso de consultas </span></u>parametrizadas|). El script se modifica de la siguiente manera:</p>
 <p>En lugar de:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-10-1">1</a></span>
-<span class="normal"><a href="#__codelineno-10-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1"></a><span class="c1">#  imports</span>
-<a id="__codelineno-10-2" name="__codelineno-10-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">mysql.connector</span><span class="w"> </span><span class="kn">import</span> <span class="n">connect</span><span class="p">,</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span>
-</code></pre></div></td></tr></table></div>
-<p>escribimos:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-11-1">1</a></span>
-<span class="normal"><a href="#__codelineno-11-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1"></a><span class="c1">#  imports</span>
-<a id="__codelineno-11-2" name="__codelineno-11-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">psycopg2</span><span class="w"> </span><span class="kn">import</span> <span class="n">connect</span><span class="p">,</span> <span class="n">DatabaseError</span><span class="p">,</span> <span class="n">InterfaceError</span>
-</code></pre></div></td></tr></table></div>
-<p>El resto permanece sin cambios.</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">mysql</span><span style="color:#000000">.</span><span style="color:#6f008a">connector</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> connect, DatabaseError, InterfaceError</span></span></span>
+</code></pre></div>
+
+<p>se escribe:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">psycopg2</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> connect, DatabaseError, InterfaceError</span></span></span>
+</code></pre></div>
+
+<p>El resto no cambia.</p>
 <p>Los resultados obtenidos en <strong>[pgAdmin]</strong> son los siguientes:</p>
 <p><img src="images/10000000000003F50000029C1102C03E.png" width="442" height="291" style="width:11.689cm;height:7.708cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003F50000029C1102C03E.png" /></p>
-<p><a id="refheadingtoc2522292924280206"></a>
-<a id="toc48549069"></a></p>
+<p><span id="refheadingtoc2522292924280206" name="refheadingtoc2522292924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48549069" name="toc48549069" class="odt-bookmark-anchor"></span></p>
 <h2 id="175-conclusion">17.5. <span style="color: #4f81bd">Conclusión</span></h2>
-<p>Portar los scripts de MySQL a scripts de PostgreSQL fue relativamente fácil. Se trata de una excepción. Los dos SGBD no admiten las mismas convenciones de nomenclatura para los objetos SQL (bases de datos, tablas, columnas, restricciones, tipos de datos, etc.) y tienen extensiones SQL incompatibles… Para garantizar una portabilidad sencilla, hay que ceñirse al estándar SQL en ambos casos sin intentar utilizar las extensiones propietarias del SGBD. Esto va en detrimento del rendimiento.</p>
+<p>La migración de los scripts MySQL a los scripts PostgreSQL se ha llevado a cabo con bastante facilidad. Se trata de una excepción. Los dos SGBD no admiten las mismas reglas de nomenclatura de los objetos SQL (bases, tablas, columnas, restricciones, tipos de datos…), tienen extensiones SQL incompatibles… Para garantizar una portabilidad sencilla, hay que ceñirse en ambos casos al estándar SQL sin intentar utilizar las extensiones propietarias de SGBD. Esto se hace entonces a expensas del rendimiento.</p>
 
 
 
