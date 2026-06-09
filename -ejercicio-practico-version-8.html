@@ -1442,14 +1442,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1596,17 +1596,17 @@
 <p>La arquitectura de la aplicación no cambia:</p>
 <p><img src="images/10000000000003BE000003E50F9DB416.png" width="419" height="436" style="width:11.083cm;height:11.532cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003BE000003E50F9DB416.png" /></p>
 <p><span id="toc48549198" name="toc48549198" class="odt-bookmark-anchor"></span></p>
-<h2 id="252-el-servidor-web">25.2. <span style="color: #4f81bd"><strong>El servidor web</strong></span></h2>
-<p>La estructura de directorios de los scripts del servidor es la siguiente:</p>
+<h2 id="252-el-servidor-web">25.2. <span style="color: #4f81bd">El servidor web</span></h2>
+<p>El árbol de scripts del servidor es el siguiente:</p>
 <p><img src="images/100000000000019000000205E9DBED3E.png" width="175" height="226" style="width:4.63cm;height:5.985cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019000000205E9DBED3E.png" /></p>
 <p>La carpeta <strong>[http-servers/03]</strong> se obtiene inicialmente copiando la carpeta <strong>[http-servers/02]</strong>. A continuación, se realizan modificaciones.</p>
 <p><span id="toc48549199" name="toc48549199" class="odt-bookmark-anchor"></span></p>
 <h3 id="2521-la-configuracion">25.2.1. <span style="color: #4f81bd">La configuración</span></h3>
-<p>Es la misma que en la <a href="ejercicio-practico-version-7.html#configuration1"><u><span style="color: #0563c1">|version</span></u></a> anterior| con algunas modificaciones en el script <strong>[config]</strong>:</p>
+<p>Es la misma que en el <a href="ejercicio-practico-version-7.html#configuration1"><u><span style="color: #0563c1">|version</span></u></a> anterior| con algunas modificaciones en el script <strong>[config]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
-<span class="odt-code-line"><span class="odt-code-line-content"># dependencias absolutas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dépendances absolues</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    absolute_dependencies = </span><span style="font-weight:bold;color:#000000">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># archivos de proyecto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># dossiers du projet</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># BaseEntity, MyException</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;color:#a31515">f&quot;{root_dir}/classes/02/entities&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># InterfaceImpôtsDao, InterfaceImpôtsMétier, InterfaceImpôtsUi</span></span></span>
@@ -1617,13 +1617,13 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;color:#a31515">f&quot;{root_dir}/impots/v05/services&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># AdminData, ImpôtsError, TaxPayer</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;color:#a31515">f&quot;{root_dir}/impots/v04/entities&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># Constantes, rangos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># Constantes, Tranches</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;color:#a31515">f&quot;{root_dir}/impots/v05/entities&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># index_controller</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold;background-color:#fff2cc;color:#a31515">f&quot;{script_dir}/../controllers&quot;</span><span style="font-weight:bold;color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="font-weight:bold;color:#000000"># scripts [config_database, config_layers]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        script_dir,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># Registrador, SendAdminMail</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># Logger, SendAdminMail</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="background-color:#fff2cc;color:#a31515">f&quot;{root_dir}/impots/http-servers/02/utilities&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
 </code></pre></div>
@@ -1634,13 +1634,14 @@
   <li>línea 21: utilizamos las utilidades del <a href="ejercicio-practico-version-7.html#lesutilitaires"><u><span style="color: #0563c1">|version</span></u></a> anterior| ;
   </li>
 </ul>
+
 <p><span id="toc48549200" name="toc48549200" class="odt-bookmark-anchor"></span></p>
 <h3 id="2522-el-script-principal-main">25.2.2. <span style="color: #4f81bd"><strong>El script principal</strong> [main]</span></h3>
-<p>El nuevo script <strong>[main]</strong> introduce algunas modificaciones en el script principal <strong>[main]</strong> de la version anterior:</p>
+<p>El nuevo script <strong>[main]</strong> introduce algunas modificaciones en el script principal <strong>[main]</strong> del anterior version:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
-<span class="odt-code-line"><span class="odt-code-line-content"># se puede iniciar la aplicación Flask</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># l&#x27;application Flask peut démarrer</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">app = Flask(__name__)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># clave secreta de sesión</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># clé secrète de la session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#000000">app.secret_key</span><span style="color:#000000"> = </span><span style="color:#6f008a">os</span><span style="color:#000000">.urandom(12).hex()</span></span></span>
 </code></pre></div>
 
@@ -1651,23 +1652,23 @@
 
 <p>A continuación, ya no se solicitan los datos fiscales en el código de <strong>[main]</strong>. Se eliminan las siguientes líneas:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># recuperación de datos de las autoridades fiscales</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># recuperación de datos de la administración tributaria</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">erreur = </span><span style="color:#0000ff">False</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># admindata serán datos de aplicación de sólo lectura</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># admindata será un dato de ámbito de aplicación de solo lectura</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;admindata&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;layers&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;dao&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">.get_admindata()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># registro de éxitos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># registro de éxito</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    logger.write(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[serveur]</span><span style="color:#a31515"> connexion à la base de données réussie\n&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> ex:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># observamos el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se registra el error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    erreur = </span><span style="color:#0000ff">True</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># registro de errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    log = </span><span style="color:#a31515">f&quot;L&#x27;erreur suivante s&#x27;est produite : {ex}&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># consola</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(log)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># archivo de registro</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># archivo de registros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    logger.write(</span><span style="color:#a31515">f&quot;{log}\n&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># correo al administrador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># correo electrónico al administrador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    send_adminmail(</span><span style="color:#6f008a">config</span><span style="color:#000000">, log)</span></span></span>
 </code></pre></div>
 
@@ -1675,7 +1676,7 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> <span style="color:#6f008a">flask</span> <span style="color:#0000ff">import</span> request, Flask, <span style="background-color:#fff2cc">session</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">….        </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # la solicitud es ejecutada por un controlador</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # se ejecuta la consulta mediante un controlador</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        résultat, status_code = <span style="color:#6f008a">index_controller</span>.execute(request, <span style="background-color:#fff2cc">session</span>, <span style="color:#6f008a">config</span>)</span></span>
 </code></pre></div>
 
@@ -1687,60 +1688,60 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">os</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">re</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">threading</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">flask_api</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> status</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">werkzeug</span><span style="color:#000000">.</span><span style="color:#6f008a">local</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> LocalProxy</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL set: /?married=xx&amp;children=yy&amp;salary=zz</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL configurada: /?casado=xx&amp;hijos=yy&amp;salario=zz</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">AdminData</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">AdminData</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsError</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> execute(</span><span style="color:#808080">request</span><span style="color:#000000">: LocalProxy, </span><span style="background-color:#fff2cc;color:#808080">session</span><span style="color:#000000">: LocalProxy, </span><span style="color:#808080">config</span><span style="color:#000000">: </span><span style="color:#2b91af">dict</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">tuple</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># dependencias</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">TaxPayer</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">TaxPayer</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># inicialmente sin errores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># al principio sin errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    erreurs = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ¿errores?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ¿Hay errores?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> erreurs:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se devuelve una respuesta de error al cliente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se devuelve un mensaje de error al cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> {</span><span style="color:#a31515">&quot;réponse&quot;</span><span style="color:#000000">: {</span><span style="color:#a31515">&quot;erreurs&quot;</span><span style="color:#000000">: erreurs}}, status.HTTP_400_BAD_REQUEST</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># sin errores, podemos trabajar</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># recuperar el config asociado al hilo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># sin errores, se puede trabajar</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se recupera el config asociado al hilo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#2b91af">thread_name</span><span style="color:#000000"> = </span><span style="color:#6f008a">threading</span><span style="color:#000000">.current_thread().name</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    logger = </span><span style="color:#808080">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#2b91af">thread_name</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;config&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;logger&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecutar la solicitud</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se ejecuta la consulta</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    réponse = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el caso más sencillo - admindata ya está en sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el caso más sencillo: admindata ya está en sesión</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="background-color:#fff2cc;color:#808080">session</span><span style="color:#000000">.get(</span><span style="color:#a31515">&#x27;client_id&#x27;</span><span style="color:#000000">) </span><span style="color:#0000ff">is</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#0000ff">None</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># recuperamos la información de la sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se recupera la información de la sesión</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            client_id = </span><span style="background-color:#fff2cc;color:#808080">session</span><span style="color:#000000">.get(</span><span style="color:#a31515">&#x27;client_id&#x27;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            admindata = </span><span style="color:#2b91af">AdminData</span><span style="color:#000000">().fromdict(</span><span style="background-color:#fff2cc;color:#808080">session</span><span style="color:#000000">.get(</span><span style="color:#a31515">&#x27;admindata&#x27;</span><span style="color:#000000">))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># registro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            logger.write(</span><span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[index_controller]</span><span style="color:#a31515"> client </span><span style="font-weight:bold;color:#a31515">[{client_id}]</span><span style="color:#a31515">, données fiscales prises en session\n&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># recuperación de datos de las autoridades fiscales</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># recuperación de los datos de la administración tributaria</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            admindata = </span><span style="color:#808080">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;layers&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;dao&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">.get_admindata()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># sesión admindata</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># inicio de sesión de admindata</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="background-color:#fff2cc;color:#808080">session</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;admindata&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000"> = admindata.asdict()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># damos un número al cliente y lo introducimos en la sesión</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># esto nos permitirá rastrearlo en los registros del servidor</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se asigna un número al cliente y se introduce dicho número en la sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># esto nos permitirá realizar un seguimiento en los registros del servidor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            client_id = </span><span style="color:#6f008a">os</span><span style="color:#000000">.urandom(12).hex()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="background-color:#fff2cc;color:#808080">session</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;client_id&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000"> = client_id</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># registro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            logger.write(</span><span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[index_controller]</span><span style="color:#a31515"> client </span><span style="font-weight:bold;color:#a31515">[{client_id}]</span><span style="color:#a31515">, données fiscales prises dans la couche dao\n&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cálculo de impuestos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cálculo del impuesto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        taxpayer = </span><span style="color:#2b91af">TaxPayer</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&#x27;marié&#x27;</span><span style="color:#000000">: marié, </span><span style="color:#a31515">&#x27;enfants&#x27;</span><span style="color:#000000">: enfants, </span><span style="color:#a31515">&#x27;salaire&#x27;</span><span style="color:#000000">: salaire})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;layers&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;métier&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">.calculate_tax(taxpayer, admindata)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># devolvemos la respuesta al cliente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se envía la respuesta al cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> {</span><span style="color:#a31515">&quot;réponse&quot;</span><span style="color:#000000">: {</span><span style="color:#a31515">&quot;result&quot;</span><span style="color:#000000">: taxpayer.asdict()}}, status.HTTP_200_OK</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">except</span><span style="color:#000000"> (</span><span style="color:#2b91af">BaseException</span><span style="color:#000000">, </span><span style="color:#2b91af">ImpôtsError</span><span style="color:#000000">) </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># devolvemos la respuesta al cliente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se envía la respuesta al cliente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> {</span><span style="color:#a31515">&quot;réponse&quot;</span><span style="color:#000000">: {</span><span style="color:#a31515">&quot;erreurs&quot;</span><span style="color:#000000">: </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">f&quot;{erreur}&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">}}, status.HTTP_500_INTERNAL_SERVER_ERROR</span></span></span>
 </code></pre></div>
 
@@ -1749,13 +1750,13 @@
   </li>
   <li>líneas 35-38: si el cliente tiene una sesión, esta contiene dos claves:
     <ul>
-      <li><b>[client_id]</b>: un n.º de cliente (línea 37);
+      <li><b>[client_id]</b>: un número de cliente (línea 37);
       </li>
       <li><b>[admindata]</b>: los datos de la administración tributaria en forma de diccionario (línea 38);
       </li>
     </ul>
   </li>
-  <li>línea 35: se comprueba si la sesión contiene alguna de las dos claves esperadas;
+  <li>línea 35: se comprueba si la sesión tiene alguna de las dos claves esperadas;
   </li>
   <li>líneas 42-51: caso en el que la sesión del cliente aún no se ha inicializado;
     <ul>
@@ -1782,6 +1783,7 @@
     </ul>
   </li>
 </ul>
+
 <p><span id="toc48549202" name="toc48549202" class="odt-bookmark-anchor"></span></p>
 <h2 id="253-el-cliente-web">25.3. <span style="color: #4f81bd">El cliente web</span></h2>
 <p><img src="images/1000000000000208000001F24E91AAF1.png" width="227" height="218" style="width:6.01cm;height:5.756cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000208000001F24E91AAF1.png" /></p>
@@ -1791,25 +1793,25 @@
 <p>La capa <strong>[dao]</strong> está implementada por la siguiente clase <strong>[ImpôtsDaoWithHttpSession]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">requests</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">flask_api</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> status</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">myutils</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> decode_flask_session</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">AbstractImpôtsDao</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">AbstractImpôtsDao</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">AdminData</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">AdminData</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsError</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">InterfaceImpôtsMétier</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">InterfaceImpôtsMétier</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">TaxPayer</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">TaxPayer</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsDaoWithHttpSession</span><span style="color:#000000">(</span><span style="color:#2b91af">AbstractImpôtsDao</span><span style="color:#000000">, </span><span style="color:#2b91af">InterfaceImpôtsMétier</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fabricante</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># constructor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">config</span><span style="color:#000000">: </span><span style="color:#2b91af">dict</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># inicialización de los padres</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># inicialización del elemento principal</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#2b91af">AbstractImpôtsDao</span><span style="color:#000000">.__init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">config</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># guardar elementos de configuración</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># almacenamiento de elementos de la configuración</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># config general</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.__config = </span><span style="color:#808080">config</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># servidor</span></span></span>
@@ -1818,64 +1820,64 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.__debug = </span><span style="color:#808080">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;debug&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># registrador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.__logger = </span><span style="color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># galletas</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cookies</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="background-color:#fff2cc;color:#808080">self</span><span style="background-color:#fff2cc;color:#000000">.__cookies</span><span style="color:#000000"> = </span><span style="color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># método no utilizado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> get_admindata(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">AdminData</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">pass</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo de impuestos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo del impuesto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> calculate_tax(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">taxpayer</span><span style="color:#000000">: </span><span style="color:#2b91af">TaxPayer</span><span style="color:#000000">, </span><span style="color:#808080">admindata</span><span style="color:#000000">: </span><span style="color:#2b91af">AdminData</span><span style="color:#000000"> = </span><span style="color:#0000ff">None</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># dejamos que suban las excepciones</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># parámetros get</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se permite que se propaguen las excepciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># parámetros de get</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        params = {</span><span style="color:#a31515">&quot;marié&quot;</span><span style="color:#000000">: </span><span style="color:#808080">taxpayer</span><span style="color:#000000">.marié, </span><span style="color:#a31515">&quot;enfants&quot;</span><span style="color:#000000">: </span><span style="color:#808080">taxpayer</span><span style="color:#000000">.enfants, </span><span style="color:#a31515">&quot;salaire&quot;</span><span style="color:#000000">: </span><span style="color:#808080">taxpayer</span><span style="color:#000000">.salaire}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># conexión con autenticación Auth Basic ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿Conexión con autenticación Auth Basic?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__config_server</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;authBasic&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            response = </span><span style="color:#6f008a">requests</span><span style="color:#000000">.get(</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># URL del servidor consultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#808080">self</span><span style="color:#000000">.__config_server</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;urlServer&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># parámetros URL</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># parámetros del URL</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                params=params,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># autenticación básica</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># autenticación Basic</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                auth=(</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                    </span><span style="color:#808080">self</span><span style="color:#000000">.__config_server</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;user&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;login&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                    </span><span style="color:#808080">self</span><span style="color:#000000">.__config_server</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;user&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;password&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">),</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="background-color:#fff2cc;color:#000000">cookies</span><span style="color:#000000">=</span><span style="color:#808080">self</span><span style="color:#000000">.__cookies)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># conexión sin autenticación básica Auth</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># conexión sin autenticación Auth Basic</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            response = </span><span style="color:#6f008a">requests</span><span style="color:#000000">.get(</span><span style="color:#808080">self</span><span style="color:#000000">.__config_server</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;urlServer&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">, params=params, </span><span style="background-color:#fff2cc;color:#000000">cookies</span><span style="color:#000000">=</span><span style="color:#808080">self</span><span style="color:#000000">.__cookies)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># recuperar las cookies de la respuesta, si las hay</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se recuperan las cookies de la respuesta, si las hay</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> response.cookies:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="background-color:#fff2cc;color:#808080">self</span><span style="background-color:#fff2cc;color:#000000">.__cookies</span><span style="color:#000000"> = response.cookies</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># recuperar la cookie de sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se recupera la cookie de sesión</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            session_cookie = response.cookies.get(</span><span style="color:#a31515">&#x27;session&#x27;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># lo descodificamos para registrarlo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se descodifica para iniciar sesión</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> session_cookie:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># registrador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__logger:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                    </span><span style="color:#808080">self</span><span style="color:#000000">.__logger = </span><span style="color:#808080">self</span><span style="color:#000000">.__config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;logger&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># registramos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000"># se inicia sesión</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#808080">self</span><span style="color:#000000">.__logger.write(</span><span style="color:#a31515">f&quot;cookie de session={decode_flask_session(session_cookie)}\n&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># modo debug ?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿modo debug?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__debug:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># registrador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__logger:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#808080">self</span><span style="color:#000000">.__logger = </span><span style="color:#808080">self</span><span style="color:#000000">.__config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;logger&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># registramos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se está registrando</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__logger.write(</span><span style="color:#a31515">f&quot;{response.text}\n&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># código de estado de la respuesta HTTP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        status_code = response.status_code</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ponemos la respuesta jSON en un diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se guarda la respuesta jSON en un diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        résultat = response.json()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># error si el código de estado es distinto de 200 OK</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> status_code != status.HTTP_200_OK:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># sabemos que los errores estaban asociados a la clave [erreurs] de la respuesta</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se sabe que los errores se han asociado a la clave [erreurs] de la respuesta</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsError</span><span style="color:#000000">(87, résultat</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;réponse&#x27;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&#x27;erreurs&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># sabemos que el resultado estaba asociado a la clave [result] de la respuesta</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># modificar el parámetro de entrada con este resultado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se sabe que el resultado se ha asociado a la clave [result] de la respuesta</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se modifica el parámetro de entrada con este resultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">taxpayer</span><span style="color:#000000">.fromdict(résultat</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;réponse&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;result&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
@@ -1896,8 +1898,8 @@
   </li>
 </ul>
 
-<p>Ahora hay que recordar que la capa <strong>[dao]</strong> se ejecutará simultáneamente en varios subprocesos. Por lo tanto, hay que revisar todas las propiedades de la instancia de clase y ver si el acceso simultáneo a estas propiedades plantea algún problema. Aquí hemos añadido la propiedad <strong>[self.__cookies]</strong>, en la línea 30. Esta propiedad se modifica en la línea 59. Por lo tanto, tenemos un acceso de escritura a un dato compartido por todos los subprocesos. Sin embargo, este acceso plantea un problema: cada subproceso que representa a un cliente determinado tiene su propia cookie de sesión. De hecho, en ella hay un número de cliente (=hilo) único para cada cliente. Si no hacemos nada, el hilo T2 puede sobrescribir las cookies del hilo T1.</p>
-<p>Ya hemos visto un método para gestionar este problema: se pueden crear en el archivo <strong>[config]</strong>, pasado como parámetro al constructor (línea 17), claves diferentes para cada subproceso. Por ejemplo, se puede utilizar como clave el nombre del subproceso:</p>
+<p>Ahora hay que recordar que la capa <strong>[dao]</strong> se ejecutará simultáneamente en varios subprocesos. Por lo tanto, hay que revisar todas las propiedades de la instancia de clase y comprobar si el acceso simultáneo a estas propiedades plantea algún problema. Aquí hemos añadido la propiedad <strong>[self.__cookies]</strong>, en la línea 30. Esta propiedad se modifica en la línea 59. Por lo tanto, tenemos un acceso de escritura a un dato compartido por todos los subprocesos. Sin embargo, este acceso plantea un problema: cada subproceso que representa a un cliente determinado tiene su propia cookie de sesión. De hecho, en ella hay un número de cliente (=hilo) único para cada cliente. Si no hacemos nada, el hilo T2 puede sobrescribir las cookies del hilo T1.</p>
+<p>Ya hemos visto un método para gestionar este problema: se pueden crear, en el archivo <strong>[config]</strong> pasado como parámetro al constructor (línea 17), claves diferentes para cada subproceso. Por ejemplo, se puede utilizar como clave el nombre del subproceso:</p>
 <ul>
   <li>en la línea 59, se podría escribir:
   </li>
@@ -1927,25 +1929,25 @@
 <p>En él se define la función <strong>[decode_flask_session]</strong> de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> decode_flask_session(<span style="color:#808080">cookie</span>: <span style="color:#2b91af">str</span>) -&gt; <span style="color:#2b91af">str</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # fuente : https://www.kirsle.net/wizards/flask-session.cgi</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # fuente: https://www.kirsle.net/wizards/flask-session.cgi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    compressed = <span style="color:#0000ff">False</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    payload = <span style="color:#808080">cookie</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> payload.startswith(<span style="color:#a31515">&#x27;.&#x27;</span>):</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        compressed = <span style="color:#0000ff">True</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        payload = payload<span style="font-weight:bold">[1:]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    data = payload.split(<span style="color:#a31515">&quot;.&quot;</span>)<span style="font-weight:bold">[0]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    data = base64_decode(data)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> compressed:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        data = <span style="color:#6f008a">zlib</span>.decompress(data)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> data.decode(<span style="color:#a31515">&quot;utf-8&quot;</span>)</span></span>
 </code></pre></div>
 
 <ul>
-  <li>línea 2: el URL donde encontré esta función;
+  <li>línea 2: URL, donde encontré esta función;
   </li>
   <li>línea 1: el parámetro <b>[cookie] </b>es la cadena de caracteres asociada a la clave <b>[session] </b>en el diccionario de cookies recibidas por un cliente web;
   </li>
@@ -1976,20 +1978,21 @@
   <li>línea 1: hay que estar en la carpeta <b>[packages] </b>para escribir esta instrucción;
   </li>
 </ul>
+
 <h4 id="25313-la-clase-impotsdaowithhttpsessionfactory">25.3.1.3. <span style="color: #4f81bd"><strong>La clase</strong> [ImpôtsDaoWithHttpSessionFactory]</span></h4>
 <p>La clase <strong>[ImpôtsDaoWithHttpSessionFactory]</strong> es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span>ImpôtsDaoWithHttpSession<span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsDaoWithHttpSession</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsDaoWithHttpSessionFactory</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">config</span><span style="color:#000000">: </span><span style="color:#2b91af">dict</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el parámetro</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se almacena el parámetro</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.__config = </span><span style="color:#808080">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> new_instance(</span><span style="color:#808080">self</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># renderizar una instancia de la capa [dao]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se devuelve una instancia de la capa [dao]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsDaoWithHttpSession</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">.__config)</span></span></span>
 </code></pre></div>
 
@@ -1997,18 +2000,19 @@
   <li>La clase <b>[ImpôtsDaoWithHttpSessionFactory] </b>permite crear una nueva implementación de la capa <b>[dao] </b>con el método <b>[new_instance] </b>de las líneas 10-12;
   </li>
 </ul>
+
 <p><span id="toc48549204" name="toc48549204" class="odt-bookmark-anchor"></span></p>
 <h3 id="2532-la-configuracion">25.3.2. <span style="color: #4f81bd">La configuración</span></h3>
 <p>El script <strong>[config_layers],</strong> que configura las capas del cliente web, se modifica de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(<span style="color:#808080">config</span>: <span style="color:#2b91af">dict</span>) -&gt; <span style="color:#2b91af">dict</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # instanciación de capas de aplicación</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # instanciación de las capas de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    # capa dao</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">ImpôtsDaoWithHttpSessionFactory</span> <span style="color:#0000ff">import</span> <span style="color:#2b91af">ImpôtsDaoWithHttpSessionFactory</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    dao_factory = <span style="color:#2b91af">ImpôtsDaoWithHttpSessionFactory</span>(<span style="color:#808080">config</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # hacemos la configuración de la capa</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # se establece la configuración de las capas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;dao_factory&quot;</span>: dao_factory</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
@@ -2020,30 +2024,31 @@
   <li>líneas 9-11: se devuelve la configuración de las capas;
   </li>
 </ul>
+
 <p><span id="toc48549205" name="toc48549205" class="odt-bookmark-anchor"></span></p>
 <h3 id="2533-el-script-principal-del-cliente">25.3.3. <span style="color: #4f81bd">El script principal del cliente</span></h3>
 <p>El script <strong>[main]</strong> evoluciona de la siguiente manera con respecto al anterior version:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure({})</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># dependencias</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">ImpôtsError</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">ImpôtsError</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">random</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">threading</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Logger</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> Logger</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ejecución de la capa [dao] en un hilo</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># contribuyentes es una lista de contribuyentes</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución de la capa [dao] en un subproceso</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># taxpayers es una lista de contribuyentes</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> thread_function(</span><span style="color:#808080">thread_dao</span><span style="color:#000000">, </span><span style="color:#808080">logger</span><span style="color:#000000">, </span><span style="color:#808080">taxpayers</span><span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lista de hilos cliente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># lista de subprocesos del cliente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">threads = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">logger = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># código</span></span>
@@ -2052,26 +2057,26 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    l_taxpayers = len(taxpayers)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">while</span><span style="color:#000000"> i &lt; len(taxpayers):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cada hilo debe tener su propia capa [dao] para gestionar correctamente su cookie de sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cada subproceso debe tener su propia capa [dao] para gestionar correctamente su cookie de sesión</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="background-color:#fff2cc;color:#000000">thread_dao = dao_factory.new_instance()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># crear el hilo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se crea el hilo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        thread = </span><span style="color:#6f008a">threading</span><span style="color:#000000">.</span><span style="color:#2b91af">Thread</span><span style="color:#000000">(target=thread_function, args=(</span><span style="background-color:#fff2cc;color:#000000">thread_dao</span><span style="color:#000000">, logger, thread_taxpayers))</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># añadirlo a la lista de hilos en el script principal</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se añade a la lista de subprocesos del script principal</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        threads.append(thread)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se lanza el hilo - esta operación es asíncrona - no se espera el resultado del hilo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se inicia el subproceso (esta operación es asíncrona); no se espera el resultado del subproceso</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        thread.start()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># el subproceso principal espera a que terminen todos los subprocesos que ha iniciado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># el hilo principal espera a que finalicen todos los hilos que ha iniciado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">…</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de errores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur suivante s&#x27;est produite : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cerrar el registrador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se cierra el registrador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> logger:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        logger.close()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># hemos terminado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se ha terminado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">&quot;Travail terminé...&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fin de los hilos que podrían seguir existiendo si nos detuviéramos por error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fin de los subprocesos que aún podrían existir si se ha detenido por un error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
 </code></pre></div>
 
@@ -2079,9 +2084,10 @@
   <li>líneas 29-30: cada subproceso tiene su capa <b>[dao]</b>;
   </li>
 </ul>
+
 <p><span id="toc48549206" name="toc48549206" class="odt-bookmark-anchor"></span></p>
 <h3 id="2534-ejecucion-del-cliente">25.3.4. <span style="color: #4f81bd">Ejecución del cliente</span></h3>
-<p>Se inicia el servidor web, se inicia SGBD, se inicia el servidor de correo <strong>[hMailServer]</strong>. A continuación, se inicia el script <strong>[main]</strong> del cliente web. Los registros de ejecución en <strong>[data/logs/logs.txt]</strong> son entonces los siguientes:</p>
+<p>Se inicia el servidor web, se inicia el SGBD, se inicia el servidor de correo <strong>[hMailServer]</strong>. A continuación, se inicia el script <strong>[main]</strong> del cliente web. Los registros de ejecución en <strong>[data/logs/logs.txt]</strong> son entonces los siguientes:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.478511, Thread-1 : début du thread <span style="font-weight:bold">[</span><span style="font-weight:bold;background-color:#fff2cc">Thread-1</span><span style="font-weight:bold">]</span> avec 1 contribuable(s)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.479111, Thread-1 : début du calcul de l&#x27;impôt de {&quot;id&quot;: 1, &quot;marié&quot;: &quot;oui&quot;, &quot;enfants&quot;: 2, &quot;salaire&quot;: 55555}</span></span>
@@ -2164,20 +2170,20 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:39.187366, MainThread : <span style="font-weight:bold">[serveur]</span> démarrage du serveur</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:40.439093, MainThread : <span style="font-weight:bold">[serveur]</span> démarrage du serveur</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.502011, Thread-2 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=3&amp;salaire=50000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.502011, Thread-2 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=3&amp;salaire=50000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.504049, Thread-2 : <span style="font-weight:bold">[index]</span> mis en pause du thread pendant 1 seconde(s)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.505452, Thread-3 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=2&amp;salaire=55555&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.505452, Thread-3 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=2&amp;salaire=55555&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.506257, Thread-3 : <span style="font-weight:bold">[index]</span> mis en pause du thread pendant 1 seconde(s)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.507292, Thread-4 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=non&amp;enfants=0&amp;salaire=100000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.507292, Thread-4 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=non&amp;enfants=0&amp;salaire=100000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.507292, Thread-4 : <span style="font-weight:bold">[index]</span> mis en pause du thread pendant 1 seconde(s)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.508301, Thread-5 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=2&amp;salaire=50000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.508301, Thread-5 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=2&amp;salaire=50000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.509293, Thread-5 : <span style="font-weight:bold">[index]</span> mis en pause du thread pendant 1 seconde(s)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.511808, Thread-6 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=non&amp;enfants=3&amp;salaire=100000&#x27; [GET]&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.517604, Thread-7 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=3&amp;salaire=200000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.511808, Thread-6 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=non&amp;enfants=3&amp;salaire=100000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.517604, Thread-7 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=3&amp;salaire=200000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.517604, Thread-7 : <span style="font-weight:bold">[index]</span> mis en pause du thread pendant 1 seconde(s)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.719504, Thread-6 : <span style="font-weight:bold">[index_controller]</span> client <span style="font-weight:bold">[</span><span style="font-weight:bold;background-color:#fff2cc">fa3c83b82761c83e13217967</span><span style="font-weight:bold">]</span>, données fiscales prises dans <span style="background-color:#fff2cc">la couche dao</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.720003, Thread-6 : <span style="font-weight:bold">[index]</span> {&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;marié&#x27;: &#x27;non&#x27;, &#x27;enfants&#x27;: 3, &#x27;salaire&#x27;: 100000, &#x27;impôt&#x27;: 16782, &#x27;surcôte&#x27;: 7176, &#x27;taux&#x27;: 0.41, &#x27;décôte&#x27;: 0, &#x27;réduction&#x27;: 0}}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.736108, Thread-8 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=3&amp;salaire=100000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.736108, Thread-8 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=3&amp;salaire=100000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:46.736108, Thread-8 : <span style="font-weight:bold">[index]</span> mis en pause du thread pendant 1 seconde(s)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.506709, Thread-2 : <span style="font-weight:bold">[index_controller]</span> client <span style="font-weight:bold">[700e3f5dc808c7c48f0c9007]</span>, données fiscales prises dans la couche dao</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.507216, Thread-2 : <span style="font-weight:bold">[index]</span> {&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;marié&#x27;: &#x27;oui&#x27;, &#x27;enfants&#x27;: 3, &#x27;salaire&#x27;: 50000, &#x27;impôt&#x27;: 0, &#x27;surcôte&#x27;: 0, &#x27;taux&#x27;: 0.14, &#x27;décôte&#x27;: 720, &#x27;réduction&#x27;: 0}}}</span></span>
@@ -2189,17 +2195,17 @@
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.514939, Thread-5 : <span style="font-weight:bold">[index]</span> {&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;marié&#x27;: &#x27;oui&#x27;, &#x27;enfants&#x27;: 2, &#x27;salaire&#x27;: 50000, &#x27;impôt&#x27;: 1384, &#x27;surcôte&#x27;: 0, &#x27;taux&#x27;: 0.14, &#x27;décôte&#x27;: 384, &#x27;réduction&#x27;: 347}}}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.520727, Thread-7 : <span style="font-weight:bold">[index_controller]</span> client <span style="font-weight:bold">[38499b63076516c02f2770ec]</span>, données fiscales prises dans la couche dao</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.523162, Thread-7 : <span style="font-weight:bold">[index]</span> {&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;marié&#x27;: &#x27;oui&#x27;, &#x27;enfants&#x27;: 3, &#x27;salaire&#x27;: 200000, &#x27;impôt&#x27;: 42842, &#x27;surcôte&#x27;: 17283, &#x27;taux&#x27;: 0.41, &#x27;décôte&#x27;: 0, &#x27;réduction&#x27;: 0}}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.530835, Thread-9 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=non&amp;enfants=2&amp;salaire=100000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.530835, Thread-9 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=non&amp;enfants=2&amp;salaire=100000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.531736, Thread-9 : <span style="font-weight:bold">[index_controller]</span> client <span style="font-weight:bold">[700e3f5dc808c7c48f0c9007]</span>, données fiscales prises en session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.531905, Thread-9 : <span style="font-weight:bold">[index]</span> {&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;marié&#x27;: &#x27;non&#x27;, &#x27;enfants&#x27;: 2, &#x27;salaire&#x27;: 100000, &#x27;impôt&#x27;: 19884, &#x27;surcôte&#x27;: 4480, &#x27;taux&#x27;: 0.41, &#x27;décôte&#x27;: 0, &#x27;réduction&#x27;: 0}}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.541899, Thread-10 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=2&amp;salaire=30000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.541899, Thread-10 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=2&amp;salaire=30000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.542488, Thread-10 : <span style="font-weight:bold">[index_controller]</span> client <span style="font-weight:bold">[9e14a5d4a3057f69ab95ab2d]</span>, données fiscales prises en session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.542488, Thread-10 : <span style="font-weight:bold">[index]</span> {&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;marié&#x27;: &#x27;oui&#x27;, &#x27;enfants&#x27;: 2, &#x27;salaire&#x27;: 30000, &#x27;impôt&#x27;: 0, &#x27;surcôte&#x27;: 0, &#x27;taux&#x27;: 0.0, &#x27;décôte&#x27;: 0, &#x27;réduction&#x27;: 0}}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.553628, Thread-11 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=non&amp;enfants=0&amp;salaire=200000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.553628, Thread-11 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=non&amp;enfants=0&amp;salaire=200000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.553628, Thread-11 : <span style="font-weight:bold">[index]</span> mis en pause du thread pendant 1 seconde(s)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.736910, Thread-8 : <span style="font-weight:bold">[index_controller]</span> client <span style="font-weight:bold">[</span><span style="font-weight:bold;background-color:#fff2cc">fa3c83b82761c83e13217967</span><span style="font-weight:bold">]</span>, données fiscales prises en <span style="background-color:#fff2cc">session</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.737191, Thread-8 : <span style="font-weight:bold">[index]</span> {&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;marié&#x27;: &#x27;oui&#x27;, &#x27;enfants&#x27;: 3, &#x27;salaire&#x27;: 100000, &#x27;impôt&#x27;: 9200, &#x27;surcôte&#x27;: 2180, &#x27;taux&#x27;: 0.3, &#x27;décôte&#x27;: 0, &#x27;réduction&#x27;: 0}}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.748226, Thread-12 : [index] requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=5&amp;salaire=100000&#x27; [GET]&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.748226, Thread-12 : <span style="font-weight:bold">[index]</span> requête : &lt;Request &#x27;http://127.0.0.1:5000/?marié=oui&amp;enfants=5&amp;salaire=100000&#x27; <span style="font-weight:bold">[GET]</span>&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:47.748226, Thread-12 : <span style="font-weight:bold">[index]</span> mis en pause du thread pendant 1 seconde(s)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:48.554695, Thread-11 : <span style="font-weight:bold">[index_controller]</span> client <span style="font-weight:bold">[9e14a5d4a3057f69ab95ab2d]</span>, données fiscales prises en session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">2020-07-25 10:21:48.555070, Thread-11 : <span style="font-weight:bold">[index]</span> {&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;marié&#x27;: &#x27;non&#x27;, &#x27;enfants&#x27;: 0, &#x27;salaire&#x27;: 200000, &#x27;impôt&#x27;: 64210, &#x27;surcôte&#x27;: 7498, &#x27;taux&#x27;: 0.45, &#x27;décôte&#x27;: 0, &#x27;réduction&#x27;: 0}}}</span></span>
@@ -2208,9 +2214,9 @@
 </code></pre></div>
 
 <ul>
-  <li>encontramos el cliente <b>[fa3c83b82761c83e13217967] </b>por primera vez en la línea 14: para calcular el impuesto, el servidor tuvo que buscar en la base de datos los datos de la administración tributaria;
+  <li>El cliente <b>[fa3c83b82761c83e13217967]</b> aparece por primera vez en la línea 14: para calcular el impuesto, el servidor tuvo que recuperar de la base de datos los datos de la administración tributaria;
   </li>
-  <li>luego se encuentra el cliente <b>[fa3c83b82761c83e13217967] </b>en la línea 36. En esta ocasión, el servidor encuentra los datos de la administración tributaria en la sesión, lo que le evita un acceso, posiblemente costoso, a la capa <b>[dao]</b>;
+  <li>luego volvemos a encontrar al cliente <b>[fa3c83b82761c83e13217967] </b>en la línea 36. En esta ocasión, el servidor encuentra los datos de la administración tributaria en la sesión, lo que le evita un acceso, posiblemente costoso, a la capa <b>[dao]</b>;
   </li>
   <li>encontramos al cliente <b>[fa3c83b82761c83e13217967] </b>por tercera vez en la línea 42, donde, una vez más, el servidor utiliza la sesión del cliente;
   </li>
@@ -2232,49 +2238,49 @@
 <p>La clase de prueba <strong>[TestHttpClientDao]</strong> es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span>unittest</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span>Logger<span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Logger</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">TestHttpClientDao</span><span style="color:#000000">(</span>unittest<span style="color:#000000">.</span><span style="color:#2b91af">TestCase</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> test_1(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#0000ff">None</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span>TaxPayer<span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">TaxPayer</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># { &#x27;casado&#x27;: &#x27;sí&#x27;, &#x27;hijos&#x27;: 2, &#x27;salario&#x27;: 55555,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># impuesto: 2814, recargo: 0, descuento: 0, reducción: 0, tipo: 0,14}</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># {&#x27;casado&#x27;: &#x27;sí&#x27;, &#x27;hijos&#x27;: 2, &#x27;salario&#x27;: 55555,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># &#x27;impuesto&#x27;: 2814, &#x27;recargo&#x27;: 0, &#x27;descuento&#x27;: 0, &#x27;reducción&#x27;: 0, &#x27;tipo&#x27;: 0,14}</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        taxpayer = </span><span style="color:#2b91af">TaxPayer</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;marié&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;oui&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;enfants&quot;</span><span style="color:#000000">: 2, </span><span style="color:#a31515">&quot;salaire&quot;</span><span style="color:#000000">: 55555})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        dao.calculate_tax(taxpayer)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># consulte</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># verificación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertAlmostEqual(taxpayer.impôt, 2815, delta=1)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertEqual(taxpayer.décôte, 0)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertEqual(taxpayer.réduction, 0)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertAlmostEqual(taxpayer.taux, 0.14, delta=0.01)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.assertEqual(taxpayer.surcôte, 0)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> __name__ == </span><span style="color:#a31515">&#x27;__main__&#x27;</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># configurar la aplicación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se configura la aplicación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span>config</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>config<span style="color:#000000"> = </span>config<span style="color:#000000">.configure({})</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># registrador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    logger = </span><span style="color:#2b91af">Logger</span><span style="color:#000000">(</span>config<span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;logsFilename&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se almacena en el config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se almacena en config</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>config<span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;logger&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000"> = logger</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># recuperar la fábrica de capas [dao]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se recupera la fábrica de la capa [dao]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    dao_factory = </span>config<span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;layers&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&quot;dao_factory&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># crear una instancia de la capa [dao]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se crea una instancia de la capa [dao]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    dao = dao_factory.new_instance()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecutar los métodos de prueba</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecutamos los métodos de prueba</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">&quot;tests en cours...&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>unittest<span style="color:#000000">.</span>main<span style="color:#000000">()</span></span></span>
 </code></pre></div>
 
 <ul>
-  <li>Se crea una <a href="ejercicio-practico-version-6.html#testsdela"><u><span style="color: #0563c1">|configuración de</span></u></a> ejecución| para esta prueba;
+  <li>Creamos una <a href="ejercicio-practico-version-6.html#testsdela"><u><span style="color: #0563c1">|configuración de</span></u></a> ejecución| para esta prueba;
   </li>
   <li>se inicia el servidor web con todo su entorno;
   </li>
@@ -2289,9 +2295,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content">...........</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">----------------------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#bdd6ee">Ran 11 tests</span> in 3.392s</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">OK</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 

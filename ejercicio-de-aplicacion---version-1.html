@@ -599,10 +599,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#814-calculo-de-la-reduccion-de-impuestos" class="md-nav__link">
+  <a href="#814-calculo-de-la-reduccion-fiscal" class="md-nav__link">
     <span class="md-ellipsis">
       
-        8.1.4. Cálculo de la reducción de impuestos
+        8.1.4. Cálculo de la reducción fiscal
       
     </span>
   </a>
@@ -1519,14 +1519,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1683,7 +1683,7 @@
 <p><span id="toc48548964" name="toc48548964" class="odt-bookmark-anchor"></span>
 <span id="refheadingtoc185625971629160" name="refheadingtoc185625971629160" class="odt-bookmark-anchor"></span>
 <span id="calculdelimpot" name="calculdelimpot" class="odt-bookmark-anchor"></span></p>
-<h3 id="811-calculo-del-impuesto-bruto">8.1.1. <span style="color: #4f81bd">Cálculo del impuesto bruto</span></h3>
+<h3 id="811-calculo-del-impuesto-bruto">8.1.1. <span style="color: #4f81bd"><strong>Cálculo del impuesto bruto</strong></span></h3>
 <p>El impuesto bruto se puede calcular de la siguiente manera:</p>
 <p>En primer lugar, se calcula el número de participaciones del contribuyente:</p>
 <ul>
@@ -1695,7 +1695,7 @@
 <ul>
 <li>nbParts=1+nbEnfants*0,5+(n.º de hijos-2)*0,5 si el empleado no está casado;</li>
 <li>nbParts = 2 + nbEnfants * 0,5 + (nbEnfants - 2) * 0,5 si está casado;<ul>
-<li>donde <em>nbEnfants</em> es su número de hijos;</li>
+<li>donde <em>nbEnfants</em> es el número de hijos;</li>
 </ul>
 </li>
 <li>se calcula la renta imponible <strong>R = 0,9 * S,</strong> donde <em>S</em> es el salario anual;</li>
@@ -1704,7 +1704,7 @@
 </ul>
 <table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">9964</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">0</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">0</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">27519</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">0,14</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">1394,96</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">73779</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">0,3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">5798</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">156 244</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">0,4</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">13913,69</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">0</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">0,45</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">20163,45</div></td></tr></table>
 
-<p>Cada línea tiene tres campos: <em>campo1</em>, <em>campo2</em> y <em>campo3</em>. Para calcular el impuesto I, se busca la primera línea en la que <em>QF ≤ campo1</em> y se toman los valores de esa línea. Por ejemplo, para un empleado casado con dos hijos y un salario anual S de <strong>50 000</strong> euros:</p>
+<p>Cada línea tiene 3 campos: <em>champ1</em>, <em>champ2</em>, <em>champ3</em>. Para calcular el impuesto I, se busca la primera línea en la que <em>QF &lt;= campo1</em> y se toman los valores de esa línea. Por ejemplo, para un empleado casado con dos hijos y un salario anual S de <strong>50 000</strong> euros:</p>
 <p>Renta imponible: R=0,9*S=45 000</p>
 <p>Número de cuotas: nbParts=2+2*0,5=3</p>
 <p>Cotización familiar: QF=45 000/3=15 000</p>
@@ -1722,10 +1722,10 @@
 <span id="plafonnementduquotient" name="plafonnementduquotient" class="odt-bookmark-anchor"></span></p>
 <h3 id="812-limite-maximo-del-coeficiente-familiar">8.1.2. <span style="color: #4f81bd"><strong>Límite máximo del coeficiente familiar</strong></span></h3>
 <p>Para saber si se aplica el límite máximo del coeficiente familiar QF, se vuelve a calcular el impuesto bruto sin los hijos. Siguiendo con el ejemplo del asalariado casado con dos hijos y un salario anual S de <strong>50 000</strong> euros:</p>
-<p>Renta imponible: R=0,9*S=45 000</p>
+<p>Renta imponible: R = 0,9 * S = 45 000</p>
 <p>Número de partes: nbParts=2 (ya no se cuentan los hijos)</p>
 <p>Cotización familiar: QF = 45 000 / 2 = 22 500</p>
-<p>La primera línea en la que QF &lt;= campo1 es la siguiente:</p>
+<p>La primera línea en la que QF&lt;=campo1 es la siguiente:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>    27519    0.14    1394.96
 </code></pre></div>
 <p>El impuesto <em>I</em> es entonces igual a <strong>0,14*R – 1394,96*nbParts=[0,14*45000-1394,96*2]=3510</strong>.</p>
@@ -1735,22 +1735,22 @@
 <p>En general, el impuesto bruto es <strong>sup(impuesto1, impuesto2),</strong> donde:</p>
 <ul>
 <li><strong>[impôt1]</strong>: es el impuesto bruto calculado con los hijos;</li>
-<li><strong>[impôt2]</strong>: es el impuesto bruto calculado sin los hijos y reducido en la ganancia máxima (en este caso, 1551 euros por media parte) relacionada con los hijos;
-<span id="toc48548966" name="toc48548966" class="odt-bookmark-anchor"></span>
-<span id="refheadingtoc185627971629160" name="refheadingtoc185627971629160" class="odt-bookmark-anchor"></span>
-<span id="calculdela" name="calculdela" class="odt-bookmark-anchor"></span></li>
+<li><strong>[impôt2]</strong>: es el impuesto bruto calculado sin los hijos y reducido en la ganancia máxima (en este caso, 1551 euros por media parte) relacionada con los hijos;</li>
 </ul>
+<p><span id="toc48548966" name="toc48548966" class="odt-bookmark-anchor"></span>
+<span id="refheadingtoc185627971629160" name="refheadingtoc185627971629160" class="odt-bookmark-anchor"></span>
+<span id="calculdela" name="calculdela" class="odt-bookmark-anchor"></span></p>
 <h3 id="813-calculo-de-la-reduccion">8.1.3. <span style="color: #4f81bd">Cálculo de la reducción</span></h3>
 <p><img src="images/100000010000032A0000011298E98FA1.png" width="524" height="177" style="width:13.852cm;height:4.685cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000032A0000011298E98FA1.png" /></p>
 <p>Siguiendo con el ejemplo del asalariado casado con dos hijos y un salario anual S de <strong>50 000</strong> euros:</p>
 <p>El impuesto bruto (2115) resultante del paso anterior es inferior a 2627 euros para una pareja (1595 euros para una persona soltera): por lo tanto, se aplica la reducción. Se obtiene mediante el siguiente cálculo:</p>
 <p>descuento = umbral (pareja = 1970 / soltero = 1196) - 0,75 * Impuesto bruto</p>
-<p>descuento = 1970 - 0,75 * 2115 = 383,75, redondeado a <strong>384</strong> euros.</p>
+<p>Descuento = 1970 - 0,75 × 2115 = 383,75, redondeado a <strong>384</strong> euros.</p>
 <p><strong>Nuevo impuesto</strong> bruto = 2115 - 384 = <strong>1731</strong> euros</p>
 <p><span id="toc48548967" name="toc48548967" class="odt-bookmark-anchor"></span>
 <span id="refheadingtoc185629971629160" name="refheadingtoc185629971629160" class="odt-bookmark-anchor"></span>
 <span id="calculdela1" name="calculdela1" class="odt-bookmark-anchor"></span></p>
-<h3 id="814-calculo-de-la-reduccion-de-impuestos">8.1.4. <span style="color: #4f81bd">Cálculo de la reducción de impuestos</span></h3>
+<h3 id="814-calculo-de-la-reduccion-fiscal">8.1.4. <span style="color: #4f81bd">Cálculo de la reducción fiscal</span></h3>
 <p><img src="images/100000010000032A0000011677A64931.png" width="523" height="179" style="width:13.831cm;height:4.747cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000032A0000011677A64931.png" /></p>
 <p>Por debajo de un determinado umbral, se aplica una reducción del 20 % sobre el impuesto bruto resultante de los cálculos anteriores. En 2019, los umbrales son los siguientes:</p>
 <ul>
@@ -1762,10 +1762,10 @@
 <ul>
 <li>su renta imponible (45 000 euros) es inferior al umbral (42 074 + 2 × 3797) = 49 668 euros;</li>
 <li>por lo tanto, tiene derecho a una reducción del 20 % de su impuesto: 1731 * 0,2 = 346,2 euros, redondeado a 347 euros;</li>
-<li>el impuesto bruto del contribuyente pasa a ser: 1731 - 347 = <strong>1384</strong> euros;
-<span id="refheadingtoc185631971629160" name="refheadingtoc185631971629160" class="odt-bookmark-anchor"></span>
-<span id="toc48548968" name="toc48548968" class="odt-bookmark-anchor"></span></li>
+<li>el impuesto bruto del contribuyente pasa a ser: 1731 - 347 = <strong>1384</strong> euros;</li>
 </ul>
+<p><span id="refheadingtoc185631971629160" name="refheadingtoc185631971629160" class="odt-bookmark-anchor"></span>
+<span id="toc48548968" name="toc48548968" class="odt-bookmark-anchor"></span></p>
 <h3 id="815-calculo-del-impuesto-net">8.1.5. <span style="color: #4f81bd">Cálculo del impuesto net</span></h3>
 <p>Nuestro cálculo se detendrá aquí: el impuesto net a pagar será de <strong>1384</strong> euros. En la realidad, el contribuyente puede beneficiarse de otras reducciones, en particular por donaciones a organismos de interés público o general.</p>
 <p><span id="toc48548969" name="toc48548969" class="odt-bookmark-anchor"></span>
@@ -1782,9 +1782,9 @@
 </ul>
 <p>Tomemos el caso de un asalariado soltero sin hijos y con un salario anual de 200 000 euros:</p>
 <ul>
-<li>la reducción del 10 % es de 20 000 euros &gt; 12 502 euros. Por lo tanto, se reduce a 12 502 euros;
-<span id="refheadingtoc185637971629160" name="refheadingtoc185637971629160" class="odt-bookmark-anchor"></span></li>
+<li>la reducción del 10 % es de 20 000 euros &gt; 12 502 euros. Por lo tanto, se reduce a 12 502 euros;</li>
 </ul>
+<p><span id="refheadingtoc185637971629160" name="refheadingtoc185637971629160" class="odt-bookmark-anchor"></span></p>
 <h4 id="8162-limite-maximo-del-coeficiente-familiar">8.1.6.2. <span style="color: #4f81bd">Límite máximo del coeficiente familiar</span></h4>
 <p>Tomemos un caso en el que se aplica el límite máximo familiar presentado en el apartado <a href="#plafonnementduquotient"><u><span style="color: #0563c1">|Límite máximo del coeficiente</span></u></a> familiar|. Tomemos el caso de una pareja con tres hijos y unos ingresos anuales de 100 000 euros. Repasemos los pasos del cálculo:</p>
 <ul>
@@ -1803,8 +1803,8 @@
 <span id="refheadingtoc185639971629160" name="refheadingtoc185639971629160" class="odt-bookmark-anchor"></span>
 <span id="chiffresofficiels" name="chiffresofficiels" class="odt-bookmark-anchor"></span></p>
 <h3 id="817-cifras-oficiales">8.1.7. <span style="color: #4f81bd">Cifras oficiales</span></h3>
-<p>El cálculo del impuesto es complejo. A lo largo del documento, las pruebas se realizarán con los siguientes ejemplos. Los resultados son los del simulador de la administración tributaria |<a href="https://www3.impots.gouv.fr/simulateur/calcul_impot/2019/simplifie/index.htm"><u><span style="color: #0563c1">https://www3.impots.gouv.fr/simulateur/calcul_impot/2019/simplifie/index.htm</span></u></a>|:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Contribuyente</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Resultados oficiales</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Resultados del algoritmo del documento</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 2 hijos y unos ingresos anuales de 55 555 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 2815 </b>euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 2814 </b>euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con dos hijos y unos ingresos anuales de 50 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 1385 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 720 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 1384 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 384 euros</div><div style="margin:0 0 0.5em 0">Descuento = 347 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 3 hijos y unos ingresos anuales de 50 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 0 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 384 euros</div><div style="margin:0 0 0.5em 0">Descuento = 346 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 0 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 720 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Soltero con 2 hijos y unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 19 884 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 19 884 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 4480 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Soltero con 3 hijos y unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 16 782 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 16 782 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 7176 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 3 hijos y unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> = 9200 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 30 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 9200 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 2180 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 30 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 5 hijos y unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 4230 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 4230 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Soltero sin hijos y con unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 22 986 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Impuesto =<b> 22 986 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 2 hijos y unos ingresos anuales de 30 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 0 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 0 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 0 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 0 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Soltero sin hijos y con unos ingresos anuales de 200 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 64 211 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 45 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Impuesto =<b> 64 210 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 7498 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 45 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 3 hijos y unos ingresos anuales de 200 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 42 843 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 42 842 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 17 283 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td></tr></table>
+<p>El cálculo del impuesto es complejo. A lo largo de todo el documento, las pruebas se realizarán con los siguientes ejemplos. Los resultados son los del simulador de la administración tributaria |<a href="https://www3.impots.gouv.fr/simulateur/calcul_impot/2019/simplifie/index.htm"><u><span style="color: #0563c1">https://www3.impots.gouv.fr/simulateur/calcul_impot/2019/simplifie/index.htm</span></u></a>|:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Contribuyente</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Resultados oficiales</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Resultados del algoritmo del documento</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con dos hijos y unos ingresos anuales de 55 555 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 2815 </b>euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 2814 </b>euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con dos hijos y unos ingresos anuales de 50 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 1385 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 720 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 1384 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 384 euros</div><div style="margin:0 0 0.5em 0">Descuento = 347 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 3 hijos y unos ingresos anuales de 50 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 0 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 384 euros</div><div style="margin:0 0 0.5em 0">Descuento = 346 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 0 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 720 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Soltero con 2 hijos y unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> = <b>19 884 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> = <b>19 884 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 4480 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Soltero con 3 hijos y unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 16 782 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 16 782 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 7176 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 3 hijos y unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 9200 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 30 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> = 9200 euros</div><div style="margin:0 0 0.5em 0">Recargo = 2180 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 30 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 5 hijos y unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 4230 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 4230 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 14 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Soltero sin hijos y con unos ingresos anuales de 100 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 22 986 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Impuesto =<b> 22 986 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 2 hijos y unos ingresos anuales de 30 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 0 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 0 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto</b> =<b> 0 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 0 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Soltero sin hijos y con unos ingresos anuales de 200 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 64 211 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 45 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Impuesto =<b> 64 210 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 7498 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 45 %</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Pareja con 3 hijos y unos ingresos anuales de 200 000 euros</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 42 843 </b>euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Impuesto = 42 842 </b>euros</div><div style="margin:0 0 0.5em 0">Recargo = 17 283 euros</div><div style="margin:0 0 0.5em 0">descuento = 0 euros</div><div style="margin:0 0 0.5em 0">Reducción = 0 euros</div><div style="margin:0 0 0.5em 0">Tipo impositivo = 41 %</div></td></tr></table>
 
 <p>En el ejemplo anterior, se denomina recargo a lo que pagan de más las rentas altas debido a dos fenómenos:</p>
 <ul>
@@ -1837,34 +1837,34 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># módulos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">impots</span><span style="color:#000000">.</span><span style="color:#6f008a">v01</span><span style="color:#000000">.</span><span style="color:#6f008a">shared</span><span style="color:#000000">.</span><span style="color:#6f008a">impôts_module_01</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> *</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mano -----------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># main -----------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># constantes</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># expediente del contribuyente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># archivo de contribuyentes</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">DATA = </span><span style="color:#a31515">&quot;./data/taxpayersdata.txt&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># archivo de resultados</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">RESULTATS = </span><span style="color:#a31515">&quot;./data/résultats.txt&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># lectura de los datos de los contribuyentes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># lectura de datos de contribuyentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    tax_payers = get_taxpayers_data(DATA)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># lista de resultados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    results = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se calcula el impuesto del contribuyente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se calcula el impuesto de los contribuyentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">for</span><span style="color:#000000"> tax_payer </span><span style="color:#0000ff">in</span><span style="color:#000000"> tax_payers:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el cálculo de impuestos se refiere a un diccionario de claves</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el cálculo del impuesto devuelve un diccionario de claves</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># [&#x27;marié&#x27;, &#x27;enfants&#x27;, &#x27;salaire&#x27;, &#x27;impôt&#x27;, &#x27;surcôte&#x27;, &#x27;décôte&#x27;, &#x27;réduction&#x27;, &#x27;taux&#x27;]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        result = calcul_impôt(tax_payer</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;marié&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">, tax_payer</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;enfants&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">, tax_payer</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;salaire&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el diccionario se añade a la lista de resultados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        results.append(result)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># registramos los resultados</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se guardan los resultados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    record_results(RESULTATS, results)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># puede haber varios errores: ningún archivo, contenido incorrecto del archivo, etc</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mostrar el error y salir de la aplicación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># pueden producirse diferentes errores: falta de archivo, contenido del archivo incorrecto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error y se sale de la aplicación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;l&#x27;erreur suivante s&#x27;est produite : {erreur}]\n&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
 </code></pre></div>
@@ -1928,7 +1928,7 @@
 <li>línea 27: la lista <strong>[results]</strong> de resultados se guarda en el archivo <strong>[résultats.txt]</strong> en el formato mostrado anteriormente;</li>
 <li>líneas 28-32: se interceptan todas las excepciones que puedan surgir del módulo <strong>[impots.v01.modules.impôts_module_01]</strong>;</li>
 </ul>
-<p>A continuación, detallaremos las tres funciones utilizadas por el script <strong>[main]</strong>:</p>
+<p>A continuación, detallaremos las tres funciones que utiliza el script <strong>[main]</strong>:</p>
 <ul>
 <li><strong>[get_taxpayers_data]</strong>: para leer los datos de los contribuyentes;</li>
 <li><strong>[calcul_impôt]</strong>: para calcular sus impuestos;</li>
@@ -1941,18 +1941,18 @@
 <p>Las funciones necesarias para el cálculo del impuesto se han reunido en el módulo <strong>[impots.v01.shared.impôts_module_01]</strong>:</p>
 <p><img src="images/10000000000005A80000034C7B8390E7.png" width="633" height="369" style="width:16.739cm;height:9.758cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005A80000034C7B8390E7.png" /></p>
 <ul>
-<li>en <strong>[1]</strong>: definición de las constantes para el cálculo del impuesto;</li>
-<li>en <strong>[2]</strong>: la lista de funciones del módulo;
-<span id="refheadingtoc2521332924280206" name="refheadingtoc2521332924280206" class="odt-bookmark-anchor"></span>
-<span id="toc48548974" name="toc48548974" class="odt-bookmark-anchor"></span></li>
+<li>en <strong>[1]</strong>: definición de las constantes del cálculo del impuesto;</li>
+<li>en <strong>[2]</strong>: la lista de funciones del módulo;</li>
 </ul>
+<p><span id="refheadingtoc2521332924280206" name="refheadingtoc2521332924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48548974" name="toc48548974" class="odt-bookmark-anchor"></span></p>
 <h3 id="823-la-funcion-get_taxpayers_data">8.2.3. <span style="color: #4f81bd"><strong>La función</strong> [get_taxpayers_data]</span></h3>
 <p>La función <strong>[get_taxpayers_data]</strong> es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># lectura de los datos de los contribuyentes</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> get_taxpayers_data(</span><span style="color:#808080">taxpayers_filename</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">list</span><span style="color:#000000">:</span></span></span>
@@ -1961,22 +1961,22 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la lista de contribuyentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        taxpayers = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># abrir el archivo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># apertura del archivo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        file = </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span><span style="color:#808080">taxpayers_filename</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;r&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;utf8&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># leer la primera línea del fichero de contribuyentes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se lee la primera línea del archivo de contribuyentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        ligne = file.readline().strip()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># mientras siga habiendo una línea para operar</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># mientras quede una línea por procesar</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">while</span><span style="color:#000000"> ligne != </span><span style="color:#a31515">&#x27;&#x27;</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># recuperamos los 3 campos casado,hijos,salario que forman la línea</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se recuperan los 3 campos «casado», «hijos» y «salario» que componen la línea</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            (marié, enfants, salaire) = ligne.split(</span><span style="color:#a31515">&quot;,&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># los añadimos a la lista de contribuyentes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se añaden a la lista de contribuyentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            taxpayers.append({</span><span style="color:#a31515">&#x27;marié&#x27;</span><span style="color:#000000">: marié.strip().lower(), </span><span style="color:#a31515">&#x27;enfants&#x27;</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">(enfants), </span><span style="color:#a31515">&#x27;salaire&#x27;</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">(salaire)})</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se lee una nueva línea del fichero de contribuyentes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se lee una nueva línea del archivo de contribuyentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            ligne = file.readline().strip()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># devolvemos el resultado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se devuelve el resultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> taxpayers</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cerrar el archivo si se ha abierto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se cierra el archivo si estaba abierto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> file:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            file.close()</span></span>
 </code></pre></div>
@@ -1989,23 +1989,23 @@
 <li>línea 22: se construye un diccionario con las claves <strong>[marié, enfants, salaire]</strong> y este diccionario se añade a la lista <strong>[taxPayers]</strong>;</li>
 <li>línea 26: una vez procesado el archivo, se devuelve la lista <strong>[taxPayers]</strong>;</li>
 <li>líneas 10-30: cabe destacar que no se ha incluido la cláusula <strong>[catch]</strong> en <strong>[try]</strong> de la línea 10. La cláusula <strong>[catch]</strong> no es obligatoria. En la línea 27, se ha incluido una cláusula <strong>[finally]</strong> para cerrar el archivo de texto en todos los casos, haya error o no;</li>
-<li>esta estructura try / finally deja pasar una posible excepción (no hay ningún catch). Esta excepción se transmitirá al script principal <strong>[main],</strong> que se detendrá y mostrará la excepción (véase el apartado |El script principal|). Este mecanismo se ha utilizado para la mayoría de las funciones del módulo;
-<span id="refheadingtoc2521352924280206" name="refheadingtoc2521352924280206" class="odt-bookmark-anchor"></span>
-<span id="toc48548975" name="toc48548975" class="odt-bookmark-anchor"></span></li>
+<li>esta estructura try / finally deja pasar una posible excepción (no hay ningún catch). Esta excepción se transmitirá al script principal <strong>[main],</strong> que se detendrá y mostrará la excepción (véase el apartado |El script principal|). Este mecanismo se ha utilizado para la mayoría de las funciones del módulo;</li>
 </ul>
+<p><span id="refheadingtoc2521352924280206" name="refheadingtoc2521352924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48548975" name="toc48548975" class="odt-bookmark-anchor"></span></p>
 <h3 id="824-la-funcion-calcul_impot">8.2.4. <span style="color: #4f81bd"><strong>La función</strong> [calcul_impôt]</span></h3>
 <p>La función <strong>[calcul_impôt]</strong> es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">math</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># tramos impositivos para 2019</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># tramos del impuesto de 2019</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">limites = </span><span style="font-weight:bold;color:#000000">[9964, 27519, 73779, 156244, 0]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">coeffr = </span><span style="font-weight:bold;color:#000000">[0, 0.14, 0.3, 0.41, 0.45]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">coeffn = </span><span style="font-weight:bold;color:#000000">[0, 1394.96, 5798, 13913.69, 20163.45]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># constantes para calcular el impuesto de 2019</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># constantes para el cálculo del impuesto de 2019</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">PLAFOND_QF_DEMI_PART = 1551</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">PLAFOND_REVENUS_CELIBATAIRE_POUR_REDUCTION = 21037</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">PLAFOND_REVENUS_COUPLE_POUR_REDUCTION = 42074</span></span>
@@ -2016,35 +2016,35 @@
 <span class="odt-code-line"><span class="odt-code-line-content">PLAFOND_IMPOT_CELIBATAIRE_POUR_DECOTE = 1595</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">ABATTEMENT_DIXPOURCENT_MAX = 12502</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">ABATTEMENT_DIXPOURCENT_MIN = 437</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># cálculo de impuestos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># cálculo del impuesto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> calcul_impôt(</span><span style="color:#808080">marié</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">enfants</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">, </span><span style="color:#808080">salaire</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">dict</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># casado: sí, no</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># hijos: número de hijos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># salario: salario anual</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># límites, coeffr, coeffn: tablas de datos utilizadas para calcular el impuesto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># límites, coeffr, coeffn: tablas de datos que permiten el cálculo del impuesto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">#</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo de impuestos con hijos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo del impuesto con hijos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    result1 = calcul_impôt_2(</span><span style="color:#808080">marié</span><span style="color:#000000">, </span><span style="color:#808080">enfants</span><span style="color:#000000">, </span><span style="color:#808080">salaire</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    impot1 = result1</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;impôt&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo de impuestos sin hijos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo del impuesto sin hijos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">enfants</span><span style="color:#000000"> != 0:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        result2 = calcul_impôt_2(</span><span style="color:#808080">marié</span><span style="color:#000000">, 0, </span><span style="color:#808080">salaire</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        impot2 = result2</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;impôt&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># aplicación del límite máximo de las prestaciones familiares</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># aplicación del límite máximo del coeficiente familiar</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">enfants</span><span style="color:#000000"> &lt; 3:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># PLAFOND_QF_DEMI_PART euros para los 2 primeros niños</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># PLAFOND_QF_DEMI_PART euros para los dos primeros hijos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            impot2 = impot2 - </span><span style="color:#808080">enfants</span><span style="color:#000000"> * PLAFOND_QF_DEMI_PART</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># PLAFOND_QF_DEMI_PART euros para los 2 primeros hijos, el doble para los hijos siguientes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># PLAFOND_QF_DEMI_PART euros para los dos primeros hijos, el doble para los siguientes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            impot2 = impot2 - 2 * PLAFOND_QF_DEMI_PART - (</span><span style="color:#808080">enfants</span><span style="color:#000000"> - 2) * 2 * PLAFOND_QF_DEMI_PART</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        impot2 = impot1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        result2 = result1</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># nos quedamos con el impuesto más alto con el tipo y el recargo que conlleva</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se aplica el impuesto más alto con el tipo y el recargo correspondientes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> impot1 &gt; impot2:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        impot = impot1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        taux = result1</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;taux&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
@@ -2053,11 +2053,11 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        surcôte = impot2 - impot1 + result2</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;surcôte&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        impot = impot2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        taux = result2</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;taux&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo de cualquier descuento</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo de una posible deducción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    décôte = get_décôte(</span><span style="color:#808080">marié</span><span style="color:#000000">, </span><span style="color:#808080">salaire</span><span style="color:#000000">, impot)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    impot -= décôte</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo de cualquier reducción fiscal</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cálculo de una posible reducción de impuestos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    réduction = get_réduction(</span><span style="color:#808080">marié</span><span style="color:#000000">, </span><span style="color:#808080">salaire</span><span style="color:#000000">, </span><span style="color:#808080">enfants</span><span style="color:#000000">, impot)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    impot -= réduction</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># resultado</span></span></span>
@@ -2070,7 +2070,7 @@
 <li>líneas 6-8: los tramos del impuesto (véase el apartado |Cálculo del impuesto bruto|);</li>
 <li>líneas 11-20: las constantes del cálculo del impuesto;</li>
 <li>Cabe señalar que los elementos inicializados en las líneas 5-20 serán globales para las funciones que vamos a describir. Por lo tanto, se conocen siempre que la función que los utiliza no declare variables con los mismos nombres;</li>
-<li>las cifras de las líneas 5-20 cambian cada año. Aquí se trata de las cifras de 2019;</li>
+<li>las cifras de las líneas 5-20 cambian cada año. Aquí son las cifras de 2019;</li>
 <li>línea 25: la función <strong>[calcul_impôt]</strong> recibe tres parámetros:<ul>
 <li><strong>[marié]</strong>: sí/no, indica si el contribuyente está casado o en pareja de hecho;</li>
 <li><strong>[enfants]</strong>: número de hijos;</li>
@@ -2093,40 +2093,40 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    # casado: sí, no</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    # hijos: número de hijos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    # salario: salario anual</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # límites, coeffr, coeffn: tablas de datos utilizadas para calcular el impuesto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # límites, coeffr, coeffn: las tablas de datos que permiten el cálculo del impuesto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">#</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # número de acciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # número de participaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#808080">marié</span> = <span style="color:#808080">marié</span>.strip().lower()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> <span style="color:#808080">marié</span> == <span style="color:#a31515">&quot;oui&quot;</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        nb_parts = <span style="color:#808080">enfants</span> / 2 + 2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">else</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        nb_parts = <span style="color:#808080">enfants</span> / 2 + 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # 1 parte por niño a partir del 3er</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # 1 parte por hijo a partir del tercero</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> <span style="color:#808080">enfants</span> &gt;= 3:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # medio punto porcentual más por cada niño a partir del 3º</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # media participación adicional por cada hijo a partir del tercero</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        nb_parts += 0.5 * (<span style="color:#808080">enfants</span> - 2)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # ingresos imponibles</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # renta imponible</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    revenu_imposable = get_revenu_imposable(<span style="color:#808080">salaire</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # surcôte</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # recargo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    surcôte = <span style="color:#6f008a">math</span>.floor(revenu_imposable - 0.9 * <span style="color:#808080">salaire</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # para problemas de redondeo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # por redondeo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> surcôte &lt; 0:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        surcôte = 0</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # cociente familiar</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # coeficiente familiar</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    quotient = revenu_imposable / nb_parts</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # se establece al final de la tabla de límites para detener el bucle que sigue a</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # se coloca al final de la tabla de límites para detener el bucle siguiente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    limites<span style="font-weight:bold">[len(limites) - 1]</span> = quotient</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # cálculo de impuestos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # cálculo del impuesto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    i = 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">while</span> quotient &gt; limites<span style="font-weight:bold">[i]</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        i += 1</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # porque hemos colocado cociente al final de la tabla de límites, el bucle anterior</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # no puede superar los límites de la tabla</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # ahora podemos calcular el impuesto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # debido a que se ha colocado el cociente al final de la tabla de límites, el bucle anterior</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # no puede sobrepasar la tabla de límites</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # ahora se puede calcular el impuesto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    impôt = <span style="color:#6f008a">math</span>.floor(revenu_imposable * coeffr<span style="font-weight:bold">[i]</span> - nb_parts * coeffn<span style="font-weight:bold">[i]</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    # resultado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {<span style="color:#a31515">&quot;impôt&quot;</span>: impôt, <span style="color:#a31515">&quot;surcôte&quot;</span>: surcôte, <span style="color:#a31515">&quot;taux&quot;</span>: coeffr<span style="font-weight:bold">[i]</span>}</span></span>
@@ -2138,25 +2138,25 @@
 <h3 id="826-la-funcion-get_decote">8.2.6. <span style="color: #4f81bd"><strong>La función</strong> [get_décôte]</span></h3>
 <p>La función <strong>[get_décôte]</strong> implementa el cálculo de la posible reducción del impuesto (apartado <a href="#calculdela"><u><span style="color: #0563c1">|Cálculo de la</span></u></a> reducción|):</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># calcula cualquier descuento</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># calcula una posible reducción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> get_décôte(</span><span style="color:#808080">marié</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">salaire</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">, </span><span style="color:#808080">impots</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># al principio, un descuento cero</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># inicialmente, un descuento nulo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    décôte = 0</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># importe máximo del impuesto para beneficiarse del descuento</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># importe máximo del impuesto para obtener la deducción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    plafond_impôt_pour_décôte = PLAFOND_IMPOT_COUPLE_POUR_DECOTE </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">marié</span><span style="color:#000000"> == </span><span style="color:#a31515">&quot;oui&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">else</span><span style="color:#000000"> PLAFOND_IMPOT_CELIBATAIRE_POUR_DECOTE</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">impots</span><span style="color:#000000"> &lt; plafond_impôt_pour_décôte:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># descuento máximo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># importe máximo de la reducción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        plafond_décôte = PLAFOND_DECOTE_COUPLE </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">marié</span><span style="color:#000000"> == </span><span style="color:#a31515">&quot;oui&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">else</span><span style="color:#000000"> PLAFOND_DECOTE_CELIBATAIRE</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># descuento teórico</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        décôte = plafond_décôte - 0.75 * </span><span style="color:#808080">impots</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el descuento no puede superar el importe del impuesto adeudado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la deducción no puede superar el importe del impuesto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> décôte &gt; </span><span style="color:#808080">impots</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            décôte = </span><span style="color:#808080">impots</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># sin descuento &lt;0</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> décôte &lt; 0:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            décôte = 0</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># resultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#6f008a">math</span><span style="color:#000000">.ceil(décôte)</span></span></span>
 </code></pre></div>
@@ -2166,22 +2166,22 @@
 <h3 id="827-la-funcion-get_reduction">8.2.7. <span style="color: #4f81bd"><strong>La función</strong> [get_réduction]</span></h3>
 <p>La función <strong>[get_réduction]</strong> implementa el cálculo de la posible reducción del impuesto a pagar (apartado <a href="#calculdela1"><u><span style="color: #0563c1">|Cálculo de la reducción de</span></u></a> impuestos|):</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># calcula cualquier reducción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># calcula una posible reducción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> get_réduction(</span><span style="color:#808080">marié</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">salaire</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">, </span><span style="color:#808080">enfants</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">, </span><span style="color:#808080">impots</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># el límite de ingresos para beneficiarse de la reducción del 20</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># límite máximo de ingresos para tener derecho a la reducción del 20 %</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    plafond_revenu_pour_réduction = PLAFOND_REVENUS_COUPLE_POUR_REDUCTION </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">marié</span><span style="color:#000000"> == </span><span style="color:#a31515">&quot;oui&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">else</span><span style="color:#000000"> PLAFOND_REVENUS_CELIBATAIRE_POUR_REDUCTION</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    plafond_revenu_pour_réduction += </span><span style="color:#808080">enfants</span><span style="color:#000000"> * VALEUR_REDUC_DEMI_PART</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">enfants</span><span style="color:#000000"> &gt; 2:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        plafond_revenu_pour_réduction += (</span><span style="color:#808080">enfants</span><span style="color:#000000"> - 2) * VALEUR_REDUC_DEMI_PART</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ingresos imponibles</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    revenu_imposable = get_revenu_imposable(</span><span style="color:#808080">salaire</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># reducción</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># descuento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    réduction = 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> revenu_imposable &lt; plafond_revenu_pour_réduction:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># 20% de descuento</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># reducción del 20 %</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        réduction = 0.2 * </span><span style="color:#808080">impots</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># resultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#6f008a">math</span><span style="color:#000000">.ceil(réduction)</span></span></span>
 </code></pre></div>
@@ -2191,21 +2191,21 @@
 <h3 id="828-la-funcion-get_revenu_imposable">8.2.8. <span style="color: #4f81bd"><strong>La función</strong> [get_revenu_imposable]</span></h3>
 <p>La función <strong>[get_revenu_imposable]</strong> calcula la base imponible a partir del salario anual:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># revenu_imposable = salaireAnnuel - asignación</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># la indemnización tiene un mínimo y un máximo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># revenu_imposable = salaireAnnuel - deducción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># la deducción tiene un mínimo y un máximo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> get_revenu_imposable(</span><span style="color:#808080">salaire</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># deducción del 10% del salario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># descuento del 10 % del salario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    abattement = 0.1 * </span><span style="color:#808080">salaire</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># esta indemnización no podrá exceder de ABATTEMENT_DIXPOURCENT_MAX</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># esta deducción no puede superar ABATTEMENT_DIXPOURCENT_MAX</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> abattement &gt; ABATTEMENT_DIXPOURCENT_MAX:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        abattement = ABATTEMENT_DIXPOURCENT_MAX</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># la indemnización no podrá ser inferior a ABATTEMENT_DIXPOURCENT_MIN</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># la deducción no puede ser inferior a ABATTEMENT_DIXPOURCENT_MIN</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> abattement &lt; ABATTEMENT_DIXPOURCENT_MIN:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        abattement = ABATTEMENT_DIXPOURCENT_MIN</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ingresos imponibles</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># renta imponible</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    revenu_imposable = </span><span style="color:#808080">salaire</span><span style="color:#000000"> - abattement</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># resultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#6f008a">math</span><span style="color:#000000">.floor(revenu_imposable)</span></span></span>
@@ -2216,23 +2216,23 @@
 <h3 id="829-la-funcion-record_results">8.2.9. <span style="color: #4f81bd"><strong>La función</strong> [record_results]</span></h3>
 <p>La función <strong>[record_results]</strong> guarda los resultados del cálculo del impuesto en un archivo de texto:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># escribir los resultados en un archivo de texto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># escritura de los resultados en un archivo de texto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ----------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> record_results(</span><span style="color:#808080">results_filename</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">results</span><span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># results_filename: el nombre del fichero de texto en el que colocar los resultados</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># resultados: la lista de resultados en forma de lista de diccionarios</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># results_filename: el nombre del archivo de texto donde colocar los resultados</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># results: la lista de resultados en forma de lista de diccionarios</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cada diccionario se escribe en una línea de texto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    résultats = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># abrir el archivo de resultados</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># apertura del archivo de resultados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        résultats = </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span><span style="color:#808080">results_filename</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;w&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;utf8&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># explotación de los contribuyentes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># procesamiento de los contribuyentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">for</span><span style="color:#000000"> result </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#808080">results</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># introducir el resultado en el fichero de resultados</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se inscribe el resultado en el archivo de resultados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            résultats.write(</span><span style="color:#a31515">f&quot;{result}\n&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># siguiente contribuyente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># contribuyente siguiente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cerrar el archivo si se ha abierto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se cierra el archivo si se ha abierto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> résultats:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            résultats.close()</span></span>
 </code></pre></div>

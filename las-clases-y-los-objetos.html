@@ -1380,14 +1380,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1540,9 +1540,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content"># una clase</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Objet</span><span style="color:#000000">(</span><span style="color:#2b91af">object</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#009010">&quot;&quot;&quot;une classe Objet vide&quot;&quot;&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># cualquier variable de tipo [Objet] puede tener atributos por construcción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># cualquier variable de tipo [Objet] puede tener atributos por definición</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">obj1 = </span><span style="color:#2b91af">Objet</span><span style="color:#000000">()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">obj1.attr1 = </span><span style="color:#a31515">&quot;un&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">obj1.attr2 = 100</span></span>
@@ -1554,19 +1554,19 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;objet1=</span><span style="font-weight:bold;color:#a31515">[{obj1.attr1},{obj1.attr2}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># asigna la referencia obj1 a obj2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">obj2 = obj1</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># modifica el objeto apuntado por obj2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># modifica el objeto al que apunta obj2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">obj2.attr2 = 0</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># muestra ambos objetos - obj1 apunta ahora a un objeto modificado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># muestra los dos objetos: obj1 ahora apunta a un objeto modificado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;objet1=</span><span style="font-weight:bold;color:#a31515">[{obj1.attr1},{obj1.attr2}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;objet2=</span><span style="font-weight:bold;color:#a31515">[{obj2.attr1},{obj2.attr2}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># obj1 y obj2 apuntan al mismo objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;objet1=</span><span style="font-weight:bold;color:#a31515">[{obj1}, {id(obj1)},{obj1.attr1},{obj1.attr2}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;objet2=</span><span style="font-weight:bold;color:#a31515">[{obj2}, {id(obj2)},{obj2.attr1},{obj2.attr2}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(obj1 == obj2)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># tipo de instancia obj1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># tipo de la instancia obj1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;type(obj1)={type(obj1)}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;isinstance(obj1,Objet)={isinstance(obj1, Objet)}, isinstance(obj1,object)={isinstance(obj1, object)}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># cualquier tipo es un objeto en Python</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># todo tipo es un objeto en Python</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;type(4)={type(4)}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;isinstance(4, int)={isinstance(4, int)}, isinstance(4, object)={isinstance(4, object)}&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
@@ -1581,11 +1581,11 @@
 </ul>
 </li>
 <li>línea 3: otra forma de comentario. Este, precedido de tres «, puede extenderse a lo largo de varias líneas;</li>
-<li>línea 7: instanciación de la clase <em>Objeto</em>. El resultado es una dirección, tal y como se muestra en las líneas 24-26;</li>
+<li>línea 7: instanciación de la clase <em>Objet</em>. El resultado es una dirección, como se muestra en las líneas 24-26;</li>
 <li>líneas 8-9: inicialización directa de dos atributos del objeto;</li>
 <li>línea 17: copia de referencias. Las variables <em>obj1</em> y <em>obj2</em> son dos punteros (referencias) a un mismo objeto;</li>
 <li>línea 19: se modifica el objeto al que apunta <strong>[obj2]</strong>. Dado que <strong>[obj1]</strong> y <strong>[obj2]</strong> apuntan al mismo objeto, las visualizaciones de los objetos <strong>[obj1, obj2]</strong> de las líneas 21 y 22 mostrarán que el objeto al que apunta <strong>[obj1]</strong> ha cambiado;</li>
-<li>líneas 24-26: estas líneas pretenden mostrar la igualdad de las variables <strong>[obj1]</strong> y <strong>[obj2]</strong>. La visualización de la línea 26 lo demostrará. En esta comparación, son las direcciones <strong>[obj1]</strong> y <strong>[obj2]</strong> las que son iguales;</li>
+<li>líneas 24-26: estas líneas pretenden mostrar la igualdad de las variables <strong>[obj1]</strong> y <strong>[obj2]</strong>. La visualización de la línea 26 lo mostrará. En esta comparación, son las direcciones <strong>[obj1]</strong> y <strong>[obj2]</strong> las que son iguales;</li>
 <li>cada objeto Python se identifica mediante un número único que se obtiene con la expresión <strong>[id(objet)]</strong>. Las líneas 24 y 25 mostrarán que los números de los objetos a los que apuntan <strong>[obj1]</strong> y <strong>[obj2]</strong> son idénticos, lo que demuestra que estas dos referencias apuntan al mismo objeto;</li>
 <li>líneas 27-29: la función <strong>[isinstance(expr,Type)]</strong> devuelve el valor booleano True si la expresión <strong>[expr]</strong> es de tipo <strong>[Type]</strong>. Aquí veremos que <strong>[obj1]</strong> es de tipo <strong>[Objet]</strong>, lo cual parece natural, pero también de tipo <strong>[object]</strong>. La clase <strong>[object]</strong> es la <strong>clase padre</strong> de todas las clases de Python. Por la propiedad de la herencia de clases, una <strong>clase hija F</strong> tiene todas las propiedades de su <strong>clase padre P</strong> y la función <strong>[isinstance(instance de F, P)]</strong> devuelve True;</li>
 <li>líneas 30-32: muestran que el tipo <strong>[int]</strong> es también un tipo <strong>[object]</strong>. Todos los tipos de Python derivan de la clase <strong>[object]</strong>;</li>
@@ -1604,7 +1604,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">isinstance(obj1,Objet)=True, isinstance(obj1,object)=True</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">type(4)=&lt;class &#x27;int&#x27;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">isinstance(4, int)=True, isinstance(4, object)=True</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -1613,28 +1613,28 @@
 <h2 id="122-script-classes_02-una-clase-persona">12.2. <span style="color: #4f81bd"><strong>Script</strong> [classes_02]<strong>: una clase Persona</strong></span></h2>
 <p>El script <strong>[classes_02]</strong> muestra que los atributos de una clase son públicos: se puede acceder a ellos directamente desde fuera de la clase. Se trata, una vez más, de un uso de las clases que no se recomienda. No obstante, lo incluimos porque a veces se puede encontrar este tipo de código (Python lo acepta) y, por lo tanto, hay que ser capaz de entenderlo.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># clase de persona</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># clase Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># atributos de clase</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># undeclared - puede crearse dinámicamente</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># atributos de la clase</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># no declarados: se pueden crear dinámicamente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># método</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> identité(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># a priori, utiliza atributos inexistentes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[{self.prénom},{self.nom},{self.âge}]</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- main</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># los atributos son públicos y pueden crearse dinámicamente</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># instanciación de clases</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># los atributos son públicos y se pueden crear dinámicamente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># instanciación de clase</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">p = </span><span style="color:#2b91af">Personne</span><span style="color:#000000">()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># inicialización directa de los atributos de clase</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicialización directa de atributos de la clase</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">p.prénom = </span><span style="color:#a31515">&quot;Paul&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">p.nom = </span><span style="color:#a31515">&quot;de la Hûche&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">p.âge = 48</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># llamar a un método del</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># llamada a un método de la clase</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;personne={p.identité()}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># tipo de instancia p</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># tipo de la instancia p</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;type(p)={type(p)}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;isinstance(Personne)={isinstance(p, Personne)}, isinstance(object)={isinstance(p, object)}&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
@@ -1644,9 +1644,9 @@
 <li>líneas 2-9: una clase con un método;</li>
 <li>línea 7: todo método de una clase debe tener como primer parámetro el objeto <strong><em>self</em></strong>, que designa al objeto actual. El método <strong>[identité]</strong> devuelve una cadena de caracteres;</li>
 <li>línea 15: instanciación de un objeto <strong>[Personne]</strong>;</li>
-<li>líneas 16-19: muestran que los atributos del objeto se pueden crear dinámicamente (no existen en la definición de la clase);</li>
+<li>líneas 16-19: muestran que los atributos del objeto pueden crearse dinámicamente (no existen en la definición de la clase);</li>
 <li>línea 9: los atributos de la clase se designan mediante la notación <strong>[self.attribut]</strong>;</li>
-<li>las líneas 23-24 muestran que el objeto <strong>[p]</strong> es a la vez una instancia de la clase <strong>[Personne]</strong> y de la clase <strong>[object]</strong>;</li>
+<li>las líneas 23-24 mostrarán que el objeto <strong>[p]</strong> es a la vez una instancia de la clase <strong>[Personne]</strong> y de la clase <strong>[object]</strong>;</li>
 </ul>
 <p><strong>Resultados</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
@@ -1654,43 +1654,43 @@
 <span class="odt-code-line"><span class="odt-code-line-content">personne=<span style="font-weight:bold">[Paul,de la Hûche,48]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">type(p)=&lt;class &#x27;__main__.Personne&#x27;&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">isinstance(Personne)=True, isinstance(object)=True</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
 <p><span id="refheading382802423505" name="refheading382802423505" class="odt-bookmark-anchor"></span>
 <span id="toc48549005" name="toc48549005" class="odt-bookmark-anchor"></span></p>
 <h2 id="123-script-classes_03-la-clase-persona-con-un-constructor">12.3. <span style="color: #4f81bd"><strong>Script</strong> [classes_03]<strong>: la clase Persona con un constructor</strong></span></h2>
-<p>El script <strong>[classes_03]</strong> muestra el uso normal de una clase:</p>
+<p>El script <strong>[classes_03]</strong> muestra el uso habitual de una clase:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># clase de persona</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># clase Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># constructor - inicializa tres atributos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># constructor: inicializa tres atributos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># apellido: apellido de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># edad: edad de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.prénom = </span><span style="color:#808080">prénom</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.nom = </span><span style="color:#808080">nom</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.âge = </span><span style="color:#808080">âge</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># muestra los atributos de clase en forma de cadena de caracteres</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># devuelve los atributos de la clase en forma de cadena de caracteres</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> identité(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[{self.prénom},{self.nom},{self.âge}]</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- main</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- mano</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># un objeto Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">p = </span><span style="color:#2b91af">Personne</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;Paul&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;de la Hûche&quot;</span><span style="color:#000000">, 48)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># llamar a un método</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># llamada a un método</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;personne={p.identité()}&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
 <p><strong>Notas</strong>:</p>
 <ul>
 <li>línea 4: el constructor de una clase se llama <strong>__init__</strong>. Al igual que con los demás métodos, su primer parámetro es <strong>self;</strong></li>
-<li>línea 20: se crea un objeto <em>Persona</em> con el constructor de la clase;</li>
+<li>línea 20: se crea un objeto <em>Personne</em> con el constructor de la clase;</li>
 <li>líneas 13-15: el método <strong>[identité]</strong> devuelve una cadena de caracteres que representa el contenido del objeto;</li>
 <li>línea 22: visualización de la identidad de la persona;</li>
 </ul>
@@ -1698,7 +1698,7 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/classes/01/classes_03.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">personne=<span style="font-weight:bold">[Paul,de la Hûche,48]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -1715,7 +1715,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿Es string una cadena?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        erreur = </span>not<span style="color:#000000"> isinstance(</span><span style="color:#808080">string</span><span style="color:#000000">, </span><span style="color:#2b91af">str</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>if<span style="color:#000000"> </span>not<span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># ¿está vacía la cadena?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># ¿Es la cadena vacía?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            erreur = </span><span style="color:#808080">string</span><span style="color:#000000">.strip() == </span><span style="color:#a31515">&#x27;&#x27;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># resultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>return<span style="color:#000000"> </span>not<span style="color:#000000"> erreur</span></span></span>
@@ -1732,18 +1732,18 @@
 <p>se escribe</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="nb">print</span><span class="p">(</span><span class="n">Utils</span><span class="o">.</span><span class="n">is_string_ok</span><span class="p">(</span><span class="s2">&quot;abcd&quot;</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
-<p>Como anteriormente se ha escrito <strong>[Utils.is_string_ok]</strong>, el método <strong>[is_string_ok]</strong> se denomina método de clase (la clase Utils en este caso). Para ello, el método <strong>[Utils.is_string_ok]</strong> debe anotarse con la palabra clave <strong>[@staticmethod]</strong>.</p>
+<p>Dado que anteriormente se ha escrito <strong>[Utils.is_string_ok]</strong>, el método <strong>[is_string_ok]</strong> se denomina método de clase (la clase Utils en este caso). Para ello, el método <strong>[Utils.is_string_ok]</strong> debe anotarse con la palabra clave <strong>[@staticmethod]</strong>.</p>
 <p>El método estático <strong>[Utils.is_string_ok]</strong> permite aquí verificar que un dato es una cadena de caracteres no vacía.</p>
 <p>El script <strong>[classes_04]</strong> utiliza la clase <strong>[Utils]</strong> de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado; se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">utilitaires</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#2b91af">Utils</span><span style="color:#000000">.is_string_ok(</span><span style="color:#a31515">&quot;  &quot;</span><span style="color:#000000">))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#2b91af">Utils</span><span style="color:#000000">.is_string_ok(47))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#2b91af">Utils</span><span style="color:#000000">.is_string_ok(</span><span style="color:#a31515">&quot; q &quot;</span><span style="color:#000000">))</span></span></span>
@@ -1756,23 +1756,23 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure():</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> <span style="color:#6f008a">os</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # carpeta de archivos de configuración</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # carpeta del archivo de configuración</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    script_dir = <span style="color:#6f008a">os</span>.<span style="color:#6f008a">path</span>.dirname(<span style="color:#6f008a">os</span>.<span style="color:#6f008a">path</span>.abspath(__file__))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # rutas absolutas de las carpetas para poner en el syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # rutas absolutas de las carpetas que hay que añadir a la ruta de sistema</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    absolute_dependencies = <span style="font-weight:bold">[</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#a31515">f&quot;{script_dir}/shared&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/venv/lib/site-packages&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#a31515">&quot;C:/myprograms/Python38/lib&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#a31515">&quot;C:/myprograms/Python38/DLLs&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # actualizar syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # actualización de la ruta del sistema</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> <span style="color:#6f008a">myutils</span> <span style="color:#0000ff">import</span> set_syspath</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    set_syspath(absolute_dependencies)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # devuelve el config</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # se devuelve el config</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {}</span></span>
 </code></pre></div>
 
@@ -1802,69 +1802,69 @@
 <li>definición de propiedades;</li>
 </ul>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado: ya se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">utilitaires</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># una clase de excepción propietaria derivada de [BaseException]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># una clase de excepción propia derivada de [BaseException]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(</span><span style="color:#2b91af">BaseException</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># no hacer nada: aula vacía</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># no se hace nada: clase vacía</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">pass</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># clase de persona</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># clase Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fabricante</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># constructor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;y&quot;</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000"> = 0):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># apellido: apellido de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># edad: edad de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># guardar parámetros</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># las inicializaciones se realizarán mediante setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># memorización de los parámetros</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># las inicializaciones se realizarán mediante los setters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.prénom = </span><span style="color:#808080">prénom</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.nom = </span><span style="color:#808080">nom</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.âge = </span><span style="color:#808080">âge</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># método toString de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __str__(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[{self.__prénom},{self.__nom},{self.__âge}]</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># captadores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># getters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> prénom(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__prénom</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> nom(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__nom</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> âge(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__âge</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># colocadores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># setters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">prénom</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">prénom</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el primer nombre no debe estar vacío</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el nombre no debe estar vacío</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> Utils.is_string_ok(</span><span style="color:#808080">prénom</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__prénom = </span><span style="color:#808080">prénom</span><span style="color:#000000">.strip()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;Le prénom doit être une chaîne de caractères non vide&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">nom</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">nom</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el primer nombre no debe estar vacío</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el nombre no debe estar vacío</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> Utils.is_string_ok(</span><span style="color:#808080">nom</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__nom = </span><span style="color:#808080">nom</span><span style="color:#000000">.strip()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;Le nom doit être une chaîne de caractères non vide&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">âge</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">âge</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la edad debe ser un número entero &gt;=0</span></span></span>
@@ -1876,43 +1876,43 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                erreur = </span><span style="color:#0000ff">True</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            erreur = </span><span style="color:#0000ff">True</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿Error?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿error?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;L&#x27;âge doit être un entier &gt;=0&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># un objeto Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># instanciación de la clase Persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    p = </span><span style="color:#2b91af">Personne</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;Paul&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;de la Hûche&quot;</span><span style="color:#000000">, 48)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># objeto mostrar p</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del objeto p</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;personne={p}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de errores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># otro objeto Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># instanciación de la clase Persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    p = </span><span style="color:#2b91af">Personne</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;xx&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;yy&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;zz&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># objeto mostrar p</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del objeto p</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;personne={p}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de errores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># otra persona, esta vez sin parámetros</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># instanciación de la clase Persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    p = </span><span style="color:#2b91af">Personne</span><span style="color:#000000">()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># objeto mostrar p</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del objeto p</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;personne={p}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mensaje de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del mensaje de error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># no puede acceder a los atributos privados __attr del</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># no se puede acceder a los atributos privados __attr de la clase</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">p.__prénom = </span><span style="color:#a31515">&quot;Gaëlle&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;p.prénom={p.prénom}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;p.__prénom={p.__prénom}&quot;</span><span style="color:#000000">)</span></span></span>
@@ -1924,16 +1924,16 @@
 <p><strong>Notas</strong>:</p>
 <ul>
 <li>líneas 10-13: una clase <em>MyException</em> derivada de la clase <em>BaseException</em> (veremos este punto más adelante). No añade ninguna funcionalidad a esta última. Solo está ahí para tener una excepción propia;</li>
-<li>línea 19: el constructor tiene valores por defecto para sus parámetros. Así, la operación <em>p=Personne()</em> es equivalente a <em>p=Personne(&quot;x&quot;, &quot;y&quot;, 0)</em>;</li>
+<li>línea 19: el constructor tiene valores por defecto para sus parámetros. Así, la operación <em>p=Personne()</em> es equivalente a <em>p=Personne(&quot;x&quot;,&quot;y&quot;,0)</em>;</li>
 <li>líneas 34-45: las propiedades de la clase. Son métodos anotados con la palabra clave <strong>[@property]</strong>. Se utilizan para devolver el valor de los atributos;</li>
-<li>líneas 47-77: los setters de la clase. Son métodos anotados con la palabra clave <strong>[@attributsetter]</strong>. Se utilizan para establecer el valor de los atributos;</li>
+<li>líneas 47-77: los métodos setter de la clase. Son métodos anotados con la palabra clave <strong>[@attributsetter]</strong>. Se utilizan para establecer el valor de los atributos;</li>
 <li>líneas 48-54: el setter del atributo <strong>[prénom]</strong>. Este método se llamará cada vez que se asigne un valor al atributo <strong>[prénom]</strong>:</li>
 </ul>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1">1</a></span>
 <span class="normal"><a href="#__codelineno-3-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a>p=Personne(…)
 <a id="__codelineno-3-2" name="__codelineno-3-2"></a>p.prénom=valeur
 </code></pre></div></td></tr></table></div>
-<p>La línea 2 provocará la llamada a <strong>[p.prénom(valeur)]</strong>. La ventaja de utilizar un setter para asignar un valor a un atributo es que, al ser el setter una función, se puede comprobar la validez del valor asignado al atributo;</p>
+<p>La línea 2 provocará la llamada a <strong>[p.prénom(valeur)]</strong>. La ventaja de utilizar un setter para asignar un valor a un atributo es que, al ser el setter una función, se puede verificar la validez del valor asignado al atributo;</p>
 <ul>
 <li>línea 51: se comprueba que el valor asignado al atributo <strong>[prénom]</strong> sea una cadena de caracteres no vacía. Para ello se utiliza el método estático <strong>[Utils.isStringOk]</strong> visto anteriormente;</li>
 <li>línea 52: el valor asignado al atributo <strong>[prénom]</strong> se limpia de los «espacios» al principio y al final de la cadena y se asigna al atributo <strong>[self.__prénom]</strong>. Por lo tanto, aquí no se utiliza el atributo <strong>[prénom]</strong>. No se podía hacer de otra manera, ya que se habría producido una llamada recursiva infinita. Se podría haber utilizado cualquier nombre de atributo. El hecho de haber utilizado el atributo <strong>[__prénom]</strong> con dos guiones bajos al principio del identificador tiene un significado especial: los atributos precedidos por dos guiones bajos son <strong>privados</strong> de la clase. Esto significa que no son visibles desde fuera de ella. Por lo tanto, no se puede escribir:</li>
@@ -1945,19 +1945,19 @@
 <p>De hecho, pronto veremos que se puede escribir, pero que eso no modifica el nombre. Hace otra cosa;</p>
 <ul>
 <li>líneas 53-54: si el valor asignado al nombre no es correcto, se lanza una excepción. De este modo, el código que realiza la llamada sabrá que su llamada es incorrecta;</li>
-<li>líneas 35-37: la propiedad <strong>[prénom]</strong>. Se llamará cada vez que escribamos <strong>[p.prénom]</strong> en una expresión. Entonces se llamará al método <strong>[p.prénom()]</strong>. Línea 37: se devuelve el valor del atributo <strong>[__prénom],</strong> ya que se ha visto que el setter del atributo <strong>[prénom]</strong> asignaba su valor al atributo privado <strong>[__prénom]</strong>;</li>
+<li>líneas 35-37: la propiedad <strong>[prénom]</strong>. Se llamará cada vez que escribamos <strong>[p.prénom]</strong> en una expresión. Entonces se llamará al método <strong>[p.prénom()]</strong>. Línea 37: se devuelve el valor del atributo <strong>[__prénom]</strong>, ya que se ha visto que el setter del atributo <strong>[prénom]</strong> asignaba su valor al atributo privado <strong>[__prénom]</strong>;</li>
 <li>líneas 56-62: el setter del atributo <strong>[nom]</strong> se construye de forma análoga al del atributo <strong>[prénom]</strong>. Lo mismo ocurre con el del atributo <strong>[âge]</strong> en las líneas 64-77;</li>
 <li>aunque las propiedades <strong>[prénom, nom, valeur]</strong> no son los atributos reales, que en realidad son <strong>[__prénom, __nom, __âge]</strong>, se seguirán denominando atributos de la clase, ya que se utilizan como tales;</li>
 <li>líneas 19-28: el constructor de la clase utiliza de forma implícita los setters de los atributos <strong>[prénom, nom, âge]</strong>. De hecho, al escribir, en la línea 26, <strong>[self.prénom = prénom]</strong>, se llamará implícitamente al método <strong>[prénom(self, prénom)]</strong>. A continuación, se verificará la validez del parámetro <strong>[prénom]</strong>. Lo mismo ocurrirá con los otros dos atributos <strong>[nom, âge]</strong>;</li>
 <li>con este modelo, no se pueden asignar valores incorrectos a los atributos <strong>[prénom, nom, âge]</strong> de la clase;</li>
-<li>líneas 30-32: la función <em>__str__</em> sustituye al método que antes se llamaba <em>identidad</em>. El nombre <strong>[__str__]</strong> (dos guiones bajos delante y detrás) no es casual. Lo veremos más adelante;</li>
+<li>líneas 30-32: la función <em>__str__</em> sustituye al método que antes se llamaba <em>identité</em>. El nombre <strong>[__str__]</strong> (dos guiones bajos delante y detrás) no es casual. Lo veremos más adelante;</li>
 <li>líneas 83-86: instanciación de una persona y posterior visualización de su identidad;</li>
 <li>línea 84: instanciación;</li>
-<li>línea 86: visualización. La operación solicita mostrar la persona <em>p</em> en forma de cadena de caracteres. El intérprete de Python llama entonces <strong>automáticamente</strong> al método <em>p.__str__()</em> si existe. Este método desempeña la misma función que el método <em>toString()</em> en Java o en los lenguajes .NET;</li>
+<li>línea 86: visualización. La operación solicita mostrar a la persona <em>p</em> en forma de cadena de caracteres. El intérprete de Python llama entonces <strong>automáticamente</strong> al método <em>p.__str__()</em> si existe. Este método desempeña la misma función que el método <em>toString()</em> en Java o en los lenguajes .NET;</li>
 <li>líneas 87-89: gestión de una posible excepción de tipo <em>MyException</em>. A continuación, muestra el error;</li>
 <li>líneas 91-99: lo mismo para una segunda persona instanciada con parámetros erróneos;</li>
 <li>líneas 102-109: lo mismo para una tercera persona instanciada con los parámetros por defecto: no se pasa ningún parámetro. En este caso se utilizan los valores por defecto de estos parámetros en el constructor;</li>
-<li>líneas 112-117: se ha indicado que el atributo <strong>[__prénom]</strong> es privado, por lo que normalmente no es accesible desde fuera de la clase. Queremos verificarlo;</li>
+<li>líneas 112-117: se ha dicho que el atributo <strong>[__prénom]</strong> era privado, por lo que normalmente no es accesible desde fuera de la clase. Queremos verificarlo;</li>
 <li>líneas 112-114: se asigna un valor al atributo <strong>[__prénom]</strong> y, a continuación, se comprueba el valor de los atributos <strong>[__prénom]</strong> y <strong>[prénom],</strong> que normalmente son iguales;</li>
 <li>líneas 115-117: se repite la operación, inicializando esta vez el atributo <strong>[prénom]</strong>;</li>
 </ul>
@@ -1971,14 +1971,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content">p.__prénom=Gaëlle</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">p.prénom=Sébastien</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">p.__prénom=Gaëlle</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
 <p><strong>Notas</strong></p>
 <ul>
-<li>líneas 5-6: se observa que la asignación <strong>[p.__prénom = &quot;Gaëlle&quot;]</strong> no ha modificado el valor del atributo <strong>[prénom]</strong>, línea 5;</li>
-<li>líneas 7-8: se observa que la asignación <strong>[p.prénom = &quot;Sébastien&quot;]</strong> no ha modificado el valor del atributo <strong>[__prénom]</strong>, línea 8;</li>
+<li>líneas 5-6: se observa que la asignación <strong>[p.__prénom = &quot;Gaëlle&quot;]</strong> no ha cambiado el valor del atributo <strong>[prénom]</strong>, línea 5;</li>
+<li>líneas 7-8: se observa que la asignación <strong>[p.prénom = &quot;Sébastien&quot;]</strong> no ha cambiado el valor del atributo <strong>[__prénom]</strong>, línea 8;</li>
 </ul>
 <p>¿Qué se deduce de esto? Que, probablemente, la operación <strong>[p.__prénom = &quot;Gaëlle&quot;]</strong> ha creado un atributo público <strong>[__prénom]</strong> en la clase, pero que este es diferente del atributo privado <strong>[__prénom]</strong> manipulado dentro de la misma;</p>
 <p><span id="refheading382842423505" name="refheading382842423505" class="odt-bookmark-anchor"></span>
@@ -1986,51 +1986,51 @@
 <h2 id="126-script-classes_06-adicion-de-un-metodo-de-inicializacion-del-objeto">12.6. <span style="color: #4f81bd"><strong>Script</strong> [classes_06]<strong>: adición de un método de inicialización del objeto</strong></span></h2>
 <p>El script <strong>[classes_06]</strong> añade un método a la clase <strong>[Personne]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se ha configurado la ruta del sistema; se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">utilitaires</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># una clase de excepción propietaria derivada de [BaseException]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># una clase de excepción propia derivada de [BaseException]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(</span><span style="color:#2b91af">BaseException</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># no hacer nada: aula vacía</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># no se hace nada: clase vacía</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">pass</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># clase de persona</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># clase Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fabricante</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># constructor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;y&quot;</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000"> = 0):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># apellido: apellido de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># edad: edad de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># guardar parámetros</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># las inicializaciones se realizarán mediante setters</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># memorización de los parámetros</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># las inicializaciones se realizarán mediante los setters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.prénom = </span><span style="color:#808080">prénom</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.nom = </span><span style="color:#808080">nom</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.âge = </span><span style="color:#808080">âge</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># otro método de inicialización</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> init_with_personne(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">, </span><span style="color:#808080">p</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># inicializa el objeto actual con una persona p</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.__init__(</span><span style="color:#808080">p</span><span style="color:#000000">.prénom, </span><span style="color:#808080">p</span><span style="color:#000000">.nom, </span><span style="color:#808080">p</span><span style="color:#000000">.âge)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># método toString de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __str__(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[{self.__prénom},{self.__nom},{self.__âge}]</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># captadores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># getters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    …</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># colocadores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># setters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    …</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># un objeto Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
@@ -2039,9 +2039,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del objeto p</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;personne={p}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mensaje de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del mensaje de error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># otro objeto Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># instanciación de la clase Persona</span></span></span>
@@ -2049,34 +2049,34 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del objeto p</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;p={p}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mensaje de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del mensaje de error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># otra persona, esta vez sin parámetros</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># instanciación de la clase Persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    p = </span><span style="color:#2b91af">Personne</span><span style="color:#000000">()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># objeto mostrar p</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del objeto p</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;p={p}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mensaje de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del mensaje de error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># otra persona obtenida mediante copia</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># otra persona obtenida por copia</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># instanciación de la clase Persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    p2 = </span><span style="color:#2b91af">Personne</span><span style="color:#000000">()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    p2.init_with_personne(p)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mostrar objeto p2</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del objeto p2</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;p2={p2}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mensaje de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización del mensaje de error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
 </code></pre></div>
 
 <p><strong>Notas</strong>:</p>
 <ul>
-<li>la diferencia con respecto al script anterior se encuentra en las líneas 30-33. Se ha añadido el método <em>initWithPersonne.</em> Este invoca al constructor <em>__init__</em>. No es posible, como en los lenguajes tipados, tener métodos con el mismo nombre diferenciados por la naturaleza de sus parámetros o de su resultado. Por lo tanto, no es posible tener varios constructores que construyan el objeto a partir de parámetros diferentes, en este caso un objeto de tipo <em>Persona</em>;</li>
+<li>la diferencia con respecto al script anterior se encuentra en las líneas 30-33. Se ha añadido el método <em>initWithPersonne.</em> Este invoca al constructor <em>__init__</em>. No es posible, como en los lenguajes tipados, tener métodos con el mismo nombre diferenciados por la naturaleza de sus parámetros o de su resultado. Por lo tanto, no es posible tener varios constructores que construyan el objeto a partir de parámetros diferentes, en este caso un objeto de tipo <em>Personne</em>;</li>
 </ul>
 <p><strong>Resultados</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
@@ -2085,7 +2085,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">L&#x27;âge doit être un entier &gt;=0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">p=<span style="font-weight:bold">[x,y,0]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">p2=<span style="font-weight:bold">[x,y,0]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -2097,16 +2097,16 @@
 <p>Ambas clases se encontrarán en el módulo <strong>[myclasses.py]</strong> mencionado anteriormente.</p>
 <p>El script <strong>[classes_07]</strong> muestra que se puede obtener una lista de objetos:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># la ruta del sistema está configurada: se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">myclasses</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> Personne</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- main</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># crear una lista de objetos persona</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># creación de una lista de objetos persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">groupe = </span><span style="font-weight:bold;color:#000000">[Personne(</span><span style="font-weight:bold;color:#a31515">&quot;Paul&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;Langevin&quot;</span><span style="font-weight:bold;color:#000000">, 48), Personne(</span><span style="font-weight:bold;color:#a31515">&quot;Sylvie&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;Lefur&quot;</span><span style="font-weight:bold;color:#000000">, 70)]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># identidad de estas personas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> i </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#2b91af">range</span><span style="color:#000000">(len(groupe)):</span></span></span>
@@ -2125,7 +2125,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Users\serge\.virtualenvs\cours-python-v02\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/v-02/classes/01/classes_07.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">groupe<span style="font-weight:bold">[0]</span>=<span style="font-weight:bold">[Paul,Langevin,48]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">groupe<span style="font-weight:bold">[1]</span>=<span style="font-weight:bold">[Sylvie,Lefur,70]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -2134,32 +2134,32 @@
 <h2 id="128-script-classes_08-creacion-de-una-clase-derivada-de-la-clase-persona">12.8. <span style="color: #4f81bd"><strong>Script</strong> [classes_08]<strong>: creación de una clase derivada de la clase Persona</strong></span></h2>
 <p>Definimos en el módulo <strong>[myclasses]</strong> la siguiente clase <strong>[Enseignant]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
-<span class="odt-code-line"><span class="odt-code-line-content"># clase Profesor</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># classe Enseignant</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Enseignant</span><span style="color:#000000">(</span><span style="color:#2b91af">Personne</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fabricante</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># constructeur</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000"> = 0, </span><span style="color:#808080">discipline</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># edad: edad de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># asignatura: disciplina impartida</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># inicialización de los padres</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># prénom : prénom de la personne</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nom : nom de la personne</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># âge : âge de la personne</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># discipline : discpline enseignée</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># initialisation du parent</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#2b91af">Personne</span><span style="color:#000000">.__init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># otras inicializaciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># autres initialisations</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.discipline = </span><span style="color:#808080">discipline</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># toString</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __str__(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#a31515">f&quot;enseignant</span><span style="font-weight:bold;color:#a31515">[{super().__str__()},{self.discipline}]</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propriétés</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> discipline(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__discipline</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">discipline</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">discipline</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">discipline</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la disciplina debe ser una cadena no vacía</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la discipline doit être une chaîne non vide</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span><span style="color:#000000">.is_string_ok(</span><span style="color:#808080">discipline</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__discipline = </span><span style="color:#808080">discipline</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
@@ -2167,24 +2167,24 @@
 </code></pre></div>
 
 <ul>
-<li>línea 2: declara la clase <em>«Enseignant»</em> como una clase derivada de la clase <em>«Personne</em>». Una clase derivada tiene todas las propiedades (atributos y métodos) de su clase padre, además de las propias;</li>
+<li>línea 2: declara la clase <em>Enseignant</em> como una clase derivada de la clase <em>Personne</em>. Una clase derivada tiene todas las propiedades (atributos y métodos) de su clase padre, además de las propias;</li>
 <li>línea 13: la clase <strong>[Enseignant]</strong> define un nuevo atributo <strong>[discipline]</strong>;</li>
 <li>línea 11: el constructor de la clase derivada <em>Enseignant</em> debe llamar al constructor de la clase padre <em>Personne</em>, transmitiéndole los parámetros que espera;</li>
 <li>línea 17: la función <strong>[super()]</strong> devuelve la clase padre. Aquí se llama a la función <strong>[__str__]</strong> de la clase padre;</li>
-<li>líneas 19-30: se definen los métodos getter y setter del nuevo atributo <strong>[discipline]</strong>;</li>
+<li>líneas 19-30: se definen el getter y el setter del nuevo atributo <strong>[discipline]</strong>;</li>
 </ul>
 <p>El script <strong>[classes_08]</strong> utiliza la clase <strong>[Enseignant]</strong> de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">myclasses</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span><span style="color:#000000">, </span><span style="color:#2b91af">Enseignant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- main</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># creación de una matriz de objetos Personne y derivados</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># creación de una tabla de objetos Persona y derivados</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">groupe = </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#2b91af">Enseignant</span><span style="font-weight:bold;color:#000000">(</span><span style="font-weight:bold;color:#a31515">&quot;Paul&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;Langevin&quot;</span><span style="font-weight:bold;color:#000000">, 48, </span><span style="font-weight:bold;color:#a31515">&quot;anglais&quot;</span><span style="font-weight:bold;color:#000000">), </span><span style="font-weight:bold;color:#2b91af">Personne</span><span style="font-weight:bold;color:#000000">(</span><span style="font-weight:bold;color:#a31515">&quot;Sylvie&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;Lefur&quot;</span><span style="font-weight:bold;color:#000000">, 70)]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># identidad de estas personas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> i </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#2b91af">range</span><span style="color:#000000">(len(groupe)):</span></span></span>
@@ -2201,7 +2201,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/classes/01/classes_08.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">groupe<span style="font-weight:bold">[0]</span>=enseignant<span style="font-weight:bold">[[Paul,Langevin,48]</span>,anglais]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">groupe<span style="font-weight:bold">[1]</span>=<span style="font-weight:bold">[Sylvie,Lefur,70]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -2210,25 +2210,25 @@
 <h2 id="129-script-classes_09-segunda-clase-derivada-de-la-clase-persona">12.9. <span style="color: #4f81bd"><strong>Script</strong> [classes_09]<strong>: segunda clase derivada de la clase Persona</strong></span></h2>
 <p>El script <strong>[classes_09]</strong> introduce la clase <strong>[Etudiant]</strong> derivada de la clase <strong>[Personne]</strong>. Esta se define de la siguiente manera en el módulo <strong>[myclasses]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
-<span class="odt-code-line"><span class="odt-code-line-content"># clase de estudiantes</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># classe Etudiant</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Etudiant</span><span style="color:#000000">(</span><span style="color:#2b91af">Personne</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fabricante</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># constructeur</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;y&quot;</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000"> = 0, </span><span style="color:#808080">formation</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#2b91af">Personne</span><span style="color:#000000">.__init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.formation = </span><span style="color:#808080">formation</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># toString</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __str__(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#a31515">f&quot;étudiant</span><span style="font-weight:bold;color:#a31515">[{super().__str__()},{self.formation}]</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propriétés</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> formation(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__formation</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">formation</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">formation</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">formation</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la formación debe ser una cadena no vacía</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la formation doit être une chaîne non vide</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span><span style="color:#000000">.is_string_ok(</span><span style="color:#808080">formation</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__formation = </span><span style="color:#808080">formation</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
@@ -2237,21 +2237,21 @@
 
 <p>El script <strong>[classes_09]</strong> utiliza la clase <strong>[Etudiant]</strong> de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado; se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">myclasses</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span><span style="color:#000000">, </span><span style="color:#2b91af">Enseignant</span><span style="color:#000000">, </span><span style="color:#2b91af">Etudiant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- main</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># creación de una matriz de objetos Personne y derivados</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- principal</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># creación de una tabla de objetos Persona y derivados</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">groupe = </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#2b91af">Enseignant</span><span style="font-weight:bold;color:#000000">(</span><span style="font-weight:bold;color:#a31515">&quot;Paul&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;Langevin&quot;</span><span style="font-weight:bold;color:#000000">, 48, </span><span style="font-weight:bold;color:#a31515">&quot;anglais&quot;</span><span style="font-weight:bold;color:#000000">), </span><span style="font-weight:bold;color:#2b91af">Personne</span><span style="font-weight:bold;color:#000000">(</span><span style="font-weight:bold;color:#a31515">&quot;Sylvie&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;Lefur&quot;</span><span style="font-weight:bold;color:#000000">, 70),</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">          </span><span style="font-weight:bold;color:#2b91af">Etudiant</span><span style="font-weight:bold;color:#000000">(</span><span style="font-weight:bold;color:#a31515">&quot;Steve&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;Boer&quot;</span><span style="font-weight:bold;color:#000000">, 22, </span><span style="font-weight:bold;color:#a31515">&quot;iup2 qualité&quot;</span><span style="font-weight:bold;color:#000000">)]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># identidad de estas personas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> personne </span><span style="color:#0000ff">in</span><span style="color:#000000"> groupe:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de personas</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">personne</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
@@ -2265,7 +2265,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant<span style="font-weight:bold">[[Paul,Langevin,48]</span>,anglais]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">[Sylvie,Lefur,70]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">étudiant<span style="font-weight:bold">[[Steve,Boer,22]</span>,iup2 qualité]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -2273,18 +2273,18 @@
 <h2 id="1210-script-classes_10-la-propiedad-__dict__">12.10. <span style="color: #4f81bd"><strong>Script</strong> [classes_10]<strong>: la propiedad</strong> [__dict__]</span></h2>
 <p>El script <strong>[classes_10]</strong> presenta la propiedad <strong>[__dict__],</strong> que utilizaremos a menudo a partir de ahora:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado; se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">myclasses</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Etudiant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------- main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># creación de un estudiante</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">étudiant=</span><span style="color:#2b91af">Etudiant</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;Steve&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;Boer&quot;</span><span style="color:#000000">, 22, </span><span style="color:#a31515">&quot;iup2 qualité&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># diccionario inmobiliario</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># diccionario de propiedades</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(étudiant.__dict__)</span></span>
 </code></pre></div>
 

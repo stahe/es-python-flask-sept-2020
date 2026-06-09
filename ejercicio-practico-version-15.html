@@ -12,7 +12,7 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/es-python-flask-sept-2020/ejercicio-de-aplicacion-version-15.html">
+        <link rel="canonical" href="https://stahe.github.io/es-python-flask-sept-2020/ejercicio-practico-version-15.html">
       
       
         <link rel="prev" href="ejercicio-de-aplicacion-version-14.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>35. Ejercicio de aplicación: version 15 - Introducción a Python 3 y al marco web Flask a través de ejemplos</title>
+        <title>35. Ejercicio práctico: version 15 - Introducción a Python 3 y al marco web Flask a través de ejemplos</title>
       
     
     
@@ -94,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#35-ejercicio-de-aplicacion-version-15" class="md-skip">
+        <a href="#35-ejercicio-practico-version-15" class="md-skip">
           Skip to content
         </a>
       
@@ -130,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              35. Ejercicio de aplicación: version 15
+              35. Ejercicio práctico: version 15
             
           </span>
         </div>
@@ -1239,7 +1239,7 @@
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1250,14 +1250,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link md-nav__link--active">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1522,7 +1522,7 @@
 
 <p><span id="toc48549324" name="toc48549324" class="odt-bookmark-anchor"></span>
 <span id="exercicedapplication11" name="exercicedapplication11" class="odt-bookmark-anchor"></span></p>
-<h1 id="35-ejercicio-de-aplicacion-version-15">35. <span style="color: #365f91">Ejercicio de aplicación: version 15</span></h1>
+<h1 id="35-ejercicio-practico-version-15">35. <span style="color: #365f91">Ejercicio práctico: version 15</span></h1>
 <p><span id="toc48549325" name="toc48549325" class="odt-bookmark-anchor"></span></p>
 <h2 id="351-introduccion">35.1. <span style="color: #4f81bd">Introducción</span></h2>
 <p>Este version tiene como objetivo resolver problemas relacionados con la actualización de las páginas de la aplicación en el navegador (F5). Veamos un ejemplo. El usuario acaba de eliminar la simulación de id=3:</p>
@@ -1578,32 +1578,32 @@
 <p>En los dos archivos <strong>[routes_with_csrftoken]</strong> y <strong>[routes_without_csrftoken]</strong>, debemos crear las cuatro rutas de las cuatro acciones ASV que muestran las cuatro vistas. Las demás rutas permanecen sin cambios.</p>
 <p>En <strong>[routes_with_csrftoken]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># visualizar-ver-cálculo-impuestos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-vista-cálculo-impuestos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/afficher-vue-calcul-impot</span><span style="color:#a31515">/&lt;string:csrf_token&gt;&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_vue_calcul_impot(csrf_token: str) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-ver-autenticación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-vista-autenticación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/afficher-vue-authentification</span><span style="color:#a31515">/&lt;string:csrf_token&gt;&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_vue_authentification(csrf_token: str) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ver-lista-simulaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-vista-lista-simulaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/afficher-vue-liste-simulations</span><span style="color:#a31515">/&lt;string:csrf_token&gt;&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_vue_liste_simulations(csrf_token: str) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-ver-lista_errores</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-vista-lista_errores</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/afficher-vue-liste-erreurs</span><span style="color:#a31515">/&lt;string:csrf_token&gt;&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_vue_liste_erreurs(csrf_token: str) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
 </code></pre></div>
 
-<p>Líneas 1-23, hemos creado cuatro rutas para cuatro acciones ASV:</p>
+<p>En las líneas 1-23, hemos creado cuatro rutas para cuatro acciones ASV:</p>
 <ul>
   <li><b>[/afficher-vue-authentification]</b>, línea 8, muestra la vista de autenticación;
   </li>
@@ -1617,29 +1617,29 @@
 
 <p>Se hace lo mismo en el archivo <strong>[routes_with_csrftoken]</strong> de las rutas sin peaje:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># rutas ASV -------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># visualizar-ver-cálculo-impuestos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># rutas ASV -------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-vista-cálculo-impuestos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/afficher-vue-calcul-impot</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_vue_calcul_impot() -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-ver-autenticación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-vista-autenticación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/afficher-vue-authentification</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_vue_authentification() -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ver-lista-simulaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-vista-lista-simulaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/afficher-vue-liste-simulations</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_vue_liste_simulations() -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-ver-lista_errores</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-vista-lista_errores</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/afficher-vue-liste-erreurs</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_vue_liste_erreurs() -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
 </code></pre></div>
 
@@ -1650,17 +1650,17 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_api <span style="color:#0000ff">import</span> status</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> werkzeug.local <span style="color:#0000ff">import</span> LocalProxy</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> InterfaceController <span style="color:#0000ff">import</span> InterfaceController</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> AfficherVueAuthentificationController(InterfaceController):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> execute(self, request: LocalProxy, session: LocalProxy, config: dict) -&gt; (dict, int):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># recuperar elementos de path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se recuperan los elementos de path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        params = request.path.split(<span style="color:#a31515">&#x27;/&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        action = params<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#098658">1</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cambio de vista - sólo un código de estado para establecer</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cambio de vista: solo hay que establecer un código de estado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">1100</span>, <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="color:#a31515">&quot;&quot;</span>}, status.HTTP_200_OK</span></span>
 </code></pre></div>
 
@@ -1669,17 +1669,17 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_api <span style="color:#0000ff">import</span> status</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> werkzeug.local <span style="color:#0000ff">import</span> LocalProxy</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> InterfaceController <span style="color:#0000ff">import</span> InterfaceController</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> AfficherVueCalculImpotController(InterfaceController):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> execute(self, request: LocalProxy, session: LocalProxy, config: dict) -&gt; (dict, int):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># recuperar elementos de path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se recuperan los elementos de path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        params = request.path.split(<span style="color:#a31515">&#x27;/&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        action = params<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#098658">1</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cambio de vista - sólo un código de estado para establecer</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cambio de vista: solo hay que establecer un código de estado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">1400</span>, <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="color:#a31515">&quot;&quot;</span>}, status.HTTP_200_OK</span></span>
 </code></pre></div>
 
@@ -1687,17 +1687,17 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_api <span style="color:#0000ff">import</span> status</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> werkzeug.local <span style="color:#0000ff">import</span> LocalProxy</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> InterfaceController <span style="color:#0000ff">import</span> InterfaceController</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> AfficherVueListeSimulationsController(InterfaceController):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> execute(self, request: LocalProxy, session: LocalProxy, config: dict) -&gt; (dict, int):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># recuperamos los elementos de path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se recuperan los elementos de path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        params = request.path.split(<span style="color:#a31515">&#x27;/&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        action = params<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#098658">1</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cambio de vista - sólo un código de estado para establecer</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cambio de vista: solo hay que establecer un código de estado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">1200</span>, <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="color:#a31515">&quot;&quot;</span>}, status.HTTP_200_OK</span></span>
 </code></pre></div>
 
@@ -1705,17 +1705,17 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_api <span style="color:#0000ff">import</span> status</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> werkzeug.local <span style="color:#0000ff">import</span> LocalProxy</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> InterfaceController <span style="color:#0000ff">import</span> InterfaceController</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> AfficherVueListeErreursController(InterfaceController):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> execute(self, request: LocalProxy, session: LocalProxy, config: dict) -&gt; (dict, int):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># recuperar elementos de path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se recuperan los elementos de path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        params = request.path.split(<span style="color:#a31515">&#x27;/&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        action = params<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#098658">1</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cambio de vista - sólo un código de estado para establecer</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cambio de vista: solo hay que establecer un código de estado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">1300</span>, <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="color:#a31515">&quot;&quot;</span>}, status.HTTP_200_OK</span></span>
 </code></pre></div>
 
@@ -1730,15 +1730,16 @@
   <li>el código 1300 debe mostrar la vista de errores inesperados;
   </li>
 </ul>
+
 <p><span id="toc48549329" name="toc48549329" class="odt-bookmark-anchor"></span></p>
 <h3 id="3523-la-nueva-configuracion-mvc">35.2.3. <span style="color: #4f81bd"><strong>La nueva configuración MVC</strong></span></h3>
 <p>Dado que se había vuelto demasiado grande, la configuración MVC se ha dividido en cuatro archivos:</p>
 <ul>
   <li><b>[controllers]</b>: la lista de controladores C de la aplicación MVC;
   </li>
-  <li><b>[ads_actions]</b>: enumera las acciones de ADS (Acción Do Something);
+  <li><b>[ads_actions]</b>: lista de acciones ADS (Acción Do Something);
   </li>
-  <li><b>[asv_actions]</b>: lista de las acciones de ASV (Acción Mostrar vista);
+  <li><b>[asv_actions]</b>: lista de las acciones ASV (Acción Mostrar vista);
   </li>
   <li><b>[responses]</b>: enumera las clases de las respuestas HTTP de la aplicación;
   </li>
@@ -1747,23 +1748,23 @@
 <p>Empecemos por lo más sencillo, el archivo de respuestas HTTP <strong>[responses]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(config: dict) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación MVC</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># las respuestas HTTP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación MVC</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># las respuestas HTTP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> HtmlResponse <span style="color:#0000ff">import</span> HtmlResponse</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> JsonResponse <span style="color:#0000ff">import</span> JsonResponse</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> XmlResponse <span style="color:#0000ff">import</span> XmlResponse</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># los diferentes tipos de respuesta (json, xml, html)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># los diferentes tipos de respuesta (json, xml, html)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    responses = {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;json&quot;</span>: JsonResponse(),</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;html&quot;</span>: HtmlResponse(),</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;xml&quot;</span>: XmlResponse()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># devuelve el diccionario de respuesta HTTP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se genera el diccionario de respuestas HTTP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># respuestas HTTP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># respuestas HTTP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;responses&quot;</span>: responses,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 </code></pre></div>
@@ -1772,12 +1773,12 @@
 <p>El archivo <strong>[controllers]</strong> de los controladores tampoco presenta sorpresas. Simplemente se han añadido los nuevos controladores de las acciones ASV.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(config: dict) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación MVC</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># el controlador principal</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación MVC</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># el controlador principal</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> MainController <span style="color:#0000ff">import</span> MainController</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># controladores de acción ADS</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># los controladores de acciones ADS</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> AuthentifierUtilisateurController <span style="color:#0000ff">import</span> AuthentifierUtilisateurController</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> CalculerImpotController <span style="color:#0000ff">import</span> CalculerImpotController</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> CalculerImpotsController <span style="color:#0000ff">import</span> CalculerImpotsController</span></span>
@@ -1787,48 +1788,48 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> ListerSimulationsController <span style="color:#0000ff">import</span> ListerSimulationsController</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> SupprimerSimulationController <span style="color:#0000ff">import</span> SupprimerSimulationController</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> AfficherCalculImpotController <span style="color:#0000ff">import</span> AfficherCalculImpotController</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="background-color:#fff2cc;color:#008000"># controladores de acción ASV</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="background-color:#fff2cc;color:#008000"># los controladores de acciones ASV</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> AfficherVueCalculImpotController <span style="color:#0000ff">import</span> AfficherVueCalculImpotController</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> AfficherVueAuthentificationController <span style="color:#0000ff">import</span> AfficherVueAuthentificationController</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> AfficherVueListeErreursController <span style="color:#0000ff">import</span> AfficherVueListeErreursController</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> AfficherVueListeSimulationsController <span style="color:#0000ff">import</span> AfficherVueListeSimulationsController</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># acciones autorizadas y sus auditores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># acciones autorizadas y sus controladores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    controllers = {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># inicialización de una sesión de cálculo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># inicialización de una sesión de cálculo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;init-session&quot;</span>: InitSessionController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># autenticación de usuarios</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># autenticación de un usuario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;authentifier-utilisateur&quot;</span>: AuthentifierUtilisateurController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># enlace a la vista de cálculo de impuestos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># enlace a la vista de cálculo del impuesto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;afficher-calcul-impot&quot;</span>: AfficherCalculImpotController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># cálculo de impuestos en modo individual</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># cálculo del impuesto en modo individual</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;calculer-impot&quot;</span>: CalculerImpotController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># cálculo de impuestos por lotes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># cálculo del impuesto en modo por lotes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;calculer-impots&quot;</span>: CalculerImpotsController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># lista de simulaciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># lista de simulaciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;lister-simulations&quot;</span>: ListerSimulationsController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># borrar una simulación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># eliminación de una simulación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;supprimer-simulation&quot;</span>: SupprimerSimulationController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># fin de la sesión de cálculo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># fin de la sesión de cálculo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;fin-session&quot;</span>: FinSessionController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># obtención de datos de las autoridades fiscales</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># obtención de datos de la administración tributaria</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;get-admindata&quot;</span>: GetAdminDataController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># controlador principal</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># controlador principal</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;main-controller&quot;</span>: MainController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># visualización de la vista de autenticación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># visualización de la vista de autenticación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#a31515">afficher-vue-authentification</span><span style="color:#a31515">&quot;</span>: AfficherVueAuthentificationController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># visualizar la vista de cálculo de impuestos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># Visualización de la vista de cálculo del impuesto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#a31515">afficher-vue-calcul-impot</span><span style="color:#a31515">&quot;</span>: AfficherVueCalculImpotController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># visualización de la vista de simulaciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># visualización de la vista de simulaciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#a31515">afficher-vue-liste-simulations</span><span style="color:#a31515">&quot;</span>: AfficherVueListeSimulationsController(),</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># visualización de la vista de errores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># visualización de la vista de errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#a31515">afficher-vue-liste-erreurs</span><span style="color:#a31515">&quot;</span>: AfficherVueListeErreursController()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># realizar la configuración del controlador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se muestra la configuración de los controladores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># controladores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># controladores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;controllers&quot;</span>: controllers,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 </code></pre></div>
@@ -1836,44 +1837,44 @@
 <p>La configuración <strong>[asv_actions]</strong> de las acciones ASV es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(config: dict) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación MVC</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># las vistas HTML y sus modelos dependen del estado renderizado por el controlador</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># actions ASV (Acción Mostrar vista)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación MVC</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># las vistas HTML y sus plantillas dependen del estado devuelto por el controlador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># acciones ASV (Acción Mostrar vista)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    asv = <span style="font-weight:bold">[</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            </span><span style="font-weight:bold;color:#008000"># vista de autenticación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            </span><span style="font-weight:bold;color:#008000"># vista de autenticación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            </span><span style="font-weight:bold;color:#a31515">&quot;états&quot;</span><span style="font-weight:bold">: [</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                1100,  # /visualizar-autenticación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                1100,  # /mostrar-vista-autenticación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            ]</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;view_name&quot;</span>: <span style="color:#a31515">&quot;views/vue-authentification.html&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># cálculo de impuestos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># vista de cálculo de impuestos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;états&quot;</span>: <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                1400,  # /display-view-tax-calculation</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                1400,  # /mostrar-vista-cálculo-impuesto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            ]</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;view_name&quot;</span>: <span style="color:#a31515">&quot;views/vue-calcul-impot.html&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># vista de la lista de simulaciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># vista de la lista de simulaciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;états&quot;</span>: <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                1200,  # /visualizar-lista-simulaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                1200,  # /mostrar-vista-lista-simulaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            ]</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;view_name&quot;</span>: <span style="color:#a31515">&quot;views/vue-liste-simulations.html&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># vista de la lista de errores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># vista de la lista de errores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;états&quot;</span>: <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                1300,  # /visualizar-lista-de-errores</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                1300,  # /mostrar-vista-lista-errores</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            ]</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;view_name&quot;</span>: <span style="color:#a31515">&quot;views/vue-erreurs.html&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># devuelve la configuración ASV</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se muestra la configuración ASV</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># vistas y modelos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># vistas y plantillas</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;asv&quot;</span>: asv,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 </code></pre></div>
@@ -1894,70 +1895,70 @@
 <p>El archivo <strong>[ads_actions]</strong> agrupa las acciones ADS:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(config: dict) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación MVC</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># ver modelos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación MVC</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># las plantillas de las vistas</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> ModelForAuthentificationView <span style="color:#0000ff">import</span> ModelForAuthentificationView</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> ModelForCalculImpotView <span style="color:#0000ff">import</span> ModelForCalculImpotView</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> ModelForErreursView <span style="color:#0000ff">import</span> ModelForErreursView</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> ModelForListeSimulationsView <span style="color:#0000ff">import</span> ModelForListeSimulationsView</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># acciones ADS (Acción Hacer Algo)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># acciones ADS (Acción «Hacer algo»)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ads = <span style="font-weight:bold">[</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            </span><span style="font-weight:bold;color:#a31515">&quot;états&quot;</span><span style="font-weight:bold">: [</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                400,  # /terminar sesión con éxito</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                400,  # /fin-sesión correcta</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            ]</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># redirección a la acción ADS</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># redirección a la acción ADS</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;to&quot;</span>: <span style="color:#a31515">&quot;/init-session/html&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;états&quot;</span>: <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                700,  # /init-session - éxito</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                201,  # /authentifier-user fallo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                700,  # /iniciar-sesión - éxito</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                201,  # /autenticar-usuario - error</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            ]</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># redirección a la acción ASV</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># redirección a la acción ASV</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;to&quot;</span>: <span style="color:#a31515">&quot;/afficher-vue-authentification&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># modelo de la vista siguiente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># plantilla de la siguiente vista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;model_for_view&quot;</span>: ModelForAuthentificationView()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;états&quot;</span>: <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                200,  # /authentifier-user éxito</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                300,  # /calcular-impuestos-éxito</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                301,  # /calcular-impuestos-fracaso</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                800,  # /display-tax-calculation enlace</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                200,  # /autenticar-usuario éxito</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                300,  # /calcular-impuesto correcto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                301,  # /calcular-impuesto error</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                800,  # /mostrar-cálculo-impuestos enlace</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            ]</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># redirección a la acción ASV</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># redirección a la acción ASV</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;to&quot;</span>: <span style="color:#a31515">&quot;/afficher-vue-calcul-impot&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># modelo de la vista siguiente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># plantilla de la vista siguiente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;model_for_view&quot;</span>: ModelForCalculImpotView()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;états&quot;</span>: <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                500,  # /éxito de las simulaciones de listas</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                600,  # /suprimir-simulación éxito</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                500,  # /listar-simulaciones éxito</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                600,  # /eliminar-simulación correcto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">            ]</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># redirección a la acción ASV</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># redirección a la acción ASV</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;to&quot;</span>: <span style="color:#a31515">&quot;/afficher-vue-liste-simulations&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># modelo de la vista siguiente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># plantilla de la vista siguiente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;model_for_view&quot;</span>: ModelForListeSimulationsView()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># vista de errores inesperados</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># vista de errores inesperados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    view_erreurs = {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># redirección a la acción ASV</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># redirección a la acción ASV</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;to&quot;</span>: <span style="color:#a31515">&quot;/afficher-vue-liste-erreurs&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># modelo de la vista siguiente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># plantilla de la siguiente vista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;model_for_view&quot;</span>: ModelForErreursView()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># devuelve la configuración MVC</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se realiza la configuración MVC</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># acciones ADS</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># acciones ADS</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;ads&quot;</span>: ads,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># la aparición de errores inesperados</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># vista de errores inesperados</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;view_erreurs&quot;</span>: view_erreurs,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 </code></pre></div>
@@ -1978,42 +1979,42 @@
 <p>El archivo <strong>[main/config],</strong> que reúne todas las configuraciones, evoluciona de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(config: dict) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de syspath</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de syspath</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> syspath</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;syspath&#x27;</span><span style="font-weight:bold">]</span> = syspath.configure(config)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la aplicación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># Configuración de la aplicación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> parameters</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold">]</span> = parameters.configure(config)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la base de datos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la base de datos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> database</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;database&quot;</span><span style="font-weight:bold">]</span> = database.configure(config)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># instanciación de capas de aplicación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># instanciación de las capas de la aplicación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> layers</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;layers&#x27;</span><span style="font-weight:bold">]</span> = layers.configure(config)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración MVC de la capa [web]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la capa MVC</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">]</span> = {}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de los controladores de capa [web]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># Configuración de los controladores de la capa [web]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> controllers</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">]</span>.update(controllers.configure(config))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># actions ASV (Acción Mostrar vista)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># acciones ASV (Acción Mostrar vista)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> asv_actions</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">]</span>.update(asv_actions.configure(config))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># acciones ADS (Acción Hacer Algo)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># acciones ADS (Acción «Do Something»)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> ads_actions</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">]</span>.update(ads_actions.configure(config))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de la respuesta HTTP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># configuración de respuestas HTTP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> responses</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">]</span>.update(responses.configure(config))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># devolver la configuración</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se devuelve la configuración</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> config</span></span>
 </code></pre></div>
 
@@ -2024,23 +2025,23 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask <span style="color:#0000ff">import</span> Request</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> werkzeug.local <span style="color:#0000ff">import</span> LocalProxy</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> AbstractBaseModelForView <span style="color:#0000ff">import</span> AbstractBaseModelForView</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> ModelForAuthentificationView(AbstractBaseModelForView):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> get_model_for_view(self, request: Request, session: LocalProxy, config: dict, résultat: dict) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># encapsulamos los datos de la página en el modelo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># encapsulamos los datos de la página en la plantilla</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        modèle = {}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">…</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ficha csrf</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># token CSRF</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        modèle<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;csrf_token&#x27;</span><span style="font-weight:bold">]</span> = super().get_csrftoken(config)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># posibles acciones desde la vista</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># acciones posibles desde la vista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        modèle<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;actions_possibles&#x27;</span><span style="font-weight:bold">]</span> = <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;afficher-vue-authentification&quot;</span><span style="font-weight:bold">, </span><span style="font-weight:bold;color:#a31515">&quot;authentifier-utilisateur&quot;</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># renderizamos el modelo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se devuelve la plantilla</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> modèle</span></span>
 </code></pre></div>
 
@@ -2056,12 +2057,12 @@
 </ul>
 
 <p>Se ha escrito:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content">        # posibles acciones desde la vista</span></span>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content">        # acciones posibles desde la vista</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        modèle<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;actions_possibles&#x27;</span><span style="font-weight:bold">]</span> = <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;afficher-vue-authentification&quot;</span><span style="font-weight:bold">, </span><span style="font-weight:bold;color:#a31515">&quot;authentifier-utilisateur&quot;</span><span style="font-weight:bold">]</span></span></span>
 </code></pre></div>
 
-<p>En la vista anterior, se observa que, si el usuario actualiza la página, se volverá a ejecutar la acción <strong>[1] [/afficher-vue-authentification]</strong>. Por lo tanto, debe estar autorizada. Se podría haber optado por no autorizarla, en cuyo caso el usuario habría recibido un error cada vez que recargara la página. Se consideró que esto no era deseable.</p>
+<p>En la vista anterior, se ve que si el usuario actualiza la vista, la acción <strong>[1] [/afficher-vue-authentification]</strong> se volverá a ejecutar. Por lo tanto, debe estar autorizada. Se podría haber optado por no autorizarla, en cuyo caso el usuario habría recibido un error cada vez que recargara la página. Se consideró que esto no era deseable.</p>
 <p>Las acciones posibles se incluyen en la plantilla de la vista. Sabemos que esta plantilla se va a poner en sesión.</p>
 <p>Hacemos esto para cada una de las cuatro vistas. Las acciones posibles son entonces las siguientes:</p>
 <p><u><strong>Vista de autenticación</strong></u></p>
@@ -2070,14 +2071,14 @@
 </code></pre></div>
 
 <p><u><strong>Vista de cálculo de impuestos</strong></u></p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"># posibles acciones desde la vista</span></span>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># acciones posibles desde la vista</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">modèle</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;actions_possibles&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;afficher-vue-calcul-impot&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;calculer-impot&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;lister-simulations&quot;</span><span style="font-weight:bold;color:#000000">,</span><span style="font-weight:bold;color:#a31515">&quot;fin-session&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 </code></pre></div>
 
 <p><u><strong>Vista de la lista de simulaciones</strong></u></p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-bash">
-<span class="odt-code-line"><span class="odt-code-line-content"># posibles acciones desde la vista</span></span>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># acciones disponibles desde la vista</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">actions_possibles = </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;afficher-vue-liste-simulations&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;afficher-calcul-impot&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;fin-session&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> len(modèle</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;simulations&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">) != </span><span style="color:#098658">0</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  actions_possibles.append(</span><span style="color:#a31515">&quot;supprimer-simulation&quot;</span><span style="color:#000000">)</span></span></span>
@@ -2085,8 +2086,8 @@
 </code></pre></div>
 
 <p><u><strong>Vista de la lista de errores</strong></u></p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"># posibles acciones desde la vista</span></span>
+<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># acciones posibles desde la vista</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">modèle</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;actions_possibles&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;afficher-vue-liste-erreurs&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;afficher-calcul-impot&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;lister-simulations&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;fin-session&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 </code></pre></div>
 
@@ -2095,84 +2096,84 @@
 <p><img src="images/100000000000020B00000246374424F9.png" width="228" height="254" style="width:6.04cm;height:6.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000020B00000246374424F9.png" /></p>
 <p>El controlador <strong>[MainController]</strong> sufre algunas modificaciones:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importación de dependencias</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># importación de dependencias</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span> threading</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> time</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> random <span style="color:#0000ff">import</span> randint</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_api <span style="color:#0000ff">import</span> status</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_wtf.csrf <span style="color:#0000ff">import</span> generate_csrf, validate_csrf</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> werkzeug.local <span style="color:#0000ff">import</span> LocalProxy</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> wtforms <span style="color:#0000ff">import</span> ValidationError</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> InterfaceController <span style="color:#0000ff">import</span> InterfaceController</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> Logger <span style="color:#0000ff">import</span> Logger</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> SendAdminMail <span style="color:#0000ff">import</span> SendAdminMail</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> send_adminmail(config: dict, message: str):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># enviar un correo electrónico al administrador de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se envía un correo electrónico al administrador de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config_mail = config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;adminMail&#x27;</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config_mail<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;logger&quot;</span><span style="font-weight:bold">]</span> = config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;logger&#x27;</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SendAdminMail.send(config_mail, message)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># controlador de la aplicación principal</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># controlador principal de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> MainController(InterfaceController):</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> execute(self, request: LocalProxy, session: LocalProxy, config: dict) -&gt; (dict, int):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># tramitamos la solicitud</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se procesa la solicitud</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        type_response1 = <span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        logger = <span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">try</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># recuperar elementos de path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se recuperan los elementos de path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            params = request.path.split(<span style="color:#a31515">&#x27;/&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># la acción es el 1er elemento</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># la acción es el primer elemento</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            action = params<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#098658">1</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># registrador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># registrar</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            logger = Logger(config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;logsFilename&#x27;</span><span style="font-weight:bold">]</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># la acción /display-view-list-errors es especial</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># no se realiza ninguna comprobación, de lo contrario se corre el riesgo de entrar en un bucle infinito de redirecciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># la acción /mostrar-vista-lista-errores es especial</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># no se realiza ninguna comprobación, ya que de lo contrario se corre el riesgo de entrar en un bucle infinito de redireccionamientos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            erreur = <span style="color:#0000ff">False</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="background-color:#fff2cc;color:#000000">action != </span><span style="background-color:#fff2cc">&quot;afficher-vue-liste-erreurs</span>&quot;<span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># si error, (resultado] es el resultado que se enviará al cliente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># si hay un error, [resultado] es el resultado que se debe enviar al cliente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                (erreur, résultat, type_response1) = <span style="background-color:#fff2cc">MainController.check_action</span>(params, session, config)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># si no hay error - se ejecuta la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># si no hay error, se ejecuta la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">if</span> <span style="color:#0000ff">not</span> erreur:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                controller = config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;controllers&#x27;</span><span style="font-weight:bold">][action]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                résultat, status_code = controller.execute(request, session, config)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">except</span> BaseException <span style="color:#0000ff">as</span> exception:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># excepciones (inesperadas)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># excepciones (inesperadas)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            résultat = {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">131</span>, <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{exception}</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">]</span>}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            erreur = <span style="color:#0000ff">True</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">finally</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">pass</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># error de ejecución</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># error de ejecución</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> erreur:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># solicitud incorrecta</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># solicitud errónea</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            status_code = status.HTTP_400_BAD_REQUEST</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="background-color:#fff2cc;color:#000000">config</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">[</span><span style="font-weight:bold;background-color:#fff2cc">&#x27;parameters&#x27;</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">][</span><span style="font-weight:bold;background-color:#fff2cc">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">]</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># añadir el csrf_token al resultado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se añade el csrf_token al resultado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            résultat<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;csrf_token&#x27;</span><span style="font-weight:bold">]</span> = generate_csrf()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>….</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># enviamos la respuesta HTTP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se envía la respuesta HTTP</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> response, status_code</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    @staticmethod</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> check_action(params: list, session: LocalProxy, config: dict) -&gt; (bool, dict, str):</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># resultado del método</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># resultado del método</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> erreur, résultat, type_response1</span></span>
 </code></pre></div>
 
@@ -2196,63 +2197,63 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">    @staticmethod</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> check_action(params: list, session: LocalProxy, config: dict) -&gt; (bool, dict, str):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se recupera la acción actual</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se recupera la acción en curso</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        action = params<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#098658">1</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># sin errores y sin resultados para empezar</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># sin errores ni resultados al inicio</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        erreur = <span style="color:#0000ff">False</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        résultat = <span style="color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># el tipo de sesión debe conocerse antes de realizar determinadas acciones ADS</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># el tipo de sesión debe conocerse antes de ciertas acciones ADS</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        type_response1 = session.get(<span style="color:#a31515">&#x27;typeResponse&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> type_response1 <span style="color:#0000ff">is</span> <span style="color:#0000ff">None</span> <span style="color:#0000ff">and</span> action != <span style="color:#a31515">&quot;init-session&quot;</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># observamos el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># se observa el error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            résultat = {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">101</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                        <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;pas de session en cours. Commencer par action [init-session</span><span style="font-weight:bold">]</span><span style="color:#a31515">&quot;</span>]}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            erreur = <span style="color:#0000ff">True</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># para determinadas acciones ADS se requiere autenticación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># para ciertas acciones ADS hay que estar autenticado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        user = session.get(<span style="color:#a31515">&#x27;user&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> user <span style="color:#0000ff">is</span> <span style="color:#0000ff">None</span> <span style="color:#0000ff">and</span> action <span style="color:#0000ff">not</span> <span style="color:#0000ff">in</span> <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;init-session&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                                           </span><span style="font-weight:bold;color:#a31515">&quot;authentifier-utilisateur&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">                                           </span><span style="font-weight:bold;color:#a31515">&quot;afficher-vue-authentification&quot;</span><span style="font-weight:bold">]</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># observamos el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># se observa el error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            résultat = {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">101</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                        <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;action [</span><span style="font-weight:bold">{action}]</span><span style="color:#a31515"> demandée par utilisateur non authentifié&quot;</span>]}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            erreur = <span style="color:#0000ff">True</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># desde una vista, sólo son posibles determinadas acciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># desde una vista solo son posibles determinadas acciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> erreur </span><span style="color:#0000ff">and</span><span style="color:#000000"> action != </span><span style="color:#a31515">&quot;init-session&quot;</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># por el momento no hay acción posible</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># por el momento no hay acciones posibles</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            actions_possibles = </span><span style="color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># se recupera el modelo de la futura vista de sesión, si existe</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># se recupera el modelo de la futura vista en sesión, si existe</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            modèle = session.get(</span><span style="color:#a31515">&#x27;modèle&#x27;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># si se ha encontrado un modelo, se recuperan sus posibles acciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># si se ha encontrado una plantilla, se recuperan sus acciones posibles</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> modèle:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                actions_possibles = modèle.get(</span><span style="color:#a31515">&#x27;actions_possibles&#x27;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># si tiene una lista de acciones posibles, compruebe que la acción actual es una de ellas</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># si hay una lista de acciones posibles, se comprueba que la acción actual forme parte de ella</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> actions_possibles </span><span style="color:#0000ff">and</span><span style="color:#000000"> action </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#0000ff">in</span><span style="color:#000000"> actions_possibles:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#008000"># observamos el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#008000"># se registra el error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                résultat = {</span><span style="color:#a31515">&quot;action&quot;</span><span style="color:#000000">: action, </span><span style="color:#a31515">&quot;état&quot;</span><span style="color:#000000">: </span><span style="color:#098658">151</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                            </span><span style="color:#a31515">&quot;réponse&quot;</span><span style="color:#000000">: </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;action [</span><span style="font-weight:bold;color:#000000">{action}]</span><span style="color:#a31515"> incorrecte dans l&#x27;environnement actuel&quot;</span><span style="color:#000000">]}</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                erreur = </span><span style="color:#0000ff">True</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ¿Error?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ¿Error?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> <span style="color:#0000ff">not</span> erreur <span style="color:#0000ff">and</span> config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold">]</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># comprobar la validez del token csrf</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># el csrf_token es el último elemento del path</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># se comprueba la validez del token CSRF</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># el csrf_token es el último elemento del path</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            csrf_token = params.pop()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">try</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000"># se lanzará una excepción si csrf_token no es válido</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000"># se lanzará una excepción si el csrf_token no es válido</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                validate_csrf(csrf_token)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">except</span> ValidationError <span style="color:#0000ff">as</span> exception:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000"># csrf token inválido</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000"># token CSRF no válido</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                résultat = {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">121</span>, <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{exception}</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">]</span>}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000"># observamos el error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000"># se registra el error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                erreur = <span style="color:#0000ff">True</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># resultado del método</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># resultado del método</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> erreur, résultat, type_response1</span></span>
 </code></pre></div>
 
@@ -2264,89 +2265,90 @@
   <li>líneas 28-42: se añade una nueva comprobación. Se comprueba si la acción en curso es posible en el estado actual de la aplicación. Si la acción en curso no es posible, se genera un estado 151 (línea 40) que nos asegura que la acción actual será redirigida a la vista de errores inesperados;
   </li>
 </ul>
+
 <p><span id="toc48549332" name="toc48549332" class="odt-bookmark-anchor"></span></p>
 <h3 id="3526-la-nueva-respuesta-html">35.2.6. <span style="color: #4f81bd">La nueva respuesta HTML</span></h3>
 <p><img src="images/100000000000018F000000C50A5589CA.png" width="174" height="86" style="width:4.6cm;height:2.272cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018F000000C50A5589CA.png" /></p>
 <p>Los cambios en curso solo afectan a las sesiones HTML. Las sesiones jSON o XML no se ven afectadas. La clase <strong>[HtmlResponse]</strong> evoluciona de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># dependencias</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dependencias</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask <span style="color:#0000ff">import</span> make_response, redirect, render_template</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask.wrappers <span style="color:#0000ff">import</span> Response</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_api <span style="color:#0000ff">import</span> status</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_wtf.csrf <span style="color:#0000ff">import</span> generate_csrf</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> werkzeug.local <span style="color:#0000ff">import</span> LocalProxy</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> InterfaceResponse <span style="color:#0000ff">import</span> InterfaceResponse</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> HtmlResponse(InterfaceResponse):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> build_http_response(self, request: LocalProxy, session: LocalProxy, config: dict, status_code: int,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                            résultat: dict) -&gt; (Response, int):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># la respuesta HTML depende del código de estado devuelto por el controlador</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># la respuesta HTML depende del código de estado devuelto por el controlador</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        état = résultat<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;état&quot;</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># comprobamos si el estado ha sido producido por una acción ASV</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># en cuyo caso a</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se comprueba si el estado ha sido generado por una acción ASV</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># en cuyo caso, hay que mostrar una vista</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        asv_configs = config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&quot;asv&quot;</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        trouvé = <span style="color:#0000ff">False</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        i = <span style="color:#098658">0</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># navegar por la lista de vistas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se recorre la lista de vistas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        nb_views = len(asv_configs)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">while</span> <span style="color:#0000ff">not</span> trouvé <span style="color:#0000ff">and</span> i &lt; nb_views:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># vista n° i</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># vista n.º i</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            asv_config = asv_configs<span style="font-weight:bold">[i]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># estados asociados a la vista nº i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># informes asociados a la vista n.º i</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            états = asv_config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;états&quot;</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># es el informe que busca en los informes asociados a la vista nº i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># ¿se encuentra el informe buscado entre los informes asociados a la vista n.º i?</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">if</span> état <span style="color:#0000ff">in</span> états:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                trouvé = <span style="color:#0000ff">True</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">else</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000"># siguiente vista</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#008000"># siguiente vista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                i += <span style="color:#098658">1</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ¿Encontrado?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ¿Encontrado?</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> trouvé:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># esta es una acción ASV - necesita mostrar una vista cuyo modelo ya está en sesión</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># generar el código de respuesta HTML</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se trata de una acción ASV: hay que mostrar una vista cuyo modelo ya está en sesión</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se genera el código HTML de la respuesta</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            html = render_template(asv_config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;view_name&quot;</span><span style="font-weight:bold">]</span>, modèle=session<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;modèle&#x27;</span><span style="font-weight:bold">]</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># construir la respuesta HTTP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se construye la respuesta HTTP</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            response = make_response(html)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            response.headers</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold">&#x27;Content-Type&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000"> = </span>&#x27;text/html; charset=utf-8&#x27;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># devolvemos el resultado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se devuelve el resultado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">return</span> response, status_code</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># no encontrado - se trata de un código de estado de acción ADS</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># esto será seguido por una redirección</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># no encontrado: se trata de un código de estado de una acción ADS</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># a la que seguirá una redirección</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        redirected = <span style="color:#0000ff">False</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">for</span> ads <span style="color:#0000ff">in</span> config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;ads&#x27;</span><span style="font-weight:bold">]</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># condiciones que requieren reorientación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># estados que requieren una redirección</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            états = ads<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;états&quot;</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">if</span> état <span style="color:#0000ff">in</span> états:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># redirección</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># hay redireccionamiento</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                redirected = <span style="color:#0000ff">True</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">break</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># diccionario de redireccionamiento para errores inesperados</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># diccionario de redireccionamiento para el caso de errores inesperados</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> <span style="color:#0000ff">not</span> redirected:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            ads = config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;view_erreurs&#x27;</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ¿se trata de una redirección a una acción ASD o ASV?</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># si hay una plantilla, entonces es una redirección a una acción ASV</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># a continuación, debe calcularse el modelo de vista V que mostrará la acción ASV</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ¿se trata de una redirección a una acción ASD o ASV?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># si hay una plantilla, entonces se trata de una redirección a una acción ASV</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># entonces hay que calcular la plantilla de la vista V que se mostrará mediante la acción ASV</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        model_for_view = ads.get(<span style="color:#a31515">&quot;model_for_view&quot;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> model_for_view:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># cálculo del modelo para la vista siguiente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># cálculo del modelo de la vista siguiente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            modèle = model_for_view.get_model_for_view(request, session, config, résultat)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># el modelo se pone en sesión para la siguiente vista</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># el modelo se activa para la siguiente vista</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            session<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;modèle&#x27;</span><span style="font-weight:bold">]</span> = modèle</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># ahora necesitamos generar la redirección URL, sin olvidar el token CSRF si se solicita</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008000"># ahora hay que generar el URL de redireccionamiento sin olvidar el token CSRF si se solicita</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            csrf_token = </span><span style="color:#0000ff">f</span><span style="color:#a31515">&quot;/</span><span style="color:#000000">{generate_csrf()}</span><span style="color:#a31515">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            csrf_token = </span><span style="color:#a31515">&quot;&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008000"># redirigir respuesta</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008000"># respuesta de redireccionamiento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> redirect(</span><span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span><span style="color:#000000">{ads</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;to&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">}{csrf_token}</span><span style="color:#a31515">&quot;</span><span style="color:#000000">), status.HTTP_302_FOUND</span></span></span>
 </code></pre></div>
 
@@ -2361,7 +2363,7 @@
     <ul>
       <li>se trata de una redirección a otra acción ADS. En ese caso, no hay que calcular ninguna plantilla de vista;
       </li>
-      <li>se trata de una redirección a una acción ASV. En ese caso, hay una plantilla de vista que calcular (líneas 67-68). A continuación, esta plantilla se carga en la sesión (línea 70);
+      <li>se trata de una redirección a una acción ASV. En ese caso, hay un modelo de vista que calcular (líneas 67-68). A continuación, este modelo se pone en sesión (línea 70);
       </li>
     </ul>
   </li>
@@ -2370,6 +2372,7 @@
   <li>líneas 78-79: se envía la respuesta de redireccionamiento al cliente;
   </li>
 </ul>
+
 <p><span id="toc48549333" name="toc48549333" class="odt-bookmark-anchor"></span></p>
 <h2 id="353-pruebas">35.3. <span style="color: #4f81bd">Pruebas</span></h2>
 <p>Realice las siguientes pruebas con un navegador:</p>
@@ -2380,10 +2383,10 @@
   </li>
 </ul>
 
-<p>Por otra parte, utilice el cliente <strong>[impots/http-clients/09]</strong>. Dado que los cambios realizados solo afectan a las sesiones HTML, las sesiones clients y <strong>[main, main2, main3, Test1HttpClientDaoWithSession, Test2HttpClientDaoWithSession]</strong> deben seguir funcionando.</p>
+<p>Por otra parte, utilice el cliente <strong>[impots/http-clients/09]</strong>. Dado que los cambios realizados solo afectan a las sesiones HTML, las clients y <strong>[main, main2, main3, Test1HttpClientDaoWithSession, Test2HttpClientDaoWithSession]</strong> deben seguir funcionando.</p>
 <p>Ahora veamos un caso en el que la acción no es posible. Se muestra la siguiente vista:</p>
 <p><img src="images/100000000000054800000309B0820BC0.png" width="590" height="339" style="width:15.619cm;height:8.976cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000054800000309B0820BC0.png" /></p>
-<p>En lugar de <strong>[1]</strong>, escribimos URL <strong>[/supprimer-simulation/1]</strong>. La acción <strong>[/supprimer-simulation]</strong> no forma parte de las acciones propuestas por la vista, que son las acciones 1-4. Por lo tanto, será rechazada. La respuesta del servidor es la siguiente:</p>
+<p>En lugar de <strong>[1]</strong>, escribimos URL y <strong>[/supprimer-simulation/1]</strong>. La acción <strong>[/supprimer-simulation]</strong> no forma parte de las acciones propuestas por la vista, que son las acciones 1-4. Por lo tanto, será rechazada. La respuesta del servidor es la siguiente:</p>
 <p><img src="images/100000000000058D0000021D6D70A545.png" width="621" height="236" style="width:16.422cm;height:6.251cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000058D0000021D6D70A545.png" /></p>
 
 

@@ -1233,14 +1233,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1390,37 +1390,37 @@
 <p><img src="images/1000000000000168000001EBB3D4138F.png" width="157" height="214" style="width:4.159cm;height:5.673cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000168000001EBB3D4138F.png" /></p>
 <p>Los scripts <strong>[any_xx]</strong> retoman los scripts ya estudiados para los SGBD, MySQL y PostgreSQL. No vamos a repasarlos todos. Nos centraremos en el script <strong>[any_04],</strong> que es el más complejo. Recordemos que este script ejecuta los comandos SQL del siguiente archivo <strong>[data/commandes.sql]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
-<span class="odt-code-line"><span class="odt-code-line-content"># suprimir la tabla [personnes]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold"># suppression de la table [personnes]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#0000ff">drop</span><span style="background-color:#fff2cc;color:#000000"> </span><span style="background-color:#fff2cc;color:#0000ff">table</span><span style="background-color:#fff2cc;color:#000000"> if exists personnes</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># creación de la tabla de personas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># création de la table personnes</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">create</span><span style="color:#000000"> </span><span style="color:#0000ff">table</span><span style="color:#000000"> </span><span style="color:#2b91af">personnes</span><span style="color:#000000"> (id </span><span style="color:#0000ff">int</span><span style="color:#000000"> </span><span style="color:#0000ff">primary key</span><span style="color:#000000">, prenom </span><span style="color:#0000ff">varchar</span><span style="color:#000000">(30) </span><span style="color:#0000ff">not null</span><span style="color:#000000">, nom </span><span style="color:#0000ff">varchar</span><span style="color:#000000">(30) </span><span style="color:#0000ff">not null</span><span style="color:#000000">, age </span><span style="color:#0000ff">integer</span><span style="color:#000000"> </span><span style="color:#0000ff">not null</span><span style="color:#000000">, unique (nom,prenom))</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># integración de dos personas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># insertion de deux personnes</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">insert into</span><span style="color:#000000"> personnes(id, prenom, nom, age) </span><span style="color:#0000ff">values</span><span style="color:#000000">(1, </span><span style="color:#a31515">&#x27;Paul&#x27;</span><span style="color:#000000">,</span><span style="color:#a31515">&#x27;Langevin&#x27;</span><span style="color:#000000">,48)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">insert into</span><span style="color:#000000"> personnes(id, prenom, nom, age) </span><span style="color:#0000ff">values</span><span style="color:#000000"> (2, </span><span style="color:#a31515">&#x27;Sylvie&#x27;</span><span style="color:#000000">,</span><span style="color:#a31515">&#x27;Lefur&#x27;</span><span style="color:#000000">,70)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># expositor de mesa</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># affichage de la table</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">select</span><span style="color:#000000"> prenom, nom, age </span><span style="color:#0000ff">from</span><span style="color:#000000"> personnes</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># error deliberado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># erreur volontaire</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">xx</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># integración de tres personas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># insertion de trois personnes</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">insert into</span><span style="color:#000000"> personnes(id, prenom, nom, age) </span><span style="color:#0000ff">values</span><span style="color:#000000"> (3, </span><span style="color:#a31515">&#x27;Pierre&#x27;</span><span style="color:#000000">,</span><span style="color:#a31515">&#x27;Nicazou&#x27;</span><span style="color:#000000">,35)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">insert into</span><span style="color:#000000"> personnes(id, prenom, nom, age) </span><span style="color:#0000ff">values</span><span style="color:#000000"> (4, </span><span style="color:#a31515">&#x27;Geraldine&#x27;</span><span style="color:#000000">,</span><span style="color:#a31515">&#x27;Colou&#x27;</span><span style="color:#000000">,26)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">insert into</span><span style="color:#000000"> personnes(id, prenom, nom, age) </span><span style="color:#0000ff">values</span><span style="color:#000000"> (5, </span><span style="color:#a31515">&#x27;Paulette&#x27;</span><span style="color:#000000">,</span><span style="color:#a31515">&#x27;Girond&#x27;</span><span style="color:#000000">,56)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># expositor de mesa</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># affichage de la table</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">select</span><span style="color:#000000"> prenom, nom, age </span><span style="color:#0000ff">from</span><span style="color:#000000"> personnes</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lista de personas por orden alfabético de apellidos y, en caso de igualdad de apellidos, por orden alfabético de nombres</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># liste des personnes par ordre alphabétique des noms et à nom égal par ordre alphabétique des prénoms</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">select</span><span style="color:#000000"> nom,prenom </span><span style="color:#0000ff">from</span><span style="color:#000000"> personnes </span><span style="color:#0000ff">order by</span><span style="color:#000000"> nom </span><span style="color:#0000ff">asc</span><span style="color:#000000">, prenom </span><span style="color:#0000ff">desc</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lista de personas con una edad en el rango [20,40] en orden descendente de edad</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># entonces para edades iguales por orden alfabético de apellidos y para apellidos iguales por orden alfabético de nombres</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold"># liste des personnes ayant un âge dans l&#x27;intervalle [20,40] par ordre décroissant de l&#x27;âge</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># puis à âge égal par ordre alphabétique des noms et à nom égal par ordre alphabétique des prénoms</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">select</span><span style="color:#000000"> nom,prenom,age </span><span style="color:#0000ff">from</span><span style="color:#000000"> personnes </span><span style="color:#0000ff">where</span><span style="color:#000000"> age between 20 </span><span style="color:#0000ff">and</span><span style="color:#000000"> 40 </span><span style="color:#0000ff">order by</span><span style="color:#000000"> age </span><span style="color:#0000ff">desc</span><span style="color:#000000">, nom </span><span style="color:#0000ff">asc</span><span style="color:#000000">, prenom </span><span style="color:#0000ff">asc</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># inserción de la Sra. Bruneau</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># insertion de mme Bruneau</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">insert into</span><span style="color:#000000"> personnes(id, prenom, nom, age) </span><span style="color:#0000ff">values</span><span style="color:#000000">(6, </span><span style="color:#a31515">&#x27;Josette&#x27;</span><span style="color:#000000">,</span><span style="color:#a31515">&#x27;Bruneau&#x27;</span><span style="color:#000000">,46)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># actualice su edad</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mise à jour de son âge</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">update</span><span style="color:#000000"> personnes </span><span style="color:#0000ff">set</span><span style="color:#000000"> age=47 </span><span style="color:#0000ff">where</span><span style="color:#000000"> nom=</span><span style="color:#a31515">&#x27;Bruneau&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lista de personas llamadas Bruneau</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># liste des personnes ayant Bruneau pour nom</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">select</span><span style="color:#000000"> nom,prenom,age </span><span style="color:#0000ff">from</span><span style="color:#000000"> personnes </span><span style="color:#0000ff">where</span><span style="color:#000000"> nom=</span><span style="color:#a31515">&#x27;Bruneau&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># supresión de la Sra. Bruneau</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># suppression de Mme Bruneau</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">delete</span><span style="color:#000000"> </span><span style="color:#0000ff">from</span><span style="color:#000000"> personnes </span><span style="color:#0000ff">where</span><span style="color:#000000"> nom=</span><span style="color:#a31515">&#x27;Bruneau&#x27;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lista de personas llamadas Bruneau</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># liste des personnes ayant Bruneau pour nom</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">select</span><span style="color:#000000"> nom,prenom,age </span><span style="color:#0000ff">from</span><span style="color:#000000"> personnes </span><span style="color:#0000ff">where</span><span style="color:#000000"> nom=</span><span style="color:#a31515">&#x27;Bruneau&#x27;</span></span></span>
 </code></pre></div>
 
@@ -1429,62 +1429,62 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure():</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> os</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ruta absoluta de la carpeta de este script</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ruta absoluta de la carpeta de este script</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    script_dir = os.path.dirname(os.path.abspath(__file__))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># configuración de carpetas syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># configuración de las carpetas de la ruta del sistema</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    absolute_dependencies = <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold"># archivos locales</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">        </span><span style="font-weight:bold"># carpetas locales</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">/shared&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># arreglar el syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># configuración de syspath</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> myutils <span style="color:#0000ff">import</span> set_syspath</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    set_syspath(absolute_dependencies)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># configuración de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># configuración de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    config = {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># sgbd gestionado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># SGBD gestionados</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;sgbds&quot;</span>: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;mysql&quot;</span>: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># conector sgbd</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># conector del SGBD</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span>&quot;sgbd_connector&quot;<span style="color:#000000">: </span>&quot;mysql.connector&quot;<span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># nombre del módulo que reúne las funciones de gestión del dbMS</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># nombre del módulo que agrupa las funciones de gestión del SGBD</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span>&quot;sgbd_fonctions&quot;<span style="color:#000000">: </span>&quot;any_module&quot;<span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># datos de acceso</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># credenciales de conexión</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#a31515">&quot;user&quot;</span>: <span style="color:#a31515">&quot;admpersonnes&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#a31515">&quot;password&quot;</span>: <span style="color:#a31515">&quot;nobody&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#a31515">&quot;host&quot;</span>: <span style="color:#a31515">&quot;localhost&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span>&quot;database&quot;<span style="color:#000000">: </span>&quot;dbpersonnes&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            },</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;postgresql&quot;</span>: {</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># conector sgbd</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># conector del SGBD</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span>&quot;sgbd_connector&quot;<span style="color:#000000">: </span>&quot;psycopg2&quot;<span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># nombre del módulo que reúne las funciones de gestión del dbMS</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># nombre del módulo que agrupa las funciones de gestión del SGBD</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span>&quot;sgbd_fonctions&quot;<span style="color:#000000">: </span>&quot;any_module&quot;<span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># datos de acceso</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># identificadores de la conexión</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#a31515">&quot;user&quot;</span>: <span style="color:#a31515">&quot;admpersonnes&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#a31515">&quot;password&quot;</span>: <span style="color:#a31515">&quot;nobody&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#a31515">&quot;host&quot;</span>: <span style="color:#a31515">&quot;localhost&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span>&quot;database&quot;<span style="color:#000000">: </span>&quot;dbpersonnes&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># archivo de comandos SQL</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># archivo de comandos SQL</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>&quot;commands_filename&quot;<span style="color:#000000">: </span><span style="color:#0000ff">f</span>&quot;<span style="color:#000000">{script_dir}</span>/data/commandes.sql&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ruta de aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># Syspath de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> myutils <span style="color:#0000ff">import</span> set_syspath</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    set_syspath(absolute_dependencies)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se devuelve el config</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se genera el config</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> config</span></span>
 </code></pre></div>
 
 <p>La novedad se encuentra en las líneas 18-43:</p>
 <ul>
 <li>línea 20: <strong>[sgbds]</strong> es un diccionario con dos claves: <strong>[mysql]</strong> en la línea 21 y <strong>[postgresql]</strong> en la línea 32;</li>
-<li>el valor asociado a estas claves es un diccionario que proporciona los elementos que permiten la conexión a un SGBD:</li>
+<li>el valor asociado a estas claves es un diccionario que proporciona los elementos necesarios para conectarse a un SGBD:</li>
 <li>líneas 21-32: los elementos de una conexión al SGBD MySQL;<ul>
 <li>línea 23: el conector Python que se debe utilizar;</li>
 <li>línea 25: el módulo que contiene funciones compartidas;</li>
@@ -1495,54 +1495,54 @@
 </ul>
 <p>El script <strong>[any_04]</strong> que ejecuta el archivo de comandos SQL <strong>[data/commandes.sql]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado; ya se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">importlib</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># comprobar la sintaxis de la llamada</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># verificación de la sintaxis de la llamada</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># argv[0] sgbd_name true / false</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># necesita 3 parámetros</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se necesitan 3 parámetros</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">args = </span><span style="color:#6f008a">sys</span><span style="color:#000000">.argv</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">erreur = len(args) != 3</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># recuperamos los dos parámetros que nos interesan</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se recuperan los dos parámetros que nos interesan</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    sgbd_name = args</span><span style="font-weight:bold;color:#000000">[1]</span><span style="color:#000000">.lower()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    with_transaction = args</span><span style="font-weight:bold;color:#000000">[2]</span><span style="color:#000000">.lower()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># comprobación de ambos parámetros</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># verificación de los dos parámetros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    erreur = (with_transaction != </span><span style="color:#a31515">&quot;true&quot;</span><span style="color:#000000"> </span><span style="color:#0000ff">and</span><span style="color:#000000"> with_transaction != </span><span style="color:#a31515">&quot;false&quot;</span><span style="color:#000000">) \</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">             </span><span style="color:#0000ff">or</span><span style="color:#000000"> sgbd_name </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;sgbds&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">.keys()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ¿Error?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ¿error?</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;syntaxe : {args</span><span style="font-weight:bold;color:#a31515">[0]</span><span style="color:#a31515">} (1) sgbd_name (2) true / false&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># sgbd_name configuración</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># configuración del sgbd_name</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">sgbd_config = </span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;sgbds&quot;</span><span style="font-weight:bold;color:#000000">][sgbd_name]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># conector sgbd_name</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># conector del sgbd_name</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">sgbd_connector = </span><span style="color:#6f008a">importlib</span><span style="color:#000000">.import_module(sgbd_config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;sgbd_connector&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># biblioteca de funciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">lib = </span><span style="color:#6f008a">importlib</span><span style="color:#000000">.import_module(sgbd_config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;sgbd_fonctions&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># calcular un texto para mostrar</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># cálculo de un texto a mostrar</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">with_transaction = with_transaction == </span><span style="color:#a31515">&quot;true&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> with_transaction:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    texte = </span><span style="color:#a31515">&quot;avec transaction&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    texte = </span><span style="color:#a31515">&quot;sans transaction&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mostrar</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># visualización</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">commands_filename=</span><span style="color:#6f008a">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;commands_filename&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">&quot;--------------------------------------------------------------------&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;Exécution du fichier SQL {commands_filename} {texte}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">&quot;--------------------------------------------------------------------&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ejecución de órdenes SQL en el fichero</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución de las órdenes SQL del archivo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">connexion = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># conexión</span></span></span>
@@ -1560,13 +1560,13 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cierre de la conexión</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> connexion:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        connexion.close()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mostrar el número de errores</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># visualización del número de errores</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">&quot;--------------------------------------------------------------------&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;Exécution terminée&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">&quot;--------------------------------------------------------------------&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;Il y a eu {len(erreurs)} erreur(s)&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># visualización de errores</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># visualización de los errores</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">for</span><span style="color:#000000"> erreur </span><span style="color:#0000ff">in</span><span style="color:#000000"> erreurs:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
 </code></pre></div>
@@ -1574,7 +1574,7 @@
 <p><strong>Comentarios</strong></p>
 <ul>
 <li>líneas 1-4: se recupera la configuración <strong>[config]</strong> de la aplicación;</li>
-<li>líneas 10-21: se invoca el script con dos parámetros <strong>[sgbd_name with_transaction]</strong>:<ul>
+<li>líneas 10-21: el script se invoca con dos parámetros <strong>[sgbd_name with_transaction]</strong>:<ul>
 <li><strong>[sgbd_name]</strong>: el nombre del SGBD que se va a utilizar;</li>
 <li><strong>[with_transaction]</strong>: True si se desea ejecutar el archivo de comandos SQL dentro de una transacción, False en caso contrario;</li>
 </ul>
@@ -1588,22 +1588,22 @@
 <p>Esto nos permitirá escribir en la línea 52 <strong>[sgbd_connector.connect],</strong> donde se utiliza la función <strong>[connect]</strong> del módulo <strong>[sgbd_connector]</strong>. Hay que recordar aquí que <strong>[sgbd_connector]</strong> es o bien <strong>[mysql.connector]</strong> o bien <strong>[psycopg2]</strong>. Estos dos módulos tienen la función <strong>[connect]</strong>. Del mismo modo, en la línea 60, se puede escribir <strong>[sgbd_connector.InterfaceError, sgbd_connector.DatabaseError]</strong>.</p>
 <ul>
 <li>línea 32: se importa el módulo de funciones utilizadas por el script;</li>
-<li>línea 58: se ejecuta la función <strong>[execute_file_of_commands]</strong> del módulo de funciones utilizadas por el script. En comparación con las versiones anteriores, la firma de esta función tiene un parámetro más, el primero. Se pasa a la función el conector Python <strong>[sgbd_connector]</strong> que debe utilizar;</li>
+<li>línea 58: se ejecuta la función <strong>[execute_file_of_commands]</strong> del módulo de funciones utilizado por el script. En comparación con las versiones anteriores, la firma de esta función tiene un parámetro más, el primero. Se pasa a la función el conector Python <strong>[sgbd_connector]</strong> que debe utilizar;</li>
 <li>Aparte de estos puntos, el script <strong>[any_04]</strong> sigue siendo el mismo que en las versiones anteriores;</li>
 </ul>
 <p>La biblioteca de funciones <strong>[any_module]</strong> es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------------------------------------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_infos(</span><span style="color:#808080">curseur</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> execute_list_of_commands(</span><span style="background-color:#fff2cc;color:#808080">sgbd_connector</span><span style="color:#000000">, </span><span style="color:#808080">connexion</span><span style="color:#000000">, </span><span style="color:#808080">sql_commands</span><span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             </span><span style="color:#808080">suivi</span><span style="color:#000000">: </span><span style="color:#2b91af">bool</span><span style="color:#000000"> = </span><span style="color:#0000ff">False</span><span style="color:#000000">, </span><span style="color:#808080">arrêt</span><span style="color:#000000">: </span><span style="color:#2b91af">bool</span><span style="color:#000000"> = </span><span style="color:#0000ff">True</span><span style="color:#000000">, </span><span style="color:#808080">with_transaction</span><span style="color:#000000">: </span><span style="color:#2b91af">bool</span><span style="color:#000000"> = </span><span style="color:#0000ff">True</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># inicializaciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    curseur = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#808080">connexion</span><span style="color:#000000">.autocommit = </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#808080">with_transaction</span></span></span>
@@ -1611,12 +1611,12 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se solicita un cursor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        curseur = </span><span style="color:#808080">connexion</span><span style="color:#000000">.cursor()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ejecución de sql_commands SQL contenidos en sql_commands</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se ejecutan uno a uno</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ejecución de sql_commands SQL contenidas en sql_commands</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se ejecutan una a una</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">for</span><span style="color:#000000"> command </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#808080">sql_commands</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># eliminar los espacios en blanco al principio y al final de la orden actual</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># se eliminan los espacios al principio y al final del comando actual</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            command = command.strip()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># ¿hay un comando vacío o un comentario? Si es así, pase al siguiente comando</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># ¿hay un comando vacío o un comentario? Si es así, pasamos al siguiente comando</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> command == </span><span style="color:#a31515">&#x27;&#x27;</span><span style="color:#000000"> </span><span style="color:#0000ff">or</span><span style="color:#000000"> command</span><span style="font-weight:bold;color:#000000">[0]</span><span style="color:#000000"> == </span><span style="color:#a31515">&quot;#&quot;</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#0000ff">continue</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># ejecución del comando actual</span></span></span>
@@ -1625,20 +1625,20 @@
 <span class="odt-code-line"><span class="odt-code-line-content">                curseur.execute(command)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">except</span><span style="color:#000000"> (</span><span style="background-color:#fff2cc;color:#808080">sgbd_connector</span><span style="color:#000000">.InterfaceError, </span><span style="background-color:#fff2cc;color:#808080">sgbd_connector</span><span style="color:#000000">.DatabaseError) </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                error = erreur</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># ¿ha habido un error?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># ¿Se ha producido un error?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">…</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># ---------------------------------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> execute_file_of_commands(</span><span style="background-color:#fff2cc;color:#808080">sgbd_connector</span><span style="color:#000000">, </span><span style="color:#808080">connexion</span><span style="color:#000000">, </span><span style="color:#808080">sql_filename</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                             </span><span style="color:#808080">suivi</span><span style="color:#000000">: </span><span style="color:#2b91af">bool</span><span style="color:#000000"> = </span><span style="color:#0000ff">False</span><span style="color:#000000">, </span><span style="color:#808080">arrêt</span><span style="color:#000000">: </span><span style="color:#2b91af">bool</span><span style="color:#000000"> = </span><span style="color:#0000ff">True</span><span style="color:#000000">, </span><span style="color:#808080">with_transaction</span><span style="color:#000000">: </span><span style="color:#2b91af">bool</span><span style="color:#000000"> = </span><span style="color:#0000ff">True</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># utilización del fichero SQL</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># procesamiento del archivo SQL</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># abrir el archivo para su lectura</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># apertura del archivo en modo lectura</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        file = open(</span><span style="color:#808080">sql_filename</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;r&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># explotación</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># procesamiento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> execute_list_of_commands(</span><span style="background-color:#fff2cc;color:#808080">sgbd_connector</span><span style="color:#000000">, </span><span style="color:#808080">connexion</span><span style="color:#000000">, file.readlines(), </span><span style="color:#808080">suivi</span><span style="color:#000000">, </span><span style="color:#808080">arrêt</span><span style="color:#000000">, </span><span style="color:#808080">with_transaction</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se devuelve una tabla de errores</span></span></span>
@@ -1719,7 +1719,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">--------------------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Il y a eu 1 erreur(s)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">xx : Erreur (1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near &#x27;xx&#x27; at line 1)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 

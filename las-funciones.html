@@ -1402,14 +1402,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1559,43 +1559,43 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># ámbito de las variables</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f1():</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># evitar el uso de variables globales</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se debe evitar el uso de variables globales</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable global i</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">global</span><span style="color:#000000"> i</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    i += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local j</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    j = 10</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;f1</span><span style="font-weight:bold;color:#a31515">[i,j]</span><span style="color:#a31515">=</span><span style="font-weight:bold;color:#a31515">[{i},{j}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f2():</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># evitar el uso de variables globales</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se debe evitar el uso de variables globales</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable global i</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">global</span><span style="color:#000000"> i</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    i += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local j</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    j = 20</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;f2</span><span style="font-weight:bold;color:#a31515">[i,j]</span><span style="color:#a31515">=</span><span style="font-weight:bold;color:#a31515">[{i},{j}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f3():</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local i</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    i = 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local j</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    j = 30</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;f3</span><span style="font-weight:bold;color:#a31515">[i,j]</span><span style="color:#a31515">=</span><span style="font-weight:bold;color:#a31515">[{i},{j}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># programa principal</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i = 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">j = 0</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># estas dos variables sólo serán conocidas por una función f</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># sólo si declara explícitamente en la instrucción global que desea utilizarlos</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># o que la función sólo utilice la variable global en modo lectura</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># estas dos variables solo serán conocidas por una función f</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># a menos que esta declare explícitamente mediante la instrucción global que desea utilizarlas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># o que la función utilice la variable global solo en lectura</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f1()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f2()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f3()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># j no ha cambiado pero i sí</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># j no ha cambiado, pero i sí</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[i,j]</span><span style="color:#a31515">=</span><span style="font-weight:bold;color:#a31515">[{i},{j}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
@@ -1606,16 +1606,16 @@
 <span class="odt-code-line"><span class="odt-code-line-content">f2<span style="font-weight:bold">[i,j]</span>=<span style="font-weight:bold">[2,20]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f3<span style="font-weight:bold">[i,j]</span>=<span style="font-weight:bold">[1,30]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">[i,j]</span>=<span style="font-weight:bold">[2,0]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
 <p><strong>Notas</strong>:</p>
 <ul>
-<li>El script muestra el uso de la variable i, declarada como global en las funciones f1 y f2. En este caso, el programa principal y las funciones f1 y f2 comparten la misma variable i.
-<span id="refheadingtoc2521052924280206" name="refheadingtoc2521052924280206" class="odt-bookmark-anchor"></span>
-<span id="toc48548945" name="toc48548945" class="odt-bookmark-anchor"></span></li>
+<li>el script muestra el uso de la variable i, declarada como global en las funciones f1 y f2. En este caso, el programa principal y las funciones f1 y f2 comparten la misma variable i.</li>
 </ul>
+<p><span id="refheadingtoc2521052924280206" name="refheadingtoc2521052924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48548945" name="toc48548945" class="odt-bookmark-anchor"></span></p>
 <h2 id="62-script-fonc_02-ambito-de-las-variables">6.2. <span style="color: #4f81bd"><strong>Script</strong> [fonc_02]<strong>: ámbito de las variables</strong></span></h2>
 <p>El script <strong>[fonc_03]</strong> retoma el script <strong>[fonc_02]</strong> y muestra cómo evitar el uso de variables globales:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
@@ -1626,38 +1626,38 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local j</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    j = 10</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;f1</span><span style="font-weight:bold;color:#a31515">[i,j]</span><span style="color:#a31515">=</span><span style="font-weight:bold;color:#a31515">[{i},{j}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># devolver el valor modificado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se devuelve el valor modificado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">i</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f2(</span><span style="color:#808080">i</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local i</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#808080">i</span><span style="color:#000000"> += 1</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local j</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    j = 20</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;f2</span><span style="font-weight:bold;color:#a31515">[i,j]</span><span style="color:#a31515">=</span><span style="font-weight:bold;color:#a31515">[{i},{j}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># devolver el valor modificado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se devuelve el valor modificado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">i</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f3():</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local i</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    i = 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># variable local j</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    j = 30</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;f3</span><span style="font-weight:bold;color:#a31515">[i,j]</span><span style="color:#a31515">=</span><span style="font-weight:bold;color:#a31515">[{i},{j}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># programa principal</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i = 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">j = 0</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># estas dos variables sólo serán conocidas por una función f</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># sólo si declara explícitamente en la instrucción global que desea utilizarlos</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># o si la función sólo utiliza la variable global en modo lectura</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># estas dos variables solo serán conocidas por una función f</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># a menos que esta declare explícitamente mediante la instrucción global que desea utilizarlas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># o si la función solo utiliza la variable global en modo lectura</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i = f1(i)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i = f2(i)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f3()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># j no ha cambiado pero i sí</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># j no ha cambiado, pero i sí</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[i,j]</span><span style="color:#a31515">=</span><span style="font-weight:bold;color:#a31515">[{i},{j}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
@@ -1673,7 +1673,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">f2<span style="font-weight:bold">[i,j]</span>=<span style="font-weight:bold">[2,20]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f3<span style="font-weight:bold">[i,j]</span>=<span style="font-weight:bold">[1,30]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">[i,j]</span>=<span style="font-weight:bold">[2,0]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -1687,43 +1687,43 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    print(<span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[f1]</span><span style="color:#a31515"> i={i}&quot;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    # aquí se conoce la variable global j</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(<span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[f1]</span><span style="color:#a31515"> j={j}&quot;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f2():</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    # aquí la variable global i no es conocida</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    # porque la función f2 define una variable local con el mismo nombre</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # tiene prioridad</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # entonces es esta la que tiene prioridad</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">try</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # intente visualizar la variable local i definida a continuación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # intento de mostrar la variable local i definida más adelante</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        print(<span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[f2]</span><span style="color:#a31515"> i={i}&quot;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # la siguiente instrucción convierte i en una variable local de la función f2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # la instrucción siguiente convierte a i en una variable local de la función f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        i = 7</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">except</span> <span style="color:#2b91af">BaseException</span> <span style="color:#0000ff">as</span> erreur:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        print(<span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[f2]</span><span style="color:#a31515"> erreur={erreur}&quot;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f3():</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # aquí la variable global i no es conocida</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # porque la función f3 define una variable local con el mismo nombre</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # tiene prioridad</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # la siguiente instrucción convierte i en una variable local</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # aquí la variable global i no se conoce</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # ya que la función f3 define una variable local con el mismo nombre</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # por lo que es esta la que tiene prioridad</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # la instrucción siguiente convierte a i en una variable local</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    i = 7</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    # pantalla - aquí i es conocido</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    # visualización: aquí i es conocida</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(<span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[f3]</span><span style="color:#a31515"> i={i}&quot;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mano -----------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># variables globales a funciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># main -----------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># variables globales de las funciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">i = 10</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">j = 20</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># llamada desde f1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># llamada a f1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f1()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(<span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[main]</span><span style="color:#a31515"> i={i}, j={j}&quot;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># llamada desde f2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># llamada a f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f2()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(<span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[main]</span><span style="color:#a31515"> i={i}&quot;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># llamada desde f3</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># llamada a f3</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f3()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(<span style="color:#a31515">f&quot;</span><span style="font-weight:bold;color:#a31515">[main]</span><span style="color:#a31515"> i={i}&quot;</span>)</span></span>
 </code></pre></div>
@@ -1732,7 +1732,7 @@
 <ul>
 <li>línea 34: el código principal define una variable <strong>[i]</strong>;</li>
 <li>líneas 1-5: la función f1 también utiliza una variable <strong>[i]</strong> sin asignarle ningún valor. Se trata de una <strong>lectura</strong> de la variable <strong>[i]</strong>. En este caso, la variable <strong>[i]</strong> utilizada es la del código que la llama, línea 34;</li>
-<li>líneas 8-18: la función f2 también utiliza una variable <strong>[i],</strong> pero le asigna un valor en la línea 16. El hecho de asignar un valor a la variable <strong>[i]</strong> en f2 convierte automáticamente a <strong>[i]</strong> en una variable local de la función <strong>[f2]</strong>. Por lo tanto, esta «oculta» la variable <strong>[i]</strong> del código de llamada;</li>
+<li>líneas 8-18: la función f2 también utiliza una variable <strong>[i],</strong> pero le asigna un valor en la línea 16. El hecho de asignar un valor a la variable <strong>[i]</strong> en f2 convierte automáticamente a <strong>[i]</strong> en una variable local de la función <strong>[f2]</strong>. Esta, por lo tanto, «oculta» la variable <strong>[i]</strong> del código llamante;</li>
 <li>línea 14: la operación de escritura de la variable local <strong>[i]</strong> fallará, ya que esta no tiene valor cuando se llega a la línea 14. Obtiene su valor en la línea 16. Se producirá una excepción. Por este motivo, se ha insertado la línea 14 en un try / catch;</li>
 <li>líneas 21-29: la función f3 hace lo mismo que la función f2, pero define antes su variable local <strong>[i]</strong>;</li>
 </ul>
@@ -1746,7 +1746,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">[main]</span> i=10</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">[f3]</span> i=7</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">[main]</span> i=10</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -1758,16 +1758,16 @@
 <span class="odt-code-line"><span class="odt-code-line-content"># función f1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f1(</span><span style="color:#808080">a</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#808080">a</span><span style="color:#000000"> = 2</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># función f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f2(</span><span style="color:#808080">a</span><span style="color:#000000">, </span><span style="color:#808080">b</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#808080">a</span><span style="color:#000000"> = 2</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#808080">b</span><span style="color:#000000"> = 3</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">a</span><span style="color:#000000">, </span><span style="color:#808080">b</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">x = 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f1(x)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;x={x}&quot;</span><span style="color:#000000">)</span></span></span>
@@ -1789,12 +1789,12 @@
 </code></pre></div></td></tr></table></div>
 <p><strong>Notas</strong>:</p>
 <ul>
-<li>todo es un objeto en Python. Algunos objetos se denominan «inmutables» (en inglés): no se pueden modificar. Es el caso de los números, las cadenas de caracteres y las tuplas. Cuando se pasan objetos de Python como parámetros a funciones, lo que se pasa son sus referencias, salvo si dichos objetos son «inmutables», en cuyo caso se pasa el valor del objeto;</li>
+<li>todo es un objeto en Python. Algunos objetos se denominan «inmutables» (en inglés): no se pueden modificar. Es el caso de los números, las cadenas de caracteres y las tuplas. Cuando los objetos de Python se pasan como parámetros a funciones, lo que se pasa son sus referencias, salvo si dichos objetos son «inmutables», en cuyo caso se pasa el valor del objeto;</li>
 <li>las funciones <em>f1</em> (línea 2) y <em>f2</em> (línea 7) pretenden ilustrar el paso de un parámetro de salida. Se quiere que el parámetro efectivo de una función sea modificado por la función;</li>
 <li>líneas 2-3: la función <em>f1</em> modifica su parámetro formal a. Queremos saber si el parámetro efectivo también se modificará;</li>
 <li>líneas 14-15: el parámetro efectivo es <em>x=1</em>. La línea 2 de los resultados muestra que el parámetro efectivo no se modifica. Por lo tanto, el parámetro efectivo <strong>x</strong> y el parámetro formal <strong>a</strong> son <strong>dos objetos diferentes;</strong></li>
 <li>líneas 8-10: la función <em>f2</em> modifica sus parámetros formales <strong>a</strong> y <strong>b</strong>, y los devuelve como resultados;</li>
-<li>Líneas 17-18: se pasan a <em>f2</em> los parámetros efectivos (x, y) y el resultado de <em>f2</em> se asigna a (x, y). La línea 3 de los resultados muestra que los parámetros efectivos (x, y) han sido modificados.</li>
+<li>líneas 17-18: se pasan a <em>f2</em> los parámetros efectivos (x,y) y el resultado de <em>f2</em> se vuelve a asignar a (x,y). La línea 3 de los resultados muestra que los parámetros efectivos (x,y) han sido modificados.</li>
 </ul>
 <p>De ello se deduce que, cuando los objetos «inmutables» son parámetros de salida, deben formar parte de los resultados devueltos por la función.</p>
 <p><span id="refheadingtoc2521092924280206" name="refheadingtoc2521092924280206" class="odt-bookmark-anchor"></span>
@@ -1802,14 +1802,14 @@
 <h2 id="65-script-fonc_05-orden-de-escritura-de-las-funciones-en-un-script">6.5. <span style="color: #4f81bd"><strong>Script</strong> [fonc_05]<strong>: orden de escritura de las funciones en un script</strong></span></h2>
 <p>El script <strong>[fonc_05]</strong> muestra que no se puede llamar a una función si no se ha encontrado previamente en el código:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(f2(100, 200))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># función f1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f1(</span><span style="color:#808080">a</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">a</span><span style="color:#000000"> + 10</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># función f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f2(</span><span style="color:#808080">a</span><span style="color:#000000">, </span><span style="color:#808080">b</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> f1(</span><span style="color:#808080">a</span><span style="color:#000000"> + </span><span style="color:#808080">b</span><span style="color:#000000">)</span></span></span>
@@ -1842,14 +1842,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content"># función f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f2(</span><span style="color:#808080">a</span><span style="color:#000000">, </span><span style="color:#808080">b</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> f1(</span><span style="color:#808080">a</span><span style="color:#000000"> + </span><span style="color:#808080">b</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># función f1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f1(</span><span style="color:#808080">a</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">a</span><span style="color:#000000"> + 10</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(f2(100, 200))</span></span>
 </code></pre></div>
 
@@ -1878,11 +1878,11 @@
 </ul>
 <p>El script <strong>[fonctions_module_01]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># función f2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># función f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f2(a, b):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> f1(a + b)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># función f1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># función f1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f1(a):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> a + </span><span style="color:#098658">10</span></span></span>
 </code></pre></div>
@@ -1909,18 +1909,18 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># uso de módulos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span>f&quot;Python path={sys.path}&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span>fonctions<span style="color:#000000">.</span>shared<span style="color:#000000">.</span>fonctions_module_01<span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> f2</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(f2(100, 200))</span></span>
 </code></pre></div>
 
 <ul>
-<li>línea 2: importamos el objeto <strong>[sys]</strong> para poder utilizar, en la línea 5, su atributo <strong>[path]</strong>, que proporciona lo que se denomina <strong>[Python Path]</strong>: una lista de carpetas que se explorarán en busca de módulos importados;</li>
+<li>línea 2: se importa el objeto <strong>[sys]</strong> para poder utilizar, en la línea 5, su atributo <strong>[path]</strong>, que proporciona lo que se denomina <strong>[Python Path]</strong>: una lista de carpetas que se explorarán en busca de módulos importados;</li>
 <li>línea 6: se importa la función f2 del módulo <strong>[fonctions_module_01]</strong>. Para designar este módulo, se utiliza la ruta que va desde la raíz del proyecto hasta el módulo. Con Pycharm, la raíz del proyecto siempre forma parte de las carpetas exploradas cuando se busca un módulo importado en un script. Por lo tanto, esta carpeta forma parte del <strong>[Python Path]</strong> del proyecto. Esto es lo que la línea 5 nos permitirá verificar;</li>
-<li>línea 6: si describiéramos la ruta que va desde la raíz del proyecto hasta la carpeta <strong>[fonctions_module_01]</strong>, escribiríamos <strong>[fonctions/shared/fonctions_module_01]</strong>. En la ruta de un módulo, el signo / se sustituye por el punto. Por lo tanto, se escribe <strong>[fonctions.modules.fonctions_module_01]</strong>;</li>
+<li>línea 6: si describiéramos la ruta que va desde la raíz del proyecto hasta la carpeta <strong>[fonctions_module_01]</strong>, escribiríamos <strong>[fonctions/shared/fonctions_module_01]</strong>. En la ruta de un módulo, el signo / se sustituye por el punto. Por lo tanto, escribimos <strong>[fonctions.modules.fonctions_module_01]</strong>;</li>
 <li>después de la línea 6, se conoce la función f2. Se utiliza en la línea 8;</li>
 </ul>
 <p><strong>Resultados</strong></p>
@@ -1928,7 +1928,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/fonctions/fonc_07.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Python path=<span style="font-weight:bold">[</span><span style="font-weight:bold;background-color:#fff2cc">&#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\fonctions</span><span style="font-weight:bold">&#x27;, </span><span style="font-weight:bold;background-color:#e2efd9">&#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020</span><span style="font-weight:bold">&#x27;, </span><span style="font-weight:bold;background-color:#deeaf6">&#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\fonctions\\shared</span><span style="font-weight:bold">&#x27;, &#x27;C:\\myprograms\\Python38\\python38.zip&#x27;, &#x27;C:\\myprograms\\Python38\\DLLs&#x27;, &#x27;C:\\myprograms\\Python38\\lib&#x27;, &#x27;C:\\myprograms\\Python38&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\venv&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\venv\\lib\\site-packages&#x27;]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">310</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -1956,28 +1956,28 @@
 <span class="odt-code-line"><span class="odt-code-line-content"># uso de módulos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">os</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># carpeta script</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># carpeta del script</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">script_dir = </span><span style="color:#6f008a">os</span><span style="color:#000000">.</span><span style="color:#6f008a">path</span><span style="color:#000000">.dirname(</span><span style="color:#6f008a">os</span><span style="color:#000000">.</span><span style="color:#6f008a">path</span><span style="color:#000000">.abspath(__file__))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># Python Path antes de la modificación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;Python path avant={sys.path}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># añadir la carpeta [shared] a la Python Path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se añade la carpeta [shared] a Python Path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">sys</span><span style="color:#000000">.path.append(</span><span style="color:#a31515">f&quot;{script_dir}/shared&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># Python Path después de la modificación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;Python path après={sys.path}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># importar f2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># import f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">fonctions_module_01</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> f2</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ------------------------ main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(f2(100, 200))</span></span>
 </code></pre></div>
 
 <p><strong>Notas</strong></p>
 <ul>
-<li>línea 4: la variable especial <strong>[__file__]</strong> es el nombre del script que se ejecuta. Según el contexto de ejecución, este nombre puede ser absoluto (Pycharm) o relativo (consola). La función <strong>[os.path.abspath]</strong> devuelve el nombre absoluto del archivo cuyo nombre se le pasa como parámetro. La función <strong>[os.path.dirname]</strong> devuelve el nombre absoluto de la carpeta que contiene el archivo cuyo nombre se le pasa como parámetro;</li>
+<li>línea 4: la variable especial <strong>[__file__]</strong> es el nombre del script que se ejecuta. Según el contexto de ejecución, este nombre puede ser absoluto (Pycharm) o relativo (consola). La función <strong>[os.path.abspath]</strong> devuelve el nombre absoluto del archivo cuyo nombre se le pasa como argumento. La función <strong>[os.path.dirname]</strong> devuelve el nombre absoluto de la carpeta que contiene el archivo cuyo nombre se le pasa como argumento;</li>
 <li>línea 10: <strong>[sys.path]</strong> es una matriz que contiene los nombres de las carpetas que se deben explorar cuando se busca un módulo. A esta matriz se le añade la raíz del proyecto definida en la línea 4;</li>
-<li>se muestra el <strong>[Python Path]</strong> antes (línea 8) y después (línea 12) de la modificación;</li>
+<li>se muestra <strong>[Python Path]</strong> antes (línea 8) y después (línea 12) de la modificación;</li>
 <li>línea 15: se importa el módulo <strong>[fonctions_module_01]</strong> que contiene la función f2;</li>
 </ul>
 <p>La ejecución en PyCharm da los siguientes resultados:</p>
@@ -1986,12 +1986,12 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">Python path avant</span>=<span style="font-weight:bold">[&#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\fonctions&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\fonctions\\shared&#x27;, &#x27;C:\\myprograms\\Python38\\python38.zip&#x27;, &#x27;C:\\myprograms\\Python38\\DLLs&#x27;, &#x27;C:\\myprograms\\Python38\\lib&#x27;, &#x27;C:\\myprograms\\Python38&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\venv&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\venv\\lib\\site-packages&#x27;]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">Python path après</span>=<span style="font-weight:bold">[&#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\fonctions&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\fonctions\\shared&#x27;, &#x27;C:\\myprograms\\Python38\\python38.zip&#x27;, &#x27;C:\\myprograms\\Python38\\DLLs&#x27;, &#x27;C:\\myprograms\\Python38\\lib&#x27;, &#x27;C:\\myprograms\\Python38&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\venv&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\venv\\lib\\site-packages&#x27;, &#x27;C:\\Data\\st-2020\\dev\\python\\cours-2020\\python3-flask-2020\\fonctions/shared&#x27;]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">310</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
 <ul>
-<li>línea 3: se observa que el archivo <strong>[shared]</strong> aparece dos veces en el <strong>[Python Path]</strong>. Esto se puede evitar, pero en este caso no supone ningún inconveniente;</li>
+<li>línea 3: se ve que la carpeta <strong>[shared]</strong> aparece dos veces en <strong>[Python Path]</strong>. Se puede evitar, pero en este caso no supone ningún problema;</li>
 <li>línea 4: la función f2 se ha ejecutado correctamente;</li>
 </ul>
 <p>Ahora ejecutemos <strong>[fonc-08]</strong> en un terminal:</p>
@@ -2005,24 +2005,24 @@
 <ul>
 <li>línea 2: al igual que antes, la carpeta <strong>[shared]</strong> no está en <strong>[Python Path]</strong>;</li>
 <li>línea 3: ahora sí está;</li>
-<li>línea 4: se ha encontrado la función f2;
-<span id="refheadingtoc2521172924280206" name="refheadingtoc2521172924280206" class="odt-bookmark-anchor"></span>
-<span id="toc48548952" name="toc48548952" class="odt-bookmark-anchor"></span></li>
+<li>línea 4: se ha encontrado la función f2;</li>
 </ul>
+<p><span id="refheadingtoc2521172924280206" name="refheadingtoc2521172924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48548952" name="toc48548952" class="odt-bookmark-anchor"></span></p>
 <h2 id="69-script-fonc_09-declaracion-del-tipo-de-los-parametros">6.9. <span style="color: #4f81bd"><strong>Script</strong> [fonc_09]<strong>: declaración del tipo de los parámetros</strong></span></h2>
 <p>El script <strong>[fonc_09]</strong> muestra que se puede declarar el tipo de los parámetros de una función, así como el del resultado. Sin embargo, esta declaración solo es útil para la documentación de la función. El intérprete de Python no comprueba que los parámetros efectivos de la función tengan realmente el tipo esperado. Sin embargo, Pycharm señala las incoherencias de tipos entre los parámetros efectivos y los formales. Esta única razón basta para que las declaraciones de tipo sean indispensables. </p>
 <p>El script es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># una función que indica el tipo de parámetros</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># esto es sólo a efectos de documentación, ya que el intérprete de python lo ignora</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># una función con indicación del tipo de los parámetros</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># esto sirve únicamente como documentación, ya que el intérprete de Python no lo tiene en cuenta</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> show(<span style="color:#808080">param</span>: <span style="color:#2b91af">int</span>) -&gt; <span style="color:#2b91af">int</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span>f&quot;param={param}, type(param)={type(param)}&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#808080">param</span> + 1</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mano -------------------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># main -------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(show(4))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">show(<span style="color:#a31515">&quot;xyz&quot;</span>)</span></span>
 </code></pre></div>
@@ -2070,12 +2070,12 @@
 <h2 id="610-script-fonc_10-parametros-con-nombre">6.10. <span style="color: #4f81bd"><strong>Script</strong> [fonc_10]<strong>: parámetros con nombre</strong></span></h2>
 <p>Para pasar parámetros a una función, se pueden utilizar los nombres de los parámetros formales de esta. En este caso, no es obligatorio respetar el orden de los parámetros formales:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># podemos referirnos a los parámetros efectivos por sus nombres formales</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se pueden designar los parámetros efectivos por sus nombres formales</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> f(<span style="color:#808080">x</span>, <span style="color:#808080">y</span>):</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> <span style="color:#808080">x</span> + <span style="color:#808080">y</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(f(y=10, x=3))</span></span>
 </code></pre></div>
 
@@ -2104,15 +2104,15 @@
 <span class="odt-code-line"><span class="odt-code-line-content"># función recursiva</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> fact(<span style="color:#808080">i</span>: <span style="color:#2b91af">int</span>) -&gt; <span style="color:#2b91af">int</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># factorial(1) es 1</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># una función recursiva debe terminar en un punto determinado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># una función recursiva debe terminar en algún momento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> <span style="color:#808080">i</span> == 1:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">else</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># factorial(i)=i*factorial(i-1)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> <span style="color:#808080">i</span> * fact(<span style="color:#808080">i</span> - 1)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ---------- mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ---------- main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span>f&quot;fact(8)={fact(8)}&quot;<span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
@@ -2137,15 +2137,15 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># función recursiva</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># comportamiento del parámetro j</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> fact(</span><span style="color:#808080">i</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">, </span><span style="color:#808080">j</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># detener la función recursiva</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fin de la función recursiva</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">i</span><span style="color:#000000"> == 1:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        print(</span><span style="color:#a31515">f&quot;j={j}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> 1</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># manipulamos j</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se manipula j</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">j</span><span style="color:#000000"> += 1</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        print(</span><span style="color:#a31515">f&quot;avant fact j={j}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># recursividad</span></span></span>
@@ -2153,16 +2153,16 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        print(</span><span style="color:#a31515">f&quot;après fact j={j}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># resultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">i</span><span style="color:#000000"> * f</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ---------- mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ---------- main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;fact(8)={fact(8, 0)}&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
 <p><strong>Comentarios</strong></p>
 <ul>
-<li>línea 5: seguimos centrados en la función factorial. Se le añade el parámetro <strong>[j]</strong>;</li>
-<li>línea 12: la variable j se incrementa regularmente con cada factorial. Se muestra su valor antes (línea 12) y después (línea 16) de la recursividad (línea 15);</li>
+<li>línea 5: seguimos centrándonos en la función factorial. Se le añade el parámetro <strong>[j]</strong>;</li>
+<li>línea 12: la variable j se incrementa regularmente con cada factorial. Mostramos su valor antes (línea 12) y después (línea 16) de la recursividad (línea 15);</li>
 </ul>
 <p><strong>Resultados</strong></p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-7-1"> 1</a></span>

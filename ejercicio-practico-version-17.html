@@ -1223,14 +1223,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1409,10 +1409,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#374-creacion-de-un-primer-servidor-virtual-apache" class="md-nav__link">
+  <a href="#374-creacion-del-primer-servidor-virtual-apache" class="md-nav__link">
     <span class="md-ellipsis">
       
-        37.4. Creación de un primer servidor virtual Apache
+        37.4. Creación del primer servidor virtual Apache
       
     </span>
   </a>
@@ -1515,11 +1515,12 @@
 <p><img src="images/1000000000000114000001AD0792667B.png" width="121" height="188" style="width:3.193cm;height:4.962cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000114000001AD0792667B.png" /></p>
 <p>Esta nueva version introduce las siguientes novedades:</p>
 <ul>
-  <li>se va a portar a un servidor Apache / Windows;
+  <li>Se va a implementar en un servidor Apache/Windows;
   </li>
-  <li>para llevar a cabo esta migración, el version 17 contiene todas las dependencias que necesita en su carpeta <b>[impots / http-servers/ 12]</b>. Recordamos que las versiones anteriores buscaban sus dependencias en diferentes carpetas de todo el proyecto <b>[python-flask-2020]</b>;
+  <li>para realizar esta migración, version 17 contiene todas las dependencias que necesita en su carpeta <b>[impots / http-servers/ 12]</b>. Cabe recordar que las versiones anteriores buscaban sus dependencias en diferentes carpetas de todo el proyecto <b>[python-flask-2020]</b>;
   </li>
 </ul>
+
 <p><span id="toc48549343" name="toc48549343" class="odt-bookmark-anchor"></span></p>
 <h2 id="371-reubicacion-de-las-dependencias-de-la-aplicacion">37.1. <span style="color: #4f81bd">Reubicación de las dependencias de la aplicación</span></h2>
 <p><img src="images/1000000000000109000000D06F1F6856.png" width="116" height="91" style="width:3.069cm;height:2.409cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000109000000D06F1F6856.png" /></p>
@@ -1527,47 +1528,47 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(config: dict) -&gt; dict:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> os</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># para este archivo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># carpeta de este archivo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    script_dir = os.path.dirname(os.path.abspath(__file__))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># ruta raíz</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># ruta raíz</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    root_dir = <span style="color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># dependencias</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># dependencias</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    absolute_dependencies = <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># archivos de proyecto</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># BaseEntity, MyException</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># carpetas del proyecto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># BaseEntity, MyException</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{root_dir}</span><span style="font-weight:bold;color:#a31515">/classes/02/entities&quot;</span><span style="font-weight:bold">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># InterfaceImpôtsDao, InterfaceImpôtsMétier, InterfaceImpôtsUi</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># InterfaceImpôtsDao, InterfaceImpôtsMétier, InterfaceImpôtsUi</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{root_dir}</span><span style="font-weight:bold;color:#a31515">/impots/v04/interfaces&quot;</span><span style="font-weight:bold">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># AbstractImpôtsdao, ImpôtsConsole, ImpôtsMétier</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># AbstractImpôtsdao, ImpôtsConsole, ImpôtsMétier</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{root_dir}</span><span style="font-weight:bold;color:#a31515">/impots/v04/services&quot;</span><span style="font-weight:bold">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># ImpotsDaoWithAdminDataInDatabase</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># ImpotsDaoWithAdminDataInDatabase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{root_dir}</span><span style="font-weight:bold;color:#a31515">/impots/v05/services&quot;</span><span style="font-weight:bold">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># AdminData, ImpôtsError, TaxPayer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># AdminData, ImpôtsError, TaxPayer</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{root_dir}</span><span style="font-weight:bold;color:#a31515">/impots/v04/entities&quot;</span><span style="font-weight:bold">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># Constantes, rodajas</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># Constantes, tramos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{root_dir}</span><span style="font-weight:bold;color:#a31515">/impots/v05/entities&quot;</span><span style="font-weight:bold">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># Logger, SendAdminMail</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># Registrador, SendAdminMail</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{root_dir}</span><span style="font-weight:bold;color:#a31515">/impots/http-servers/02/utilities&quot;</span><span style="font-weight:bold">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># carpeta principal del script</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># carpeta del script principal</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        script_dir,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># configs [database, layers, parameters, controllers, views]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># configuraciones [database, layers, parameters, controllers, views]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../configs&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># controladores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># controladores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../controllers&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># respuestas HTTP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># respuestas HTTP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../responses&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ver modelos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># plantillas de vistas</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../models_for_views&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># establecer el syspath</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se establece la ruta del sistema</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> myutils <span style="color:#0000ff">import</span> set_syspath</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    set_syspath(absolute_dependencies)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># devolver la configuración</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se aplica la configuración</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;root_dir&quot;</span>: root_dir,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;script_dir&quot;</span>: script_dir</span></span>
@@ -1579,46 +1580,46 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure(config: dict) -&gt; dict:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> os</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># para este archivo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># carpeta de este archivo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    script_dir = os.path.dirname(os.path.abspath(__file__))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># dependencias</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># dependencias</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    absolute_dependencies = <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># entidades solicitantes</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># entidades de la aplicación</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">/../entities&quot;</span><span style="font-weight:bold">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># capa [dao]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># capa [dao]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../layers/dao&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># capa [métier]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># capa [métier]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../layers/métier&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># servicios</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># utilidades</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../utilities&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># carpeta principal del script</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># carpeta del script principal</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        script_dir,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># configs [database, layers, parameters, controllers, views]</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># configuraciones [database, layers, parameters, controllers, views]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../configs&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># controladores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># controladores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../controllers&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># respuestas HTTP</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># respuestas HTTP</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../responses&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ver modelos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># plantillas de vistas</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../models_for_views&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># establecer el syspath</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se establece la ruta del sistema</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> sys</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># añadimos las dependencias absolutas del proyecto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se le añaden las dependencias absolutas del proyecto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">for</span> directory <span style="color:#0000ff">in</span> absolute_dependencies:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># comprobamos que el archivo existe</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se comprueba la existencia de la carpeta</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        existe = os.path.exists(directory) <span style="color:#0000ff">and</span> os.path.isdir(directory)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> <span style="color:#0000ff">not</span> existe:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># se notifica al promotor</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># se avisa al desarrollador</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">raise</span> BaseException(<span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[set_syspath]</span><span style="color:#a31515"> le dossier du Python Path </span><span style="font-weight:bold;color:#a31515">[</span><span style="font-weight:bold">{directory}</span><span style="font-weight:bold;color:#a31515">]</span><span style="color:#a31515"> n&#x27;existe pas&quot;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">else</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># insertar la carpeta al principio del syspath</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#008000"># se inserta la carpeta al principio de la ruta del sistema</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            sys.path.insert(<span style="color:#098658">0</span>, directory)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># devolver la configuración</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se aplica la configuración</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;script_dir&quot;</span>: script_dir,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
@@ -1650,7 +1651,7 @@
 <p><span id="toc48549346" name="toc48549346" class="odt-bookmark-anchor"></span>
 <span id="sources" name="sources" class="odt-bookmark-anchor"></span></p>
 <h3 id="3731-fuentes">37.3.1. <span style="color: #4f81bd">Fuentes</span></h3>
-<p>Para llevar a cabo la adaptación de una aplicación Flask a Apache / Windows, tuve que buscar en Internet. Este es el enlace que me ayudó a empezar: [https://medium.com/@madumalt/flask-app-deployment-in-windows-apache-server-mod-wsgi-82e1cfeeb2ed];</p>
+<p>Para portar una aplicación Flask a Apache / Windows, tuve que buscar en Internet. Este es el enlace que me ayudó a empezar: [https://medium.com/@madumalt/flask-app-deployment-in-windows-apache-server-mod-wsgi-82e1cfeeb2ed];</p>
 <p>Utilicé la información de este enlace, salvo para la configuración del servidor Apache. Para esta última, utilicé un ejemplo de configuración del servidor Apache de Laragon.</p>
 <p><span id="toc48549347" name="toc48549347" class="odt-bookmark-anchor"></span></p>
 <h3 id="3732-instalacion-del-modulo-python-mod_wsgi">37.3.2. <span style="color: #4f81bd">Instalación del módulo Python mod_wsgi</span></h3>
@@ -1661,7 +1662,7 @@
 <p>Una vez instalado el compilador C++, la instalación del módulo <strong>[mod_wsgi]</strong> se realiza en un terminal PyCharm:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content">(venv) C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\impots\http-servers\11&gt;<span style="background-color:#fff2cc">SET MOD_WSGI_APACHE_ROOTDIR=C:\MyPrograms\laragon\bin\apache\httpd-2.4.35-win64-VC15</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">(venv) C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\impots\http-servers\11&gt;<span style="background-color:#fff2cc">pip install mod_wsgi</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Collecting mod_wsgi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  Using cached mod_wsgi-4.7.1.tar.gz (498 kB)</span></span>
@@ -1677,7 +1678,7 @@
 </ul>
 
 <p><img src="images/100000000000031D000001D48D3C5E42.png" width="348" height="204" style="width:9.209cm;height:5.408cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000031D000001D48D3C5E42.png" /></p>
-<p>En <strong>[1-3]</strong>, el archivo <strong>[httpd.conf]</strong> es el archivo de configuración principal del servidor Apache. A continuación, se abre dicho archivo en un editor de texto (Notepad++ en el ejemplo siguiente):</p>
+<p>En <strong>[1-3]</strong>, el archivo <strong>[httpd.conf]</strong> es el archivo de configuración principal del servidor Apache. A continuación, se abre dicho archivo en un editor de texto (Notepad++, en este caso):</p>
 <p><img src="images/1000000000000472000001006BDF5600.png" width="496" height="112" style="width:13.13cm;height:2.955cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000472000001006BDF5600.png" /></p>
 <p>En <strong>[2]</strong>, la carpeta de instalación de Apache es la que precede a la cadena <strong>[conf\httpd.conf]</strong>.</p>
 <p>Volvamos a la instalación del módulo <strong>[mod_wsgi]</strong>:</p>
@@ -1697,7 +1698,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">IncludeOptional &quot;C:/MyPrograms/laragon/etc/apache2/sites-enabled/*.conf&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Include &quot;C:/MyPrograms/laragon/etc/apache2/httpd-ssl.conf&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Include &quot;C:/MyPrograms/laragon/etc/apache2/mod_php.conf&quot;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># python mod_wsgi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">LoadModule wsgi_module</span> &quot;c:/data/st-2020/dev/python/cours-2020/python3-flask-2020/venv/lib/site-packages/mod_wsgi/server/mod_wsgi.cp38-win_amd64.pyd&quot;</span></span>
 </code></pre></div>
@@ -1753,7 +1754,7 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">define ROOT </span>&quot;C:/MyPrograms/laragon/www/projet-test/&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">define SITE </span>&quot;projet-test.test&quot;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:80&gt; </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    DocumentRoot </span>&quot;${ROOT}&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ServerName ${SITE}</span></span>
@@ -1763,7 +1764,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        Require all granted</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &lt;/Directory&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:443&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    DocumentRoot </span>&quot;${ROOT}&quot;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ServerName ${SITE}</span></span>
@@ -1772,7 +1773,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        AllowOverride All</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        Require all granted</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &lt;/Directory&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLEngine on</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLCertificateFile      C:/MyPrograms/laragon/etc/ssl/laragon.crt</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLCertificateKeyFile   C:/MyPrograms/laragon/etc/ssl/laragon.key</span></span>
@@ -1783,7 +1784,7 @@
 <ul>
   <li>línea 1: la raíz, en el sistema de archivos, del proyecto creado;
   </li>
-  <li>línea 2: el nombre del servidor virtual. Los URL para este servidor tendrán el formato <b>[http(s)://projet-test.test/chemin]</b>;
+  <li>línea 2: el nombre del servidor virtual. Los archivos URL para este servidor tendrán el formato <b>[http(s)://projet-test.test/chemin]</b>;
   </li>
   <li>líneas 4-12: configuración del sitio virtual para el puerto 80 (línea 4) y el protocolo HTTP;
   </li>
@@ -1792,7 +1793,7 @@
 </ul>
 
 <p>Veamos cómo funciona un servidor virtual. En primer lugar, iniciemos el servidor Apache y PHP:</p>
-<p>A continuación, con un navegador solicitamos el URL [http://projet-test.test/]:</p>
+<p>A continuación, desde un navegador solicitamos el URL [http://projet-test.test/]:</p>
 <p><img src="images/100000000000026C000000D3F181C390.png" width="271" height="92" style="width:7.17cm;height:2.439cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000026C000000D3F181C390.png" /></p>
 <ul>
   <li>en <b>[1]</b>, el URL solicitado;
@@ -1803,7 +1804,7 @@
   </li>
 </ul>
 
-<p>Ahora solicitemos el URL protegido por [https://projet-test.test/]:</p>
+<p>Ahora solicitemos el URL protegido [https://projet-test.test/]:</p>
 <p><img src="images/10000000000002980000010E1AEDFA71.png" width="290" height="118" style="width:7.661cm;height:3.115cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002980000010E1AEDFA71.png" /></p>
 <ul>
   <li>en <b>[1-2]</b>, obtenemos la misma respuesta que antes, pero con el protocolo HTTPS <b>[1]</b>;
@@ -1812,6 +1813,51 @@
 
 <p>La creación del servidor virtual <strong>[projet-test.test]</strong> ha creado una nueva entrada en el archivo <strong>[&lt;windows&gt;/system32/drivers/etc/hosts]</strong>:</p>
 <p><img src="images/100000000000035500000233AB323C45.png" width="372" height="246" style="width:9.85cm;height:6.502cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000035500000233AB323C45.png" /></p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"># Copyright (c) 1993-2009 Microsoft Corp.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># This is a sample HOSTS file used by Microsoft TCP/IP for Windows.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># This file contains the mappings of IP addresses to host names. Each</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># entry should be kept on an individual line. The IP address should</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># be placed in the first column followed by the corresponding host name.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># The IP address and the host name should be separated by at least one</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># space.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># Additionally, comments (such as these) may be inserted on individual</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># lines or following the machine name denoted by a &#x27;#&#x27; symbol.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># For example:</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#      102.54.94.97     rhino.acme.com          # source server</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#       38.25.63.10     x.acme.com              # x client host</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># localhost name resolution is handled within DNS itself.</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#    127.0.0.1       localhost</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">#    ::1             localhost</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">127.0.0.1      projet-test.test     #laragon magic!</span>   </span></span>
+</code></pre></div>
+
+<ul>
+  <li>línea 23: la dirección IP del nombre <b>[projet-test.test] </b>es 127.0.0.1, es decir, la dirección de <b>[localhost] </b>(línea 20), la máquina local. Así, cuando en un navegador se escribe URL <b>[http://projet-test.test/chemin]</b>, la solicitud se envía a la dirección 127.0.0.1 en el puerto 80. Es entonces el servidor Apache de la máquina local (localhost) el que responde.
+  </li>
+</ul>
+
+<p>Cabe preguntarse por qué, al escribir la solicitud [http://projet-test.test/], el servidor Apache utiliza la configuración del archivo <strong>[&lt;laragon&gt;\etc\apache2\sites-enabled\auto.projet-test.test.conf]</strong>:</p>
+<p><img src="images/10000000000002D500000132A4D6508A.png" width="316" height="133" style="width:8.363cm;height:3.53cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D500000132A4D6508A.png" /></p>
+<p>Para entenderlo, hay que ver qué envía el navegador al servidor Apache al realizar esta solicitud. Hagámoslo con Postman:</p>
+<p><img src="images/1000000000000472000003064AF73E99.png" width="497" height="338" style="width:13.139cm;height:8.938cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000472000003064AF73E99.png" /></p>
+<ul>
+  <li>en <b>[1-3]</b>, se envía una solicitud HTTPS <b>[1]</b>;
+  </li>
+  <li>en <b>[4]</b>, Postman indica que no ha reconocido el certificado de seguridad. El protocolo HTTPS establece una conexión cifrada entre el cliente web (en este caso, Postman) y el servidor Apache. Esta conexión cifrada se realiza mediante certificados intercambiados entre el cliente y el servidor. Es el servidor el que inicia el diálogo para establecer la conexión cifrada enviando al cliente un certificado de seguridad. Para que el cliente acepte este certificado, este debe estar firmado, es decir, adquirido a empresas autorizadas para emitir certificados de seguridad. Cuando activamos el protocolo HTTPS de Laragon, Laragon creó por sí mismo el certificado de seguridad. Se dice entonces que el certificado es autofirmado. La mayoría de los clients web emiten una advertencia cuando reciben un certificado autofirmado. Esto es lo que hace Postman en <b>[4]</b>. La mayoría de los navegadores web ofrecen entonces la posibilidad de desactivar la verificación del certificado de seguridad enviado por el servidor. Esto es lo que propone Postman en <b>[5]</b>;
+  </li>
+</ul>
+
+<p>Hacemos clic en el enlace <strong>[5]</strong> para desactivar la verificación SSL (Secure Sockets Layer). SSL / TSL (Transport Layer Security) es un protocolo de seguridad que crea un canal de comunicación seguro entre dos máquinas de Internet. Es el protocolo utilizado aquí por Apache. La respuesta es la siguiente:</p>
+<p><img src="images/10000000000002D4000001E194E1D0AF.png" width="316" height="210" style="width:8.37cm;height:5.562cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D4000001E194E1D0AF.png" /></p>
+<p>Recibimos la misma página que con un navegador tradicional. Ahora veamos el diálogo cliente/servidor en la consola de Postman (Ctrl-Alt-C):</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1827,87 +1873,22 @@
 <span class="normal"><a href="#__codelineno-0-13">13</a></span>
 <span class="normal"><a href="#__codelineno-0-14">14</a></span>
 <span class="normal"><a href="#__codelineno-0-15">15</a></span>
-<span class="normal"><a href="#__codelineno-0-16">16</a></span>
-<span class="normal"><a href="#__codelineno-0-17">17</a></span>
-<span class="normal"><a href="#__codelineno-0-18">18</a></span>
-<span class="normal"><a href="#__codelineno-0-19">19</a></span>
-<span class="normal"><a href="#__codelineno-0-20">20</a></span>
-<span class="normal"><a href="#__codelineno-0-21">21</a></span>
-<span class="normal"><a href="#__codelineno-0-22">22</a></span>
-<span class="normal"><a href="#__codelineno-0-23">23</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="gh"># Copyright (c) 1993-2009 Microsoft Corp.</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="gh">#</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="gh"># Este es un archivo HOSTS de ejemplo utilizado por Microsoft TCP/IP para Windows.</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="gh">#</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="gh"># Este archivo contiene las asignaciones de direcciones IP a nombres de host. Cada</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="gh"># debe mantenerse en una línea individual. La dirección IP debe</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="gh"># se colocará en la columna first seguida del host name correspondiente.</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="gh"># La dirección IP y el host name deben estar separados por al menos un</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9"></a><span class="gh"># espacio.</span>
-<a id="__codelineno-0-10" name="__codelineno-0-10"></a><span class="gh">#</span>
-<a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="gh"># Además, se pueden insertar comentarios (como as estos) en cada una de las</span>
-<a id="__codelineno-0-12" name="__codelineno-0-12"></a><span class="gh"># líneas o a continuación de la máquina name denotada por un símbolo &#39;#&#39;.</span>
-<a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="gh">#</span>
-<a id="__codelineno-0-14" name="__codelineno-0-14"></a><span class="gh"># Por ejemplo:</span>
-<a id="__codelineno-0-15" name="__codelineno-0-15"></a><span class="gh">#</span>
-<a id="__codelineno-0-16" name="__codelineno-0-16"></a><span class="gh">#      102.54.94.97 rhino.acme.com # servidor fuente</span>
-<a id="__codelineno-0-17" name="__codelineno-0-17"></a><span class="gh">#       38.25.63.10 x.acme.com # x host cliente</span>
-<a id="__codelineno-0-18" name="__codelineno-0-18"></a>
-<a id="__codelineno-0-19" name="__codelineno-0-19"></a><span class="gh"># localhost name la resolución se gestiona dentro del propio DNS.</span>
-<a id="__codelineno-0-20" name="__codelineno-0-20"></a><span class="gh">#    127.0.0.1 localhost</span>
-<a id="__codelineno-0-21" name="__codelineno-0-21"></a><span class="gh">#    ::1 localhost</span>
-<a id="__codelineno-0-22" name="__codelineno-0-22"></a>
-<a id="__codelineno-0-23" name="__codelineno-0-23"></a>127.0.0.1      projet-test.test     #¡laragon magic!   
-</code></pre></div></td></tr></table></div>
-<ul>
-  <li>línea 23: la dirección IP del nombre <b>[projet-test.test] </b>es 127.0.0.1, es decir, la dirección de <b>[localhost] </b>(línea 20), la máquina local. Así, cuando en un navegador se escribe URL <b>[http://projet-test.test/chemin]</b>, la solicitud se envía a la dirección 127.0.0.1 en el puerto 80. Es entonces el servidor Apache de la máquina local (localhost) el que responde.
-  </li>
-</ul>
-
-<p>Cabe preguntarse por qué, al escribir la solicitud [http://projet-test.test/], el servidor Apache utiliza la configuración del archivo <strong>[&lt;laragon&gt;\etc\apache2\sites-enabled\auto.projet-test.test.conf]</strong>:</p>
-<p><img src="images/10000000000002D500000132A4D6508A.png" width="316" height="133" style="width:8.363cm;height:3.53cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D500000132A4D6508A.png" /></p>
-<p>Para entenderlo, hay que ver qué envía el navegador al servidor Apache al realizar esta solicitud. Hagámoslo con Postman:</p>
-<p><img src="images/1000000000000472000003064AF73E99.png" width="497" height="338" style="width:13.139cm;height:8.938cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000472000003064AF73E99.png" /></p>
-<ul>
-  <li>en <b>[1-3]</b>, se envía una solicitud HTTPS <b>[1]</b>;
-  </li>
-  <li>En <b>[4]</b>, Postman indica que no ha reconocido el certificado de seguridad. El protocolo HTTPS establece una conexión cifrada entre el cliente web (en este caso, Postman) y el servidor Apache. Esta conexión cifrada se realiza mediante certificados intercambiados entre el cliente y el servidor. Es el servidor el que inicia el diálogo para establecer la conexión cifrada enviando al cliente un certificado de seguridad. Para que el cliente acepte este certificado, este debe estar firmado, es decir, adquirido a empresas autorizadas para emitir certificados de seguridad. Cuando activamos el protocolo HTTPS de Laragon, Laragon creó por sí mismo el certificado de seguridad. Se dice entonces que el certificado es autofirmado. La mayoría de los servidores web emiten una advertencia cuando reciben un certificado autofirmado. Esto es lo que hace Postman en <b>[4]</b>. La mayoría de los navegadores web ofrecen entonces la posibilidad de desactivar la verificación del certificado de seguridad enviado por el servidor. Esto es lo que propone Postman en <b>[5]</b>;
-  </li>
-</ul>
-
-<p>Hacemos clic en el enlace <strong>[5]</strong> para desactivar la verificación SSL (Secure Sockets Layer). SSL / TSL (Transport Layer Security) es un protocolo de seguridad que crea un canal de comunicación seguro entre dos máquinas de Internet. Es el protocolo utilizado aquí por Apache. La respuesta es la siguiente:</p>
-<p><img src="images/10000000000002D4000001E194E1D0AF.png" width="316" height="210" style="width:8.37cm;height:5.562cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D4000001E194E1D0AF.png" /></p>
-<p>Recibimos la misma página que con un navegador tradicional. Ahora veamos el diálogo cliente/servidor en la consola de Postman (Ctrl-Alt-C):</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-1-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-1-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-1-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-1-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-1-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-1-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-1-10">10</a></span>
-<span class="normal"><a href="#__codelineno-1-11">11</a></span>
-<span class="normal"><a href="#__codelineno-1-12">12</a></span>
-<span class="normal"><a href="#__codelineno-1-13">13</a></span>
-<span class="normal"><a href="#__codelineno-1-14">14</a></span>
-<span class="normal"><a href="#__codelineno-1-15">15</a></span>
-<span class="normal"><a href="#__codelineno-1-16">16</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">GET</span> <span class="o">/</span> <span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">PostmanRuntime</span><span class="o">/</span><span class="mf">7.26.2</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="n">Accept</span><span class="p">:</span> <span class="o">*/*</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">Cache</span><span class="o">-</span><span class="n">Control</span><span class="p">:</span> <span class="n">no</span><span class="o">-</span><span class="n">cache</span>
-<a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="n">Postman</span><span class="o">-</span><span class="n">Token</span><span class="p">:</span> <span class="n">d153f711</span><span class="o">-</span><span class="n">ad99</span><span class="o">-</span><span class="mf">4e1</span><span class="n">d</span><span class="o">-</span><span class="mi">93</span><span class="n">c3</span><span class="o">-</span><span class="mi">61</span><span class="n">c25374d1be</span>
-<a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="n">Host</span><span class="p">:</span> <span class="n">projet</span><span class="o">-</span><span class="n">test</span><span class="o">.</span><span class="n">test</span>
-<a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span> <span class="n">deflate</span><span class="p">,</span> <span class="n">br</span>
-<a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">keep</span><span class="o">-</span><span class="n">alive</span>
-<a id="__codelineno-1-9" name="__codelineno-1-9"></a>
-<a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span> <span class="mi">200</span> <span class="n">OK</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="n">Date</span><span class="p">:</span> <span class="n">Fri</span><span class="p">,</span> <span class="mi">14</span> <span class="n">Aug</span> <span class="mi">2020</span> <span class="mi">09</span><span class="p">:</span><span class="mi">19</span><span class="p">:</span><span class="mi">24</span> <span class="n">GMT</span>
-<a id="__codelineno-1-12" name="__codelineno-1-12"></a><span class="n">Server</span><span class="p">:</span> <span class="n">Apache</span><span class="o">/</span><span class="mf">2.4.35</span> <span class="p">(</span><span class="n">Win64</span><span class="p">)</span> <span class="n">OpenSSL</span><span class="o">/</span><span class="mf">1.1.1</span><span class="n">b</span> <span class="n">PHP</span><span class="o">/</span><span class="mf">7.2.19</span> <span class="n">mod_wsgi</span><span class="o">/</span><span class="mf">4.7.1</span> <span class="n">Python</span><span class="o">/</span><span class="mf">3.8</span>
-<a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="n">Content</span><span class="o">-</span><span class="n">Length</span><span class="p">:</span> <span class="mi">161</span>
-<a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="n">Keep</span><span class="o">-</span><span class="n">Alive</span><span class="p">:</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="nb">max</span><span class="o">=</span><span class="mi">100</span>
-<a id="__codelineno-1-15" name="__codelineno-1-15"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">Keep</span><span class="o">-</span><span class="n">Alive</span>
-<a id="__codelineno-1-16" name="__codelineno-1-16"></a><span class="n">Content</span><span class="o">-</span><span class="n">Type</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">;</span><span class="n">charset</span><span class="o">=</span><span class="n">UTF</span><span class="o">-</span><span class="mi">8</span>
+<span class="normal"><a href="#__codelineno-0-16">16</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">GET</span> <span class="o">/</span> <span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">PostmanRuntime</span><span class="o">/</span><span class="mf">7.26.2</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="n">Accept</span><span class="p">:</span> <span class="o">*/*</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="n">Cache</span><span class="o">-</span><span class="n">Control</span><span class="p">:</span> <span class="n">no</span><span class="o">-</span><span class="n">cache</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="n">Postman</span><span class="o">-</span><span class="n">Token</span><span class="p">:</span> <span class="n">d153f711</span><span class="o">-</span><span class="n">ad99</span><span class="o">-</span><span class="mf">4e1</span><span class="n">d</span><span class="o">-</span><span class="mi">93</span><span class="n">c3</span><span class="o">-</span><span class="mi">61</span><span class="n">c25374d1be</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="n">Host</span><span class="p">:</span> <span class="n">projet</span><span class="o">-</span><span class="n">test</span><span class="o">.</span><span class="n">test</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span> <span class="n">deflate</span><span class="p">,</span> <span class="n">br</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">keep</span><span class="o">-</span><span class="n">alive</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9"></a>
+<a id="__codelineno-0-10" name="__codelineno-0-10"></a><span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span> <span class="mi">200</span> <span class="n">OK</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11"></a><span class="n">Date</span><span class="p">:</span> <span class="n">Fri</span><span class="p">,</span> <span class="mi">14</span> <span class="n">Aug</span> <span class="mi">2020</span> <span class="mi">09</span><span class="p">:</span><span class="mi">19</span><span class="p">:</span><span class="mi">24</span> <span class="n">GMT</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12"></a><span class="n">Server</span><span class="p">:</span> <span class="n">Apache</span><span class="o">/</span><span class="mf">2.4.35</span> <span class="p">(</span><span class="n">Win64</span><span class="p">)</span> <span class="n">OpenSSL</span><span class="o">/</span><span class="mf">1.1.1</span><span class="n">b</span> <span class="n">PHP</span><span class="o">/</span><span class="mf">7.2.19</span> <span class="n">mod_wsgi</span><span class="o">/</span><span class="mf">4.7.1</span> <span class="n">Python</span><span class="o">/</span><span class="mf">3.8</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="n">Content</span><span class="o">-</span><span class="n">Length</span><span class="p">:</span> <span class="mi">161</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14"></a><span class="n">Keep</span><span class="o">-</span><span class="n">Alive</span><span class="p">:</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="nb">max</span><span class="o">=</span><span class="mi">100</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">Keep</span><span class="o">-</span><span class="n">Alive</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16"></a><span class="n">Content</span><span class="o">-</span><span class="n">Type</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">;</span><span class="n">charset</span><span class="o">=</span><span class="n">UTF</span><span class="o">-</span><span class="mi">8</span>
 </code></pre></div></td></tr></table></div>
 <ul>
   <li>línea 6: el encabezado HTTP <b>[Host] </b>especifica el nombre del servidor al que se dirige el cliente web. Este es el principio de los servidores virtuales. En una misma dirección IP (en este caso, 127.0.0.1), un servidor web puede alojar varios sitios web con nombres diferentes. El encabezado HTTP <b>[Host] </b>permite al cliente indicar a qué servidor (en este caso, de la dirección 127.0.0.1) se dirige;
@@ -1924,72 +1905,72 @@
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
 </code></pre></div>
 
-<p>La línea 2 define el servidor virtual <strong>[projet-test.test]</strong>. El archivo <strong>[auto.projet-test.test.conf]</strong> es la configuración de este servidor virtual. Como lee al arrancar todos los archivos de configuración de la carpeta <strong>[&lt;laragon&gt;\etc\apache2\sites-enabled]</strong>, el servidor Apache sabe que existe un servidor virtual llamado <strong>[projet-test.test]</strong>. Así, cuando recibe del cliente Postman la solicitud HTTPS:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1">1</a></span>
-<span class="normal"><a href="#__codelineno-2-2">2</a></span>
-<span class="normal"><a href="#__codelineno-2-3">3</a></span>
-<span class="normal"><a href="#__codelineno-2-4">4</a></span>
-<span class="normal"><a href="#__codelineno-2-5">5</a></span>
-<span class="normal"><a href="#__codelineno-2-6">6</a></span>
-<span class="normal"><a href="#__codelineno-2-7">7</a></span>
-<span class="normal"><a href="#__codelineno-2-8">8</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="n">GET</span> <span class="o">/</span> <span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">PostmanRuntime</span><span class="o">/</span><span class="mf">7.26.2</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="n">Accept</span><span class="p">:</span> <span class="o">*/*</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="n">Cache</span><span class="o">-</span><span class="n">Control</span><span class="p">:</span> <span class="n">no</span><span class="o">-</span><span class="n">cache</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="n">Postman</span><span class="o">-</span><span class="n">Token</span><span class="p">:</span> <span class="n">d153f711</span><span class="o">-</span><span class="n">ad99</span><span class="o">-</span><span class="mf">4e1</span><span class="n">d</span><span class="o">-</span><span class="mi">93</span><span class="n">c3</span><span class="o">-</span><span class="mi">61</span><span class="n">c25374d1be</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="n">Host</span><span class="p">:</span> <span class="n">projet</span><span class="o">-</span><span class="n">test</span><span class="o">.</span><span class="n">test</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span> <span class="n">deflate</span><span class="p">,</span> <span class="n">br</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">keep</span><span class="o">-</span><span class="n">alive</span>
+<p>La línea 2 define el servidor virtual <strong>[projet-test.test]</strong>. El archivo <strong>[auto.projet-test.test.conf]</strong> es la configuración de este servidor virtual. Como lee al iniciarse todos los archivos de configuración de la carpeta <strong>[&lt;laragon&gt;\etc\apache2\sites-enabled]</strong>, el servidor Apache sabe que existe un servidor virtual llamado <strong>[projet-test.test]</strong>. Así, cuando recibe del cliente Postman la solicitud HTTPS:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
+<span class="normal"><a href="#__codelineno-1-2">2</a></span>
+<span class="normal"><a href="#__codelineno-1-3">3</a></span>
+<span class="normal"><a href="#__codelineno-1-4">4</a></span>
+<span class="normal"><a href="#__codelineno-1-5">5</a></span>
+<span class="normal"><a href="#__codelineno-1-6">6</a></span>
+<span class="normal"><a href="#__codelineno-1-7">7</a></span>
+<span class="normal"><a href="#__codelineno-1-8">8</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="n">GET</span> <span class="o">/</span> <span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">PostmanRuntime</span><span class="o">/</span><span class="mf">7.26.2</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="n">Accept</span><span class="p">:</span> <span class="o">*/*</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="n">Cache</span><span class="o">-</span><span class="n">Control</span><span class="p">:</span> <span class="n">no</span><span class="o">-</span><span class="n">cache</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="n">Postman</span><span class="o">-</span><span class="n">Token</span><span class="p">:</span> <span class="n">d153f711</span><span class="o">-</span><span class="n">ad99</span><span class="o">-</span><span class="mf">4e1</span><span class="n">d</span><span class="o">-</span><span class="mi">93</span><span class="n">c3</span><span class="o">-</span><span class="mi">61</span><span class="n">c25374d1be</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6"></a><span class="n">Host</span><span class="p">:</span> <span class="n">projet</span><span class="o">-</span><span class="n">test</span><span class="o">.</span><span class="n">test</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span> <span class="n">deflate</span><span class="p">,</span> <span class="n">br</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">keep</span><span class="o">-</span><span class="n">alive</span>
 </code></pre></div></td></tr></table></div>
 <p>reconoce que la solicitud está dirigida al servidor virtual <strong>[projet-test.test]</strong> (línea 6) y que este existe. A continuación, utiliza la configuración del servidor virtual <strong>[projet-test.test]</strong> para responder al cliente Postman.</p>
 <p><span id="toc48549349" name="toc48549349" class="odt-bookmark-anchor"></span></p>
-<h2 id="374-creacion-de-un-primer-servidor-virtual-apache">37.4. <span style="color: #4f81bd">Creación de un primer servidor virtual Apache</span></h2>
-<p>Ahora que sabemos para qué sirven los servidores virtuales y cómo definirlos, vamos a crear uno. Servirá para ejecutar una aplicación Python Flask instalada en una carpeta <strong>[Apache]</strong> de la version 17 que se está implementando en el servidor Apache:</p>
+<h2 id="374-creacion-del-primer-servidor-virtual-apache">37.4. <span style="color: #4f81bd">Creación del primer servidor virtual Apache</span></h2>
+<p>Ahora que sabemos para qué sirven los servidores virtuales y cómo configurarlos, vamos a crear uno. Servirá para ejecutar una aplicación Python Flask instalada en la carpeta <strong>[Apache]</strong> de la version 17 que se está implementando en el servidor Apache:</p>
 <p><span id="hlk48316329" name="hlk48316329" class="odt-bookmark-anchor"></span>Hemos colocado en la carpeta <strong>[http-servers/12/apache/exemple]</strong> la aplicación desarrollada en el apartado |enlace|, un servicio web de fecha y hora:</p>
 <p><img src="images/100000000000016D000001854BC86A09.png" width="159" height="170" style="width:4.219cm;height:4.496cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016D000001854BC86A09.png" /></p>
 <p>El servidor <strong>[date_time_server.py]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> os</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> sys</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> time</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># tenemos que poner la carpeta de módulos en el Path de Python</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># para portar a apache windows</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># tenemos que poner en el Python Path la carpeta de los módulos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># para la migración a Apache en Windows</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">sys.path.insert(</span><span style="color:#098658">0</span><span style="color:#000000">, </span>&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/venv/lib/site-packages&quot;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask <span style="color:#0000ff">import</span> Flask, make_response, render_template</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># aplicación Flask</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># aplicación Flask</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">script_dir = os.path.dirname(os.path.abspath(__file__))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">application</span> = Flask(__name__, template_folder=<span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">&quot;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># Home URL</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># Home URL</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">@application.route(<span style="color:#a31515">&#x27;/&#x27;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> index():</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># envío por hora al cliente</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># time.localtime: número de milisegundos desde 01/01/1970</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># time.strftime formatea la hora y la fecha</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># formato de visualización de la fecha y la hora</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># d: día de 2 cifras</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># m: mes de 2 cifras</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># y: año de 2 cifras</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># H: hora 0,23</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># M: minutos</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># S: segundos</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># fecha / hora actual</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># envío de la hora al cliente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># time.localtime: número de milisegundos desde el 01/01/1970</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># time.strftime permite formatear la hora y la fecha</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># formato de visualización de fecha y hora</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># d: día con 2 dígitos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># m: mes en dos dígitos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># y: año con 2 dígitos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># H: hora 0,23</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># M: minutos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># S: segundos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># fecha/hora actual</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    time_of_day = time.strftime(<span style="color:#a31515">&#x27;%d/%m/%y %H:%M:%S&#x27;</span>, time.localtime())</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se genera el documento que se enviará al cliente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se genera el documento que se enviará al cliente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    page = {<span style="color:#a31515">&quot;date_heure&quot;</span>: time_of_day}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    document = render_template(<span style="color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#a31515">date_time_server.html</span><span style="color:#a31515">&quot;</span>, page=page)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(<span style="color:#a31515">&quot;document&quot;</span>, type(document), document)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># HTTP respuesta al cliente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># respuesta HTTP al cliente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    response = make_response(document)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(<span style="color:#a31515">&quot;response&quot;</span>, type(response), response)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> response</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># sólo con la mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># solo mano</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span> __name__ == <span style="color:#a31515">&#x27;__main__&#x27;</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="background-color:#fff2cc">application</span>.config.update(ENV=<span style="color:#a31515">&quot;development&quot;</span>, DEBUG=<span style="color:#0000ff">True</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="background-color:#fff2cc">application</span>.run()</span></span>
@@ -2019,19 +2000,19 @@
 <p><img src="images/100000000000033C0000017DAC6AA1DA.png" width="361" height="166" style="width:9.55cm;height:4.394cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000033C0000017DAC6AA1DA.png" /></p>
 <p>El archivo <strong>[date-time-server.conf]</strong> tendrá el siguiente contenido:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># aplicación python-flask script file</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># carpeta del script Python-Flask de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#000000">define ROOT </span><span style="background-color:#fff2cc;color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/impots/http-servers/12/apache/exemple&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># nombre del sitio web configurado por este archivo</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># aquí se llamará date-time-server</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el URL será del tipo http(s)://date-time-server/path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># nombre del sitio web configurado por este archivo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># aquí se llamará date-time-server</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># los URL serán del tipo http(s)://date-time-server/ruta</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#000000">define SITE </span><span style="background-color:#fff2cc;color:#a31515">&quot;date-time-server&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># poner dirección IP 127.0.0.1 para sitio SITE en c:/windows/system32/drivers/etc/hosts</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL HTTP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># introducir la dirección IP 127.0.0.1 para el sitio SITE en c:/windows/system32/drivers/etc/hosts</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL HTTP</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:80&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / el URL tomará la forma http(s)://date-time-server/path/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / los URL tendrán el formato http(s)://servidor-de-fecha-hora/ruta/...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="background-color:#fff2cc;color:#000000">WSGIScriptAlias / </span><span style="background-color:#fff2cc;color:#a31515">&quot;${ROOT}/date_time_server.py&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    DocumentRoot </span><span style="color:#a31515">&quot;${ROOT}&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ServerName ${SITE}</span></span>
@@ -2041,10 +2022,10 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        Require all granted</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &lt;/Directory&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL asegurado con HTTPS</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL protegidas con HTTPS</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:443&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / el URL tomará la forma http(s)://date-time-server/path/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / los URL tendrán el formato http(s)://servidor-de-fecha-hora/ruta/...</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="background-color:#fff2cc;color:#000000">WSGIScriptAlias / </span><span style="background-color:#fff2cc;color:#a31515">&quot;${ROOT}/date_time_server.py&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    DocumentRoot </span><span style="color:#a31515">&quot;${ROOT}&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ServerName ${SITE}</span></span>
@@ -2053,11 +2034,11 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        AllowOverride All</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        Require all granted</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &lt;/Directory&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLEngine on</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLCertificateFile      C:/MyPrograms/laragon/etc/ssl/laragon.crt</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLCertificateKeyFile   C:/myprograms/laragon/etc/ssl/laragon.key</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
 </code></pre></div>
 
@@ -2066,7 +2047,7 @@
   </li>
   <li>línea 2: se asigna el valor de la variable <b>[ROOT] </b>utilizada en las líneas 14 y 27;
   </li>
-  <li>Líneas 14 y 27: aquí se indica la ruta del script de Python que debe ejecutarse cuando el servidor virtual recibe una solicitud. En este caso, se especifica que las solicitudes dirigidas al servidor <b>[date-time-server] </b>son procesadas por el script de Python <b>[date_time_server.py]</b>. Esta diferencia con el archivo <b>[auto.projet-test.test.conf] </b>se debe a que dicho archivo configuraba un servidor PHP, mientras que el archivo <b>[date-time-server.conf] </b>configura un servidor Python;
+  <li>líneas 14 y 27: se indica la ruta del script Python que debe ejecutarse cuando el servidor virtual recibe una solicitud. Aquí se indica que las solicitudes para el servidor <b>[date-time-server] </b>son procesadas por el script Python <b>[date_time_server.py]</b>. Esta diferencia con el archivo <b>[auto.projet-test.test.conf] </b>se debe a que dicho archivo configuraba un servidor PHP, mientras que el archivo <b>[date-time-server.conf] </b>configura un servidor Python;
   </li>
   <li>líneas 14 y 27: el atributo <b>[WSGIScriptAlias /] </b>indica aquí que la raíz del servidor <b>[date-time-server] </b>será <b>[/]</b>. Así, los URL de la aplicación tendrán la forma <b>[http(s)://date-time-server/chemin]</b>;
   </li>
@@ -2075,57 +2056,57 @@
 </ul>
 
 <p>También debemos añadir una línea al archivo <strong>[&lt;windows&gt;/system32/drivers/etc/hosts]</strong>:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-3-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-3-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-3-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-3-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-3-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-3-10">10</a></span>
-<span class="normal"><a href="#__codelineno-3-11">11</a></span>
-<span class="normal"><a href="#__codelineno-3-12">12</a></span>
-<span class="normal"><a href="#__codelineno-3-13">13</a></span>
-<span class="normal"><a href="#__codelineno-3-14">14</a></span>
-<span class="normal"><a href="#__codelineno-3-15">15</a></span>
-<span class="normal"><a href="#__codelineno-3-16">16</a></span>
-<span class="normal"><a href="#__codelineno-3-17">17</a></span>
-<span class="normal"><a href="#__codelineno-3-18">18</a></span>
-<span class="normal"><a href="#__codelineno-3-19">19</a></span>
-<span class="normal"><a href="#__codelineno-3-20">20</a></span>
-<span class="normal"><a href="#__codelineno-3-21">21</a></span>
-<span class="normal"><a href="#__codelineno-3-22">22</a></span>
-<span class="normal"><a href="#__codelineno-3-23">23</a></span>
-<span class="normal"><a href="#__codelineno-3-24">24</a></span>
-<span class="normal"><a href="#__codelineno-3-25">25</a></span>
-<span class="normal"><a href="#__codelineno-3-26">26</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="gh"># Copyright (c) 1993-2009 Microsoft Corp.</span>
-<a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="gh">#</span>
-<a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="gh"># Este es un archivo HOSTS de ejemplo utilizado por Microsoft TCP/IP para Windows.</span>
-<a id="__codelineno-3-4" name="__codelineno-3-4"></a><span class="gh">#</span>
-<a id="__codelineno-3-5" name="__codelineno-3-5"></a><span class="gh"># Este archivo contiene las asignaciones de direcciones IP a nombres de host. Cada</span>
-<a id="__codelineno-3-6" name="__codelineno-3-6"></a><span class="gh"># debe mantenerse en una línea individual. La dirección IP debe</span>
-<a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="gh"># se colocará en la columna first seguida del host name correspondiente.</span>
-<a id="__codelineno-3-8" name="__codelineno-3-8"></a><span class="gh"># La dirección IP y el host name deben estar separados por al menos un</span>
-<a id="__codelineno-3-9" name="__codelineno-3-9"></a><span class="gh"># espacio.</span>
-<a id="__codelineno-3-10" name="__codelineno-3-10"></a><span class="gh">#</span>
-<a id="__codelineno-3-11" name="__codelineno-3-11"></a><span class="gh"># Además, se pueden insertar comentarios (como as estos) en cada una de las</span>
-<a id="__codelineno-3-12" name="__codelineno-3-12"></a><span class="gh"># líneas o a continuación de la máquina name denotada por un símbolo &#39;#&#39;.</span>
-<a id="__codelineno-3-13" name="__codelineno-3-13"></a><span class="gh">#</span>
-<a id="__codelineno-3-14" name="__codelineno-3-14"></a><span class="gh"># Por ejemplo:</span>
-<a id="__codelineno-3-15" name="__codelineno-3-15"></a><span class="gh">#</span>
-<a id="__codelineno-3-16" name="__codelineno-3-16"></a><span class="gh">#      102.54.94.97 rhino.acme.com # servidor fuente</span>
-<a id="__codelineno-3-17" name="__codelineno-3-17"></a><span class="gh">#       38.25.63.10 x.acme.com # x host cliente</span>
-<a id="__codelineno-3-18" name="__codelineno-3-18"></a>
-<a id="__codelineno-3-19" name="__codelineno-3-19"></a><span class="gh"># localhost name la resolución se gestiona dentro del propio DNS.</span>
-<a id="__codelineno-3-20" name="__codelineno-3-20"></a><span class="gh">#    127.0.0.1 localhost</span>
-<a id="__codelineno-3-21" name="__codelineno-3-21"></a><span class="gh">#    ::1 localhost</span>
-<a id="__codelineno-3-22" name="__codelineno-3-22"></a>
-<a id="__codelineno-3-23" name="__codelineno-3-23"></a>127.0.0.1    flask-impots-withmysql        # curso python - aplicación fiscal con MySQL
-<a id="__codelineno-3-24" name="__codelineno-3-24"></a>127.0.0.1    flask-impots-withpgres        # curso python - aplicación fiscal con PostgreSQL
-<a id="__codelineno-3-25" name="__codelineno-3-25"></a>127.0.0.1    date-time-server            # curso de python - fecha y hora actuales
-<a id="__codelineno-3-26" name="__codelineno-3-26"></a>127.0.0.1           projet-test.test                #¡laragon magic!
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-2-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-2-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-2-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-2-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-2-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-2-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-2-10">10</a></span>
+<span class="normal"><a href="#__codelineno-2-11">11</a></span>
+<span class="normal"><a href="#__codelineno-2-12">12</a></span>
+<span class="normal"><a href="#__codelineno-2-13">13</a></span>
+<span class="normal"><a href="#__codelineno-2-14">14</a></span>
+<span class="normal"><a href="#__codelineno-2-15">15</a></span>
+<span class="normal"><a href="#__codelineno-2-16">16</a></span>
+<span class="normal"><a href="#__codelineno-2-17">17</a></span>
+<span class="normal"><a href="#__codelineno-2-18">18</a></span>
+<span class="normal"><a href="#__codelineno-2-19">19</a></span>
+<span class="normal"><a href="#__codelineno-2-20">20</a></span>
+<span class="normal"><a href="#__codelineno-2-21">21</a></span>
+<span class="normal"><a href="#__codelineno-2-22">22</a></span>
+<span class="normal"><a href="#__codelineno-2-23">23</a></span>
+<span class="normal"><a href="#__codelineno-2-24">24</a></span>
+<span class="normal"><a href="#__codelineno-2-25">25</a></span>
+<span class="normal"><a href="#__codelineno-2-26">26</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="gh"># Copyright (c) 1993-2009 Microsoft Corp.</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="gh">#</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="gh"># This is a sample HOSTS file used by Microsoft TCP/IP for Windows.</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="gh">#</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="gh"># This file contains the mappings of IP addresses to host names. Each</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="gh"># entry should be kept on an individual line. The IP address should</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="gh"># be placed in the first column followed by the corresponding host name.</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="gh"># The IP address and the host name should be separated by at least one</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="gh"># space.</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="gh">#</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="gh"># Additionally, comments (such as these) may be inserted on individual</span>
+<a id="__codelineno-2-12" name="__codelineno-2-12"></a><span class="gh"># lines or following the machine name denoted by a &#39;#&#39; symbol.</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="gh">#</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14"></a><span class="gh"># For example:</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15"></a><span class="gh">#</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16"></a><span class="gh">#      102.54.94.97     rhino.acme.com          # source server</span>
+<a id="__codelineno-2-17" name="__codelineno-2-17"></a><span class="gh">#       38.25.63.10     x.acme.com              # x client host</span>
+<a id="__codelineno-2-18" name="__codelineno-2-18"></a>
+<a id="__codelineno-2-19" name="__codelineno-2-19"></a><span class="gh"># localhost name resolution is handled within DNS itself.</span>
+<a id="__codelineno-2-20" name="__codelineno-2-20"></a><span class="gh">#    127.0.0.1       localhost</span>
+<a id="__codelineno-2-21" name="__codelineno-2-21"></a><span class="gh">#    ::1             localhost</span>
+<a id="__codelineno-2-22" name="__codelineno-2-22"></a>
+<a id="__codelineno-2-23" name="__codelineno-2-23"></a>127.0.0.1    flask-impots-withmysql        # cours python - appli impôts avec MySQL
+<a id="__codelineno-2-24" name="__codelineno-2-24"></a>127.0.0.1    flask-impots-withpgres        # cours python - appli impôts avec PostgreSQL
+<a id="__codelineno-2-25" name="__codelineno-2-25"></a>127.0.0.1    date-time-server            # cours python - heure et date du moment
+<a id="__codelineno-2-26" name="__codelineno-2-26"></a>127.0.0.1           projet-test.test                <span class="ni">#laragon</span> magic!
 </code></pre></div></td></tr></table></div>
 <p>Añadimos la línea 25, para asignar la dirección IP <strong>[127.0.0.1]</strong> al servidor virtual <strong>[date-time-server]</strong>.</p>
 <p>Comprobemos todo esto. Iniciamos el servidor Apache:</p>
@@ -2133,7 +2114,7 @@
 <p>A continuación, solicitamos URL <strong>[https://date-time-server]</strong> con un navegador:</p>
 <p><img src="images/1000000000000378000000FB0FCC6365.png" width="387" height="109" style="width:10.239cm;height:2.895cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000378000000FB0FCC6365.png" /></p>
 <ul>
-  <li>en <b>[1]</b>, la página solicitada;
+  <li>en <b>[1]</b>, la página solicitada URL;
   </li>
   <li>en <b>[3]</b>, la respuesta del servidor;
   </li>
@@ -2146,13 +2127,13 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    WSGIScriptAlias <span style="background-color:#fff2cc">/show-date-time</span> <span style="color:#a31515">&quot;${ROOT}/date_time_server.py&quot;</span></span></span>
 </code></pre></div>
 
-<p>El servidor Apache no aplica el cambio de forma inmediata. Es necesario recargarlo:</p>
+<p>El servidor Apache no tiene en cuenta el cambio de forma inmediata. Hay que recargarlo:</p>
 <p><img src="images/1000000000000476000000FF7F089CCB.png" width="498" height="111" style="width:13.169cm;height:2.94cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000476000000FF7F089CCB.png" /></p>
 <p>A continuación, solicitamos el URL <strong>[https://date-time-server/show-date-time]</strong>. La respuesta del servidor es entonces la siguiente:</p>
 <p><img src="images/10000000000003E3000000E4A993A263.png" width="434" height="100" style="width:11.492cm;height:2.633cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003E3000000E4A993A263.png" /></p>
 <p><span id="toc48549350" name="toc48549350" class="odt-bookmark-anchor"></span></p>
 <h2 id="375-portabilidad-de-la-aplicacion-de-calculo-de-impuestos-a-apache-windows">37.5. <span style="color: #4f81bd">Portabilidad de la aplicación de cálculo de impuestos a Apache / Windows</span></h2>
-<p>La carpeta <strong>[apache] [2]</strong> se obtiene inicialmente copiando la carpeta <strong>[main]</strong>. Es importante que estén en el mismo nivel para que las rutas del script <strong>[syspath.py]</strong> copiado de <strong>[1]</strong> a <strong>[2]</strong> sigan siendo válidas. Para no interferir con la aplicación <strong>[impots / http-servers/ 12]</strong> que está en funcionamiento, colocamos en <strong>[apache]</strong> la configuración que ejecutará el servidor Apache;</p>
+<p>La carpeta <strong>[apache] [2]</strong> se obtiene inicialmente mediante una copia de la carpeta <strong>[main]</strong>. Es importante que estén en el mismo nivel para que las rutas del script <strong>[syspath.py],</strong> copiado de <strong>[1]</strong> a <strong>[2],</strong> sigan siendo válidas. Para no interferir con la aplicación <strong>[impots / http-servers/ 12]</strong> que está en funcionamiento, colocamos en <strong>[apache]</strong> la configuración que ejecutará el servidor Apache;</p>
 <p><img src="images/100000000000015B0000027383EFF121.png" width="152" height="274" style="width:4.009cm;height:7.244cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015B0000027383EFF121.png" /></p>
 <ul>
   <li>el archivo <b>[config] </b>de <b>[2] </b>es el mismo que <b>[config] </b>de <b>[1]</b>;
@@ -2165,37 +2146,37 @@
 
 <p>El script principal <strong>[main]</strong> recibía un parámetro <strong>[mysql / pgres]</strong> que le indicaba qué SGBD debía utilizar. El script <strong>[main_withmysql]</strong> utiliza el SGBD MySQL:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># se espera un parámetro mysql o pgres</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se espera un parámetro mysql o pgres</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> os</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación con MySQL</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación con MySQL</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> config</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#000000">config = config.configure({</span><span style="background-color:#fff2cc;color:#a31515">&#x27;sgbd&#x27;</span><span style="background-color:#fff2cc;color:#000000">: </span><span style="background-color:#fff2cc;color:#a31515">&quot;mysql&quot;</span><span style="background-color:#fff2cc;color:#000000">})</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># dependencias</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dependencias</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> SendAdminMail </span><span style="color:#0000ff">import</span><span style="color:#000000"> SendAdminMail</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> Logger </span><span style="color:#0000ff">import</span><span style="color:#000000"> Logger</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> ImpôtsError </span><span style="color:#0000ff">import</span><span style="color:#000000"> ImpôtsError</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
 </code></pre></div>
 
-<p>En la línea 7, se vincula el archivo SGBD al archivo MySQL.</p>
+<p>En la línea 7, se establece el SGBD en MySQL.</p>
 <ul>
   <li>El archivo <b>[main_withpgres] </b>de <b>[2] </b>es el archivo <b>[main] </b>de <b>[1] </b>con las siguientes modificaciones: utiliza el SGBD PostgreSQL:
   </li>
 </ul>
 
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># se espera un parámetro mysql o pgres</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se espera un parámetro mysql o pgres</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> os</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación con MySQL</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación con MySQL</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> config</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#000000">config = config.configure({</span><span style="background-color:#fff2cc;color:#a31515">&#x27;sgbd&#x27;</span><span style="background-color:#fff2cc;color:#000000">: </span><span style="background-color:#fff2cc;color:#a31515">&quot;pgres&quot;</span><span style="background-color:#fff2cc;color:#000000">})</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># dependencias</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dependencias</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> SendAdminMail </span><span style="color:#0000ff">import</span><span style="color:#000000"> SendAdminMail</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> Logger </span><span style="color:#0000ff">import</span><span style="color:#000000"> Logger</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> ImpôtsError </span><span style="color:#0000ff">import</span><span style="color:#000000"> ImpôtsError</span></span></span>
@@ -2204,25 +2185,25 @@
 
 <p>En la línea 7, se establece SGBD en PostgreSQL.</p>
 <p>Una vez hecho esto, se crea el script <strong>[main_withmysql.wsgi]</strong> (el sufijo utilizado no tiene importancia) de la siguiente manera:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-4-1"> 1</a></span>
-<span class="normal"><a href="#__codelineno-4-2"> 2</a></span>
-<span class="normal"><a href="#__codelineno-4-3"> 3</a></span>
-<span class="normal"><a href="#__codelineno-4-4"> 4</a></span>
-<span class="normal"><a href="#__codelineno-4-5"> 5</a></span>
-<span class="normal"><a href="#__codelineno-4-6"> 6</a></span>
-<span class="normal"><a href="#__codelineno-4-7"> 7</a></span>
-<span class="normal"><a href="#__codelineno-4-8"> 8</a></span>
-<span class="normal"><a href="#__codelineno-4-9"> 9</a></span>
-<span class="normal"><a href="#__codelineno-4-10">10</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1"></a><span class="c1"># para este archivo</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3"></a><span class="n">script_dir</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">dirname</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">abspath</span><span class="p">(</span><span class="vm">__file__</span><span class="p">))</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4"></a>
-<a id="__codelineno-4-5" name="__codelineno-4-5"></a><span class="c1"># lo añadimos al syspath para que sea posible la siguiente importación</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6"></a><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7"></a><span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">script_dir</span><span class="p">)</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8"></a>
-<a id="__codelineno-4-9" name="__codelineno-4-9"></a><span class="c1"># importamos la aplicación Flask [app] y le damos el nombre [application]</span>
-<a id="__codelineno-4-10" name="__codelineno-4-10"></a><span class="kn">from</span><span class="w"> </span><span class="nn">main_withmysql</span><span class="w"> </span><span class="kn">import</span> <span class="n">app</span> <span class="k">as</span> <span class="n">application</span>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-3-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-3-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-3-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-3-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-3-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-3-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-3-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-3-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-3-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-3-10">10</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1"></a><span class="c1"># carpeta de este archivo</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2"></a><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3"></a><span class="n">script_dir</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">dirname</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">abspath</span><span class="p">(</span><span class="vm">__file__</span><span class="p">))</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4"></a>
+<a id="__codelineno-3-5" name="__codelineno-3-5"></a><span class="c1"># se añade al syspath para que sea posible la importación siguiente</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6"></a><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7"></a><span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">script_dir</span><span class="p">)</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8"></a>
+<a id="__codelineno-3-9" name="__codelineno-3-9"></a><span class="c1"># importamos la aplicación Flask [app] dándole el nombre [application]</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10"></a><span class="kn">from</span><span class="w"> </span><span class="nn">main_withmysql</span><span class="w"> </span><span class="kn">import</span> <span class="n">app</span> <span class="k">as</span> <span class="n">application</span>
 </code></pre></div></td></tr></table></div>
 <p>El script <strong>[main_withmysql.wsgi]</strong> será el destino ejecutado por el servidor Apache en modo WSGI:</p>
 <ul>
@@ -2246,44 +2227,44 @@
 
 <p>Se hace lo mismo con el script <strong>[main_withpgres.wsgi]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># para este archivo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># carpeta de este archivo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import os</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">script_dir = os.path.dirname(os.path.abspath(__file__))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lo añadimos al syspath para que sea posible la siguiente importación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se añade a la ruta de sistema para que la importación siguiente sea posible</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import sys</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">sys.path.insert(0, script_dir)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># importamos la aplicación Flask [app] y le damos el nombre [application]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># importamos la aplicación Flask [app] dándole el nombre [application]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">from <span style="background-color:#fff2cc">main_withpgres</span> import app as application</span></span>
 </code></pre></div>
 
-<p>Ahora ya tenemos los objetivos ejecutables para el servidor Apache. A continuación, debemos crear dos servidores virtuales, uno para cada objetivo.</p>
+<p>Ya tenemos los objetivos ejecutables para el servidor Apache. Ahora tenemos que crear dos servidores virtuales, uno para cada objetivo.</p>
 <p>En <strong>[&lt;laragon&gt;\etc\apache2\sites-enabled]</strong>, creamos el archivo <strong>[flask-impots-withmysql.conf]</strong> (el nombre que le demos no importa):</p>
 <p><img src="images/10000000000002D50000013F509BBA03.png" width="316" height="139" style="width:8.37cm;height:3.683cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D50000013F509BBA03.png" /></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
-<span class="odt-code-line"><span class="odt-code-line-content"># carpeta de scripts .wsgi</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dossier du script .wsgi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#000000">define ROOT</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/impots/http-servers/12/apache&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># nombre del sitio web configurado por este archivo</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># aquí se llamará flask-impots-withmysql</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el URL será del tipo http(s)://flask-impots-withmysql/path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># nom du site web configuré par ce fichier</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ici il s&#x27;appellera flask-impots-withmysql</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># les URL seront du type http(s)://flask-impots-withmysql/ruta</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">define SITE </span><span style="color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#a31515">flask-impots-withmysql</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># poner dirección IP 127.0.0.1 para sitio SITE en c:/windows/system32/drivers/etc/hosts</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ponga aquí las rutas de las librerías Python a utilizar - sepárelas con comas</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># aquí las bibliotecas para un entorno virtual Python</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mettre l&#x27;adresse IP 127.0.0.1 pour site SITE dans c:/windows/system32/drivers/etc/hosts</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mettre ici les chemins des bibliothèques Python à utiliser - les séparer par des virgules</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ici les bibliothèques d&#x27;un environnement virtuel Python</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#000000">WSGIPythonPath</span><span style="color:#000000">  </span><span style="color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/venv/lib/site-packages&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># Python Home - sólo necesario si hay varias versiones de Python instaladas</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># WSGIPythonHome &quot;C:/Archivos de programa/Python38&quot;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL HTTP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># Python Home - nécessaire uniquement s&#x27;il y a plusieurs versions de Python installées</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc"># WSGIPythonHome &quot;C:/Program Files/Python38&quot;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL HTTP</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:80&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / el URL tendrá la forma /{prefixe_url}/acción/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias /impots el URL tomará la forma /impots/{prefixe_url}/action/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># donde [prefixe_url] está definido en parameters.py</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># avec l&#x27;alias / les URL auront la forme /{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># avec l&#x27;alias /impots les URL auront la forme /impots/{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># où <span style="font-weight:bold">[prefixe_url]</span> est défini dans parameters.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="background-color:#fff2cc;color:#000000">WSGIScriptAlias / </span><span style="background-color:#fff2cc;color:#a31515">&quot;${ROOT}/main_withmysql.wsgi&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    DocumentRoot </span><span style="color:#a31515">&quot;${ROOT}&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ServerName ${SITE}</span></span>
@@ -2293,12 +2274,12 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        Require all granted</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &lt;/Directory&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL asegurado con HTTPS</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL sécurisées avec HTTPS</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:443&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / el URL tendrá la forma /{prefixe_url}/acción/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias /impots el URL tomará la forma /impots/{prefixe_url}/action/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># donde [prefixe_url] está definido en parameters.py</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># avec l&#x27;alias / les URL auront la forme /{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># avec l&#x27;alias /impots les URL auront la forme /impots/{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># où <span style="font-weight:bold">[prefixe_url]</span> est défini dans parameters.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="background-color:#fff2cc;color:#000000">WSGIScriptAlias / </span><span style="background-color:#fff2cc;color:#a31515">&quot;${ROOT}/main_withmysql.wsgi&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    DocumentRoot </span><span style="color:#a31515">&quot;${ROOT}&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ServerName ${SITE}</span></span>
@@ -2307,11 +2288,11 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        AllowOverride All</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        Require all granted</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &lt;/Directory&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLEngine on</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLCertificateFile      C:/MyPrograms/laragon/etc/ssl/laragon.crt</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLCertificateKeyFile   C:/myprograms/laragon/etc/ssl/laragon.key</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
 </code></pre></div>
 
@@ -2330,28 +2311,28 @@
 
 <p>De la misma manera, creamos un archivo <strong>[flask-impots-withpgres.conf]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
-<span class="odt-code-line"><span class="odt-code-line-content"># carpeta de scripts .wsgi</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># dossier du script .wsgi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">define ROOT </span><span style="color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/impots/http-servers/12/apache&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># nombre del sitio web configurado por este archivo</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># aquí se llamará flask-impots-withmysql</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el URL será del tipo http(s)://flask-impots-withmysql/path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># nom du site web configuré par ce fichier</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ici il s&#x27;appellera flask-impots-withmysql</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># les URL seront du type http(s)://flask-impots-withmysql/ruta</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">define SITE </span><span style="color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#a31515">flask-impots-withpgres</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># poner dirección IP 127.0.0.1 para sitio SITE en c:/windows/system32/drivers/etc/hosts</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ponga aquí las rutas de las librerías Python a utilizar - sepárelas con comas</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># aquí las bibliotecas para un entorno virtual Python</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mettre l&#x27;adresse IP 127.0.0.1 pour site SITE dans c:/windows/system32/drivers/etc/hosts</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mettre ici les chemins des bibliothèques Python à utiliser - les séparer par des virgules</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ici les bibliothèques d&#x27;un environnement virtuel Python</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">WSGIPythonPath  </span><span style="color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/venv/lib/site-packages&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># Python Home - sólo necesario si hay varias versiones de Python instaladas</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># WSGIPythonHome &quot;C:/Archivos de programa/Python38&quot;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL HTTP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># Python Home - nécessaire uniquement s&#x27;il y a plusieurs versions de Python installées</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># WSGIPythonHome &quot;C:/Program Files/Python38&quot;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL HTTP</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:80&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / el URL tendrá la forma /{prefixe_url}/acción/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias /impots el URL tomará la forma /impots/{prefixe_url}/action/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># donde [prefixe_url] está definido en parameters.py</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># avec l&#x27;alias / les URL auront la forme /{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># avec l&#x27;alias /impots les URL auront la forme /impots/{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># où <span style="font-weight:bold">[prefixe_url]</span> est défini dans parameters.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    WSGIScriptAlias / </span><span style="color:#a31515">&quot;${ROOT}/</span><span style="background-color:#fff2cc;color:#a31515">main_withpgres.wsgi</span><span style="color:#a31515">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    DocumentRoot </span><span style="color:#a31515">&quot;${ROOT}&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ServerName ${SITE}</span></span>
@@ -2361,12 +2342,12 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        Require all granted</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &lt;/Directory&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL asegurado con HTTPS</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL sécurisées avec HTTPS</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:443&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / el URL tendrá la forma /{prefixe_url}/acción/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias /impots el URL tomará la forma /impots/{prefixe_url}/action/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># donde [prefixe_url] está definido en parameters.py</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># avec l&#x27;alias / les URL auront la forme /{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># avec l&#x27;alias /impots les URL auront la forme /impots/{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># où <span style="font-weight:bold">[prefixe_url]</span> est défini dans parameters.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    WSGIScriptAlias / </span><span style="color:#a31515">&quot;${ROOT}/</span><span style="background-color:#fff2cc;color:#a31515">main_withpgres.wsgi</span><span style="color:#a31515">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    DocumentRoot </span><span style="color:#a31515">&quot;${ROOT}&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ServerName ${SITE}</span></span>
@@ -2375,43 +2356,43 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        AllowOverride All</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        Require all granted</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    &lt;/Directory&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLEngine on</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLCertificateFile      C:/MyPrograms/laragon/etc/ssl/laragon.crt</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    SSLCertificateKeyFile   C:/myprograms/laragon/etc/ssl/laragon.key</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
 </code></pre></div>
 
-<p>Guardamos todos estos archivos, iniciamos el servidor Apache y los archivos SGBD, MySQL y PostgreSQL. La aplicación está configurada con el prefijo de URL, <strong>[/do]</strong> y <strong>[with_csrftoken=False]</strong> (sin token CSRF) en <strong>[configs/parameters.py]</strong>. Solicitamos URL y <strong>[https://flask-impots-withmysql/do]</strong>. La respuesta del servidor es la siguiente:</p>
+<p>Guardamos todos estos archivos, iniciamos el servidor Apache y los archivos SGBD, MySQL y PostgreSQL. La aplicación está configurada con el prefijo de URL, <strong>[/do]</strong> y <strong>[with_csrftoken=False]</strong> (sin token CSRF) en <strong>[configs/parameters.py]</strong>. Solicitamos el URL <strong>[https://flask-impots-withmysql/do]</strong>. La respuesta del servidor es la siguiente:</p>
 <p><img src="images/100000000000057D00000361B0EE302C.png" width="613" height="378" style="width:16.23cm;height:9.992cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000057D00000361B0EE302C.png" /></p>
 <p>Ahora solicitamos el URL <strong>[https://flask-impots-pgres/do]</strong>. La respuesta es la siguiente:</p>
 <p><img src="images/10000000000005590000033B0EA43231.png" width="597" height="361" style="width:15.79cm;height:9.539cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005590000033B0EA43231.png" /></p>
-<p>Las dos aplicaciones funcionan con normalidad.</p>
+<p>Ambas aplicaciones funcionan con normalidad.</p>
 <p>Ahora cambiemos el parámetro <strong>[WSGIScriptAlias]</strong> por <strong>[flask-impots-withmysql.conf]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># carpeta de scripts .wsgi</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># carpeta del script .wsgi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">define ROOT </span><span style="color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/impots/http-servers/12/apache&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL HTTP</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL HTTP</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:80&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / el URL tendrá la forma /{prefixe_url}/acción/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias /impots el URL tomará la forma /impots/{prefixe_url}/action/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># donde [prefixe_url] está definido en parameters.py</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / los URL tendrán la forma /{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias /impots, los URL tendrán el formato /impots/{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># donde [prefixe_url] se define en parameters.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    WSGIScriptAlias </span><span style="background-color:#fff2cc;color:#000000">/impots</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;${ROOT}/main_withmysql.wsgi&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    …</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># URL asegurado con HTTPS</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># URL protegidas con HTTPS</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;VirtualHost *:443&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / el URL tendrá la forma /{prefixe_url}/acción/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias /impots el URL tomará la forma /impots/{prefixe_url}/action/...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># donde [prefixe_url] está definido en parameters.py</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias / los URL tendrán la forma /{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># con el alias /impuestos, los URL tendrán el formato /impuestos/{prefixe_url}/action/...</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># donde [prefixe_url] se define en parameters.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    WSGIScriptAlias </span><span style="background-color:#fff2cc;color:#000000">/impots</span><span style="color:#000000"> </span><span style="color:#a31515">&quot;${ROOT}/main_withmysql.wsgi&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    …</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/VirtualHost&gt;</span></span>
 </code></pre></div>
 
@@ -2423,11 +2404,11 @@
 <p>Detendremos y reiniciaremos el servidor Apache y, a continuación, solicitaremos el URL <strong>[https://flask-impots-withmysql/impots/do]</strong>. La respuesta del servidor es la siguiente:</p>
 <p><img src="images/10000000000004710000011268577D28.png" width="497" height="120" style="width:13.152cm;height:3.17cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004710000011268577D28.png" /></p>
 <p>Se ha producido un fallo. El URL <strong>[1]</strong> nos indica la causa. Debería haber sido <strong>[https://flask-impots-withmysql/impots/do/afficher-vue-authentification]</strong>. Falta el alias WSGI. Se trata de un error de nuestra aplicación. Esta sabe gestionar un prefijo de URL (/do está presente). Se podría pensar que al añadir el prefijo <strong>[/impots/do]</strong> a nuestra aplicación se resolvería el problema anterior. Pero no. Entonces surgen otros tipos de problemas. El alias WSGI no se comporta como un prefijo de URL.</p>
-<p>Intentemos entender qué ha pasado. Hemos solicitado el URL <strong>[https://flask-impots-withmysql/impots/do]</strong>. Esperábamos que apareciera la pantalla de autenticación. En <strong>[1]</strong>, arriba vemos que la aplicación solicitó su visualización, pero no con el URL correcto. Examinemos el recorrido de la solicitud <strong>[https://flask-impots-withmysql/impots/do]</strong>.</p>
+<p>Intentemos entender qué ha pasado. Hemos solicitado el URL <strong>[https://flask-impots-withmysql/impots/do]</strong>. Esperábamos que se mostrara la pantalla de autenticación. En <strong>[1]</strong>, arriba vemos que la aplicación solicitó su visualización, pero no con el URL correcto. Examinemos el recorrido de la solicitud <strong>[https://flask-impots-withmysql/impots/do]</strong>.</p>
 <p>En primer lugar, se ejecutó la siguiente ruta (configs/routes.py):</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># rutas de aplicación Flask</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># raíz de la aplicación</span></span>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># las rutas de la aplicación Flask</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># raíz de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    app.add_url_rule(</span><span style="background-color:#fff2cc;color:#0000ff">f</span><span style="background-color:#fff2cc;color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#000000">{prefix_url}</span><span style="background-color:#fff2cc;color:#a31515">/</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                     view_func=routes.index)</span></span>
 </code></pre></div>
@@ -2435,42 +2416,42 @@
 <p>La ruta de la línea 3 es, en nuestro ejemplo, <strong>[https://flask-impots-withmysql/impots/do]</strong>. Se observa que la ruta ha sido eliminada de la parte <strong>[https://flask-impots-withmysql/impots]</strong> para convertirse simplemente en <strong>[/do]</strong>. En cuanto a la parte <strong>[https://flask-impots-withmysql]</strong>, es normal, ya que el nombre del servidor no se incluye en la ruta. Pero vemos que tampoco incluye el alias WSGI <strong>[/impots]</strong>. Este es un punto importante. Incluso con un alias WSGI, nuestras rutas iniciales siguen siendo válidas.</p>
 <p>Ahora veamos qué hace la función <strong>[index]</strong> de la línea 4 (configs/routes_without_csrftoken):</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># raíz de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># raíz de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> index() -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># redirección a /init-session/html</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># redirección a /init-session/html</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> redirect(url_for(</span><span style="color:#a31515">&quot;init_session&quot;</span><span style="color:#000000">, type_response=</span><span style="color:#a31515">&quot;html&quot;</span><span style="color:#000000">), status.HTTP_302_FOUND)</span></span></span>
 </code></pre></div>
 
-<p>En la línea 4, se nos redirige a la URL de la función <strong>[init_session]</strong>. En <strong>[configs/routes.py]</strong>, esta función se ha asociado a la ruta <strong>[/do/init-session/html]</strong>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># init-session</span></span>
+<p>En la línea 4, se nos redirige a URL desde la función <strong>[init_session]</strong>. En <strong>[configs/routes.py]</strong>, esta función se ha asociado a la ruta <strong>[/do/init-session/html]</strong>:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># init-session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    app.add_url_rule(</span><span style="color:#0000ff">f</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#000000">{prefix_url}</span><span style="background-color:#fff2cc;color:#a31515">/init-session/&lt;string:type_response&gt;</span><span style="background-color:#fff2cc;color:#000000">{csrftoken_param}</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                     view_func=routes.init_session)</span></span>
 </code></pre></div>
 
-<p>En la línea 2, en nuestra prueba <strong>[csrftoken_param]</strong>, la cadena está vacía. La aplicación no gestiona aquí el token CSRF.</p>
+<p>En la línea 2, en nuestra prueba <strong>[csrftoken_param],</strong> la cadena está vacía. La aplicación no gestiona aquí el token CSRF.</p>
 <p>La función <strong>[init_session]</strong> se define de la siguiente manera (configs/routes_without_csrftoken):</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># init-session</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># init-session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> init_session(type_response: str) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
 </code></pre></div>
 
 <p>En la línea 4, se inicia la cadena de procesamiento de la acción <strong>[init-session]</strong>. Esta cadena termina de la siguiente manera en <strong>[responses/HtmlResponse]</strong>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-bash">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ahora necesitamos generar la redirección URL, sin olvidar el token CSRF si se solicita</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ahora hay que generar el URL de redireccionamiento sin olvidar el token CSRF si se solicita</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            csrf_token = </span><span style="color:#0000ff">f</span><span style="color:#a31515">&quot;/</span><span style="color:#000000">{generate_csrf()}</span><span style="color:#a31515">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            csrf_token = </span><span style="color:#a31515">&quot;&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># redirigir respuesta</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># respuesta de redireccionamiento</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> redirect(</span><span style="background-color:#fff2cc;color:#0000ff">f</span><span style="background-color:#fff2cc;color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#000000">{config</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">[</span><span style="font-weight:bold;background-color:#fff2cc;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">][</span><span style="font-weight:bold;background-color:#fff2cc;color:#a31515">&#x27;prefix_url&#x27;</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">]</span><span style="background-color:#fff2cc;color:#000000">}{ads</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">[</span><span style="font-weight:bold;background-color:#fff2cc;color:#a31515">&#x27;to&#x27;</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">]</span><span style="background-color:#fff2cc;color:#000000">}{csrf_token}</span><span style="background-color:#fff2cc;color:#a31515">&quot;</span><span style="background-color:#fff2cc;color:#000000">)</span><span style="color:#000000">, status.HTTP_302_FOUND</span></span></span>
 </code></pre></div>
 
-<p>La acción <strong>[init-session]</strong> es una acción ADS (Acción «Do Something») que termina con una redirección a una vista, línea 9. Ahí es donde reside el problema. La función <strong>[redirect]</strong> de la línea 9 no añade automáticamente el alias WSGI a la redirección URL. Esto es lo que nos muestra la captura de pantalla anterior. Falta el alias /impuestos en el objeto de redireccionamiento URL.</p>
+<p>La acción <strong>[init-session]</strong> es una acción ADS (Acción «Do Something») que termina con una redirección a una vista, línea 9. Ahí es donde reside el problema. La función <strong>[redirect]</strong> de la línea 9 no añade automáticamente el alias WSGI al URL de redireccionamiento. Esto es lo que nos muestra la captura de pantalla anterior. Falta el alias /impuestos en el objeto de redireccionamiento URL.</p>
 <p>El siguiente version resuelve el problema del alias WSGI.</p>
 
 

@@ -1233,14 +1233,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1389,7 +1389,7 @@
   </li>
 </ul>
 
-<p>Antes de la llegada del jSON, la respuesta de los servicios web solía ser XML (eXtended Markup Language). Por otra parte, el protocolo de estos servicios web solía ser SOAP (Simple Object Process Protocol). SOAP es un protocolo basado en el protocolo HTTP de la web. Actualmente (2020), los servicios web son más bien del tipo REST (Representational State Transfer). Los servicios web que hemos estudiado no son de ninguno de estos tipos, pero se acercan definitivamente más a REST que a SOAP. No obstante, prefiero decir que son de tipo «libre» o «desconocido», ya que no respetan todas las reglas del REST.</p>
+<p>Antes de la llegada de jSON, la respuesta de los servicios web solía ser XML (eXtended Markup Language). Por otra parte, el protocolo de estos servicios web solía ser SOAP (Simple Object Process Protocol). SOAP es un protocolo que se basa en el protocolo HTTP de la web. Actualmente (2020), los servicios web son más bien del tipo REST (Representational State Transfer). Los servicios web que hemos estudiado no son de ninguno de estos tipos, pero se acercan definitivamente más a REST que a SOAP. No obstante, prefiero decir que son de tipo «libre» o «desconocido», ya que no respetan todas las reglas del REST.</p>
 <p>Vamos a mostrar lo fácil que es transformar nuestras arquitecturas cliente/servidor jSON en arquitecturas cliente/servidor XML. Basta con utilizar el módulo <strong>[xmltodict]</strong>.</p>
 <p>Empezamos instalándolo en un terminal de Python:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
@@ -1405,32 +1405,32 @@
 <p>El script <strong>[xml_01]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span>collections<span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">OrderedDict</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="background-color:#bdd6ee">xmltodict</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># xmltodict.parse para ir de XML al diccionario. El diccionario debe tener una raíz</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el diccionario producido es de tipo OrderedDict</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># xmltodict.parse para pasar de XML al diccionario. El diccionario debe tener una raíz</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el diccionario resultante es de tipo OrderedDict</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># xmltodict.unparse para pasar del diccionario a XML</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="background-color:#bdd6ee;color:#000000">ordereddict2dict</span><span style="color:#000000">(</span><span style="color:#808080">ordered_dictionary</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">dict</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008000">…</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="background-color:#bdd6ee;color:#000000">transform</span><span style="color:#000000">(</span><span style="color:#808080">message</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">dictionary</span><span style="color:#000000">: </span><span style="color:#2b91af">dict</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># registros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;\n{message}-------&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;dictionnaire={dictionary}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># dict -&gt; xml</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># diccionario -&gt; xml</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    xml1 = </span><span style="background-color:#bdd6ee">xmltodict</span><span style="background-color:#bdd6ee;color:#000000">.unparse</span><span style="color:#000000">(</span><span style="color:#808080">dictionary</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;xml={xml1}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># xml -&gt; OrderedDict</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    ordereddict_dictionary1 = </span><span style="background-color:#bdd6ee">xmltodict</span><span style="background-color:#bdd6ee;color:#000000">.parse</span><span style="color:#000000">(xml1)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;ordereddict_dictionary1={ordereddict_dictionary1}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># OrderedDict -&gt; dict</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># OrderedDict -&gt; diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;dict_dictionary1={</span><span style="background-color:#bdd6ee;color:#a31515">ordereddict2dict</span><span style="color:#a31515">(ordereddict_dictionary1)}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># prueba 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#bdd6ee;color:#000000">transform</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;test 1&quot;</span><span style="color:#000000">, {</span><span style="color:#a31515">&quot;nom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;séléné&quot;</span><span style="color:#000000">})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># prueba 2</span></span>
@@ -1440,12 +1440,12 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                                 </span><span style="color:#a31515">&quot;hobbies&quot;</span><span style="color:#000000">: </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;chant&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;footing&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">}})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># prueba 4</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#bdd6ee;color:#000000">transform</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;test 4&quot;</span><span style="color:#000000">, {</span><span style="color:#a31515">&#x27;réponse&#x27;</span><span style="color:#000000">: {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&#x27;errors&#x27;: [&#x27;Method GET required with only [marié, enfants, salaire] parameters&#x27;, &#x27;parameter [marié] missing&#x27;,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;parámetro [enfants] missing&#x27;, &#x27;parámetro [salaire] missing&#x27;]}})</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&#x27;erreurs&#x27;: [&#x27;Méthode GET requise avec les seuls paramètres [marié, enfants, salaire]&#x27;, &#x27;paramètre [marié] manquant&#x27;,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#000000">&#x27;paramètre [enfants] manquant&#x27;, &#x27;paramètre [salaire] manquant&#x27;]}})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># prueba 5</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#bdd6ee;color:#000000">transform</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;test 5&quot;</span><span style="color:#000000">, {</span><span style="color:#a31515">&#x27;réponse&#x27;</span><span style="color:#000000">: {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&#x27;resultado&quot;: {&quot;id&quot;: 0, &quot;casado&quot;: &quot;sí&quot;, &quot;hijos&quot;: 2, &quot;salario&quot;: 50000, &quot;impuestos&quot;: 1384, &quot;bonificación&quot;: 384, &quot;bonificación adicional&quot;: 0,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">               <span style="color:#000000">&#x27;reducción&quot;: 347, &quot;tasa&quot;: 0,14}})</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&#x27;result&#x27;: {&#x27;id&#x27;: 0, &#x27;marié&#x27;: &#x27;oui&#x27;, &#x27;enfants&#x27;: 2, &#x27;salaire&#x27;: 50000, &#x27;impôt&#x27;: 1384, &#x27;décôte&#x27;: 384, &#x27;surcôte&#x27;: 0,</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">               <span style="color:#000000">&#x27;réduction&#x27;: 347, &#x27;taux&#x27;: 0.14}}})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># prueba 6</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#bdd6ee;color:#000000">transform</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;test 6&quot;</span><span style="color:#000000">, {</span><span style="color:#a31515">&quot;root&quot;</span><span style="color:#000000">: {</span><span style="color:#a31515">&#x27;liste&#x27;</span><span style="color:#000000">: </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;un&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;deux&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;trois&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">}})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># prueba 7</span></span>
@@ -1459,7 +1459,7 @@
   </li>
   <li>línea 17: se muestra el diccionario recibido;
   </li>
-  <li>líneas 19-20: este diccionario se transforma en una cadena XML y esta se muestra. El método que realiza esta tarea es <b>[xmltodict.unparse]</b>;
+  <li>líneas 19-20: este diccionario se transforma en la cadena XML y esta se muestra. El método que realiza esta tarea es <b>[xmltodict.unparse]</b>;
   </li>
   <li>líneas 21-23: la cadena XML anterior se transforma en un diccionario y este se muestra. El método que realiza esta operación es <b>[xmltodict.parse]</b>. Este método no genera un diccionario de tipo <b>[dict], </b>sino de tipo <b>[OrderedDict] </b>(línea 1);
   </li>
@@ -1467,7 +1467,7 @@
   </li>
 </ul>
 
-<p>Antes de examinar las funciones que faltan, analicemos los resultados para ver qué se busca:</p>
+<p>Antes de analizar las funciones que faltan, revisemos los resultados para ver qué es lo que se busca:</p>
 <p>La prueba 1 (líneas 28-29) produce los siguientes resultados:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content">test 1-------</span></span>
@@ -1479,7 +1479,7 @@
 </code></pre></div>
 
 <ul>
-  <li>línea 2: el diccionario probado. Cabe destacar un punto importante: el método <b>[xml2dict.unparse] </b>exige que el diccionario tenga la forma {‘clave’: valor}, donde <b>[valeur] </b>puede ser a su vez un diccionario, una lista o un tipo simple;
+  <li>línea 2: el diccionario probado. Cabe destacar un punto importante: el método <b>[xml2dict.unparse] </b>requiere que el diccionario tenga la forma {‘clave’: valor}, donde <b>[valeur] </b>puede ser, a su vez, un diccionario, una lista o un tipo simple;
   </li>
   <li>líneas 3-4: la cadena XML procedente del diccionario. Va precedida del encabezado <b>[&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;\n], </b>que normalmente es la primera línea de un archivo XML;
   </li>
@@ -1498,42 +1498,42 @@
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;famille&gt;&lt;père&gt;&lt;prénom&gt;andré&lt;/prénom&gt;&lt;/père&gt;&lt;mère&gt;&lt;prénom&gt;angèle&lt;/prénom&gt;&lt;/mère&gt;&lt;nom&gt;séléné&lt;/nom&gt;&lt;/famille&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">ordereddict_dictionary1=OrderedDict(<span style="font-weight:bold">[(&#x27;famille&#x27;, OrderedDict([(&#x27;père&#x27;, OrderedDict([(&#x27;prénom&#x27;, &#x27;andré&#x27;)]</span>)), (&#x27;mère&#x27;, OrderedDict(<span style="font-weight:bold">[(&#x27;prénom&#x27;, &#x27;angèle&#x27;)]</span>)), (&#x27;nom&#x27;, &#x27;séléné&#x27;)]))])</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dict_dictionary1={&#x27;famille&#x27;: {&#x27;père&#x27;: {&#x27;prénom&#x27;: &#x27;andré&#x27;}, &#x27;mère&#x27;: {&#x27;prénom&#x27;: &#x27;angèle&#x27;}, &#x27;nom&#x27;: &#x27;séléné&#x27;}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">test 3</span>-------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dictionnaire={&#x27;famille&#x27;: {&#x27;nom&#x27;: &#x27;séléné&#x27;, &#x27;père&#x27;: {&#x27;prénom&#x27;: &#x27;andré&#x27;}, &#x27;mère&#x27;: {&#x27;prénom&#x27;: &#x27;angèle&#x27;}, &#x27;hobbies&#x27;: <span style="font-weight:bold">[&#x27;chant&#x27;, &#x27;footing&#x27;]</span>}}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">xml=&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;famille&gt;&lt;nom&gt;séléné&lt;/nom&gt;&lt;père&gt;&lt;prénom&gt;andré&lt;/prénom&gt;&lt;/père&gt;&lt;mère&gt;&lt;prénom&gt;angèle&lt;/prénom&gt;&lt;/mère&gt;&lt;hobbies&gt;chant&lt;/hobbies&gt;&lt;hobbies&gt;footing&lt;/hobbies&gt;&lt;/famille&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">ordereddict_dictionary1=OrderedDict(<span style="font-weight:bold">[(&#x27;famille&#x27;, OrderedDict([(&#x27;nom&#x27;, &#x27;séléné&#x27;), (&#x27;père&#x27;, OrderedDict([(&#x27;prénom&#x27;, &#x27;andré&#x27;)]</span>)), (&#x27;mère&#x27;, OrderedDict(<span style="font-weight:bold">[(&#x27;prénom&#x27;, &#x27;angèle&#x27;)]</span>)), (&#x27;hobbies&#x27;, <span style="font-weight:bold">[&#x27;chant&#x27;, &#x27;footing&#x27;]</span>)]))])</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dict_dictionary1={&#x27;famille&#x27;: {&#x27;nom&#x27;: &#x27;séléné&#x27;, &#x27;père&#x27;: {&#x27;prénom&#x27;: &#x27;andré&#x27;}, &#x27;mère&#x27;: {&#x27;prénom&#x27;: &#x27;angèle&#x27;}, &#x27;hobbies&#x27;: <span style="font-weight:bold">[&#x27;chant&#x27;, &#x27;footing&#x27;]</span>}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">test 4</span>-------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dictionnaire={&#x27;réponse&#x27;: {&#x27;erreurs&#x27;: <span style="font-weight:bold">[&#x27;Méthode GET requise avec les seuls paramètres [marié, enfants, salaire]</span>&#x27;, &#x27;paramètre <span style="font-weight:bold">[marié]</span> manquant&#x27;, &#x27;paramètre <span style="font-weight:bold">[enfants]</span> manquant&#x27;, &#x27;paramètre <span style="font-weight:bold">[salaire]</span> manquant&#x27;]}}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">xml=&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;réponse&gt;&lt;erreurs&gt;Méthode GET requise avec les seuls paramètres <span style="font-weight:bold">[marié, enfants, salaire]</span>&lt;/erreurs&gt;&lt;erreurs&gt;paramètre <span style="font-weight:bold">[marié]</span> manquant&lt;/erreurs&gt;&lt;erreurs&gt;paramètre <span style="font-weight:bold">[enfants]</span> manquant&lt;/erreurs&gt;&lt;erreurs&gt;paramètre <span style="font-weight:bold">[salaire]</span> manquant&lt;/erreurs&gt;&lt;/réponse&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">ordereddict_dictionary1=OrderedDict(<span style="font-weight:bold">[(&#x27;réponse&#x27;, OrderedDict([(&#x27;erreurs&#x27;, [&#x27;Méthode GET requise avec les seuls paramètres [marié, enfants, salaire]</span>&#x27;, &#x27;paramètre <span style="font-weight:bold">[marié]</span> manquant&#x27;, &#x27;paramètre <span style="font-weight:bold">[enfants]</span> manquant&#x27;, &#x27;paramètre <span style="font-weight:bold">[salaire]</span> manquant&#x27;])]))])</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dict_dictionary1={&#x27;réponse&#x27;: {&#x27;erreurs&#x27;: <span style="font-weight:bold">[&#x27;Méthode GET requise avec les seuls paramètres [marié, enfants, salaire]</span>&#x27;, &#x27;paramètre <span style="font-weight:bold">[marié]</span> manquant&#x27;, &#x27;paramètre <span style="font-weight:bold">[enfants]</span> manquant&#x27;, &#x27;paramètre <span style="font-weight:bold">[salaire]</span> manquant&#x27;]}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">test 5</span>-------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dictionnaire={&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;id&#x27;: 0, &#x27;marié&#x27;: &#x27;oui&#x27;, &#x27;enfants&#x27;: 2, &#x27;salaire&#x27;: 50000, &#x27;impôt&#x27;: 1384, &#x27;décôte&#x27;: 384, &#x27;surcôte&#x27;: 0, &#x27;réduction&#x27;: 347, &#x27;taux&#x27;: 0.14}}}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">xml=&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;réponse&gt;&lt;result&gt;&lt;id&gt;0&lt;/id&gt;&lt;marié&gt;oui&lt;/marié&gt;&lt;enfants&gt;2&lt;/enfants&gt;&lt;salaire&gt;50000&lt;/salaire&gt;&lt;impôt&gt;1384&lt;/impôt&gt;&lt;décôte&gt;384&lt;/décôte&gt;&lt;surcôte&gt;0&lt;/surcôte&gt;&lt;réduction&gt;347&lt;/réduction&gt;&lt;taux&gt;0.14&lt;/taux&gt;&lt;/result&gt;&lt;/réponse&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">ordereddict_dictionary1=OrderedDict(<span style="font-weight:bold">[(&#x27;réponse&#x27;, OrderedDict([(&#x27;result&#x27;, OrderedDict([(&#x27;id&#x27;, &#x27;0&#x27;), (&#x27;marié&#x27;, &#x27;oui&#x27;), (&#x27;enfants&#x27;, &#x27;2&#x27;), (&#x27;salaire&#x27;, &#x27;50000&#x27;), (&#x27;impôt&#x27;, &#x27;1384&#x27;), (&#x27;décôte&#x27;, &#x27;384&#x27;), (&#x27;surcôte&#x27;, &#x27;0&#x27;), (&#x27;réduction&#x27;, &#x27;347&#x27;), (&#x27;taux&#x27;, &#x27;0.14&#x27;)]</span>))]))])</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dict_dictionary1={&#x27;réponse&#x27;: {&#x27;result&#x27;: {&#x27;id&#x27;: &#x27;0&#x27;, &#x27;marié&#x27;: &#x27;oui&#x27;, &#x27;enfants&#x27;: &#x27;2&#x27;, &#x27;salaire&#x27;: &#x27;50000&#x27;, &#x27;impôt&#x27;: &#x27;1384&#x27;, &#x27;décôte&#x27;: &#x27;384&#x27;, &#x27;surcôte&#x27;: &#x27;0&#x27;, &#x27;réduction&#x27;: &#x27;347&#x27;, &#x27;taux&#x27;: &#x27;0.14&#x27;}}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">test 6</span>-------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dictionnaire={&#x27;root&#x27;: {&#x27;liste&#x27;: <span style="font-weight:bold">[&#x27;un&#x27;, &#x27;deux&#x27;, &#x27;trois&#x27;]</span>}}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">xml=&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;root&gt;&lt;liste&gt;un&lt;/liste&gt;&lt;liste&gt;deux&lt;/liste&gt;&lt;liste&gt;trois&lt;/liste&gt;&lt;/root&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">ordereddict_dictionary1=OrderedDict(<span style="font-weight:bold">[(&#x27;root&#x27;, OrderedDict([(&#x27;liste&#x27;, [&#x27;un&#x27;, &#x27;deux&#x27;, &#x27;trois&#x27;]</span>)]))])</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dict_dictionary1={&#x27;root&#x27;: {&#x27;liste&#x27;: <span style="font-weight:bold">[&#x27;un&#x27;, &#x27;deux&#x27;, &#x27;trois&#x27;]</span>}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">test 7</span>-------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dictionnaire={&#x27;root&#x27;: {&#x27;liste&#x27;: <span style="font-weight:bold">[{&#x27;un&#x27;: [10, 11]</span>}, {&#x27;deux&#x27;: <span style="font-weight:bold">[20, 21]</span>}, {&#x27;trois&#x27;: <span style="font-weight:bold">[30, 31]</span>}]}}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">xml=&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;root&gt;&lt;liste&gt;&lt;un&gt;10&lt;/un&gt;&lt;un&gt;11&lt;/un&gt;&lt;/liste&gt;&lt;liste&gt;&lt;deux&gt;20&lt;/deux&gt;&lt;deux&gt;21&lt;/deux&gt;&lt;/liste&gt;&lt;liste&gt;&lt;trois&gt;30&lt;/trois&gt;&lt;trois&gt;31&lt;/trois&gt;&lt;/liste&gt;&lt;/root&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">ordereddict_dictionary1=OrderedDict(<span style="font-weight:bold">[(&#x27;root&#x27;, OrderedDict([(&#x27;liste&#x27;, [OrderedDict([(&#x27;un&#x27;, [&#x27;10&#x27;, &#x27;11&#x27;]</span>)]), OrderedDict(<span style="font-weight:bold">[(&#x27;deux&#x27;, [&#x27;20&#x27;, &#x27;21&#x27;]</span>)]), OrderedDict(<span style="font-weight:bold">[(&#x27;trois&#x27;, [&#x27;30&#x27;, &#x27;31&#x27;]</span>)])])]))])</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dict_dictionary1={&#x27;root&#x27;: {&#x27;liste&#x27;: <span style="font-weight:bold">[{&#x27;un&#x27;: [&#x27;10&#x27;, &#x27;11&#x27;]</span>}, {&#x27;deux&#x27;: <span style="font-weight:bold">[&#x27;20&#x27;, &#x27;21&#x27;]</span>}, {&#x27;trois&#x27;: <span style="font-weight:bold">[&#x27;30&#x27;, &#x27;31&#x27;]</span>}]}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -1544,7 +1544,7 @@
       </li>
       <li>línea 26: los valores asociados a las claves del diccionario <b>[ordereddict_dictionary1] </b>son cadenas de caracteres. Se trata de una deficiencia de la biblioteca <b>[xmltodict]</b>. Su método <b>[parse] </b>solo genera cadenas de caracteres. Esto se entiende fácilmente:
         <ul>
-          <li>línea 25: la cadena XML a partir de la cual se genera el diccionario. En esta cadena, no hay ninguna indicación del tipo de datos encapsulados en las etiquetas XML. <b>[xmltodict.parse] </b>hace lo más lógico: deja todo como cadenas de caracteres en el diccionario generado. Existen otras bibliotecas similares a <b>[xmltodict] </b>en las que el tipo de datos encapsulados se indica en las etiquetas. Podríamos encontrar, por ejemplo, la etiqueta <b>[&lt;enfants type=’int’&gt;2&lt;/enfants&gt;]</b>;
+          <li>línea 25: la cadena XML a partir de la cual se genera el diccionario. En esta cadena, no hay ninguna indicación del tipo de datos encapsulados en las etiquetas XML. <b>[xmltodict.parse] </b>hace lo más lógico: lo deja todo como cadenas de caracteres en el diccionario generado. Existen otras bibliotecas similares a <b>[xmltodict] </b>en las que el tipo de datos encapsulados se indica en las etiquetas. Podríamos encontrar, por ejemplo, la etiqueta <b>[&lt;enfants type=’int’&gt;2&lt;/enfants&gt;]</b>;
           </li>
           <li>la consecuencia de esto es que, al utilizar un diccionario generado por el módulo <b>[xmltodict], </b>es necesario conocer el tipo de datos que encapsula para poder pasar del tipo «str» al tipo real de los datos;
           </li>
@@ -1554,44 +1554,44 @@
   </li>
 </ul>
 
-<p>Veamos ahora el método <strong>[ordereddict2dict],</strong> que transforma un tipo <strong>[OrderedDict]</strong> en un tipo <strong>[dict]</strong>:</p>
+<p>Centrémonos ahora en el método <strong>[ordereddict2dict],</strong> que transforma un tipo <strong>[OrderedDict]</strong> en un tipo <strong>[dict]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># xmltodict.parse para ir de XML al diccionario. El diccionario debe tener una raíz</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el diccionario producido es de tipo OrderedDict</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># xmltodict.parse para pasar de XML al diccionario. El diccionario debe tener una raíz</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el diccionario resultante es de tipo OrderedDict</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># xmltodict.unparse para pasar del diccionario a XML</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> check(</span><span style="color:#808080">value</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># si el valor es del tipo OrderedDict, se transforma en</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># si el valor es de tipo OrderedDict, se transforma</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> isinstance(</span><span style="color:#808080">value</span><span style="color:#000000">, </span><span style="color:#2b91af">OrderedDict</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        value2 = ordereddict2dict(</span><span style="color:#808080">value</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># si el valor es de tipo lista, lo transformamos en</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># si el valor es de tipo lista, se transforma</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">elif</span><span style="color:#000000"> isinstance(</span><span style="color:#808080">value</span><span style="color:#000000">, </span><span style="color:#2b91af">list</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        value2 = list2list(</span><span style="color:#808080">value</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># estamos tratando con un tipo simple, no con una colección</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se trata de un tipo simple, no de una colección</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        value2 = </span><span style="color:#808080">value</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># devolver el nuevo valor</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se devuelve el nuevo valor</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> value2</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> list2list(</span><span style="color:#808080">liste</span><span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">list</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># la nueva lista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    newliste = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se utilizan los elementos de la lista de parámetros</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se procesan los elementos de la lista de parámetros</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">for</span><span style="color:#000000"> value </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#808080">liste</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># añadir valor a la nueva lista</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se añade value a la nueva lista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        newliste.append(check(value))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># devolver la nueva lista</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se devuelve la nueva lista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> newliste</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> ordereddict2dict(</span><span style="color:#808080">ordered_dictionary</span><span style="color:#000000">: </span><span style="color:#2b91af">OrderedDict</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">dict</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># OrderedDict -&gt; dictado recursivo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># OrderedDict -&gt; diccionario de forma recursiva</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    newdict = {}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">for</span><span style="color:#000000"> key, value </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#808080">ordered_dictionary</span><span style="color:#000000">.items():</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el valor se almacena en el nuevo diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se almacena el valor en el nuevo diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        newdict</span><span style="font-weight:bold;color:#000000">[key]</span><span style="color:#000000"> = check(value)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># devolvemos el diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se devuelve el diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> newdict</span></span></span>
 </code></pre></div>
 
@@ -1614,7 +1614,7 @@
   </li>
   <li>líneas 9-11: otro caso posible es que <b>[value] </b>sea una lista. En este caso, en la línea 11, se llama a la función <b>[list2list] </b>de las líneas 19-27;
   </li>
-  <li>líneas 12-14: el último caso es que <b>[value] </b>no sea una colección, sino un tipo simple. La función <b>[check]</b>, al igual que las funciones <b>[ordereddict2dict] </b>y <b>[list2list], </b>es recursiva. Sabemos que, en ese caso, siempre hay que prever el caso en el que la recursión se detiene. Las líneas 12-14 corresponden a este caso;
+  <li>líneas 12-14: el último caso es que <b>[value] </b>no es una colección, sino un tipo simple. La función <b>[check]</b>, al igual que las funciones <b>[ordereddict2dict] </b>y <b>[list2list], </b>es recursiva. Sabemos que, en ese caso, siempre hay que prever la situación en la que la recursividad se detiene. Las líneas 12-14 corresponden a este caso;
   </li>
   <li>línea 16: la función <b>[check], </b>llamada de forma recursiva o no, produce un valor <b>[valeur2] </b>que debe sustituir al parámetro <b>[value] </b>de la línea 5;
   </li>

@@ -1303,14 +1303,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1459,7 +1459,7 @@
 <h2 id="51-script-exceptions_01">5.1. <span style="color: #4f81bd"><strong>script</strong> [exceptions_01]</span></h2>
 <p>El primer script ilustra la necesidad de gestionar las excepciones.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
-<span class="normal"><a href="#__codelineno-0-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="gh"># se provoca deliberadamente un error</span>
+<span class="normal"><a href="#__codelineno-0-2">2</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="gh"># on provoque volontairement une erreur</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2"></a>x = 4 / 0
 </code></pre></div></td></tr></table></div>
 <p>Provocamos un error a propósito para ver qué pasa (<em>exceptions-01.py</em>):</p>
@@ -1501,7 +1501,7 @@
 <li>línea 5: si la excepción no ha sido interceptada por la línea 3 y existe otra cláusula <strong>[except]</strong>, entonces se lleva a cabo el mismo proceso. Etc…;</li>
 <li>puede haber tantas cláusulas <strong>[except]</strong> como sean necesarias para gestionar los diferentes tipos de excepción que puedan producirse en el <strong>[try]</strong>;</li>
 <li>si la excepción no ha sido tratada por ninguna de las cláusulas <strong>[except]</strong>, entonces se propagará al código llamante. Si este se encuentra a su vez dentro de una estructura <strong>try</strong> / <strong>except</strong>, la excepción se gestiona de nuevo; de lo contrario, continúa propagándose por la cadena de métodos llamados. En última instancia, llega al intérprete de Python. Este detiene entonces el programa en ejecución y muestra un mensaje de error del tipo mostrado en el ejemplo anterior. La regla es, por tanto, que el programa principal debe interceptar todas las excepciones que puedan remontarse desde los métodos llamados;</li>
-<li>línea 7: la cláusula <strong>[finally]</strong> siempre se ejecuta, haya habido una excepción (continuación del <strong>except</strong>) o no (continuación del <strong>try</strong>). Esto es así incluso si se ha producido una excepción y no ha sido interceptada. En este caso, la cláusula <strong>[finally]</strong> se ejecutará antes de que la excepción se transmita al código llamante;</li>
+<li>línea 7: la cláusula <strong>[finally]</strong> siempre se ejecuta, tanto si ha habido una excepción (continuación del <strong>except</strong>) como si no (continuación del <strong>try</strong>). Esto es así incluso si se ha producido una excepción y no ha sido interceptada. En este caso, la cláusula <strong>[finally]</strong> se ejecutará antes de que la excepción se transmita al código llamante;</li>
 </ul>
 <p>Una excepción lleva consigo información sobre el error que se ha producido. Se puede obtener mediante la siguiente sintaxis:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
@@ -1519,59 +1519,59 @@
 <p><span id="refheadingtoc2520972924280206" name="refheadingtoc2520972924280206" class="odt-bookmark-anchor"></span>
 <span id="toc48548941" name="toc48548941" class="odt-bookmark-anchor"></span></p>
 <h2 id="52-script-exceptions_02">5.2. <span style="color: #4f81bd"><strong>script</strong> [exceptions_02]</span></h2>
-<p>El siguiente script gestiona explícitamente los errores:</p>
+<p>El siguiente script gestiona los errores de forma explícita:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># gestión de excepciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai = 0</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># provocamos un error y lo gestionamos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se provoca un error y se gestiona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">x = 2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    x = 4 / 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ZeroDivisionError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># error es la excepción interceptada</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># el error es la excepción interceptada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># el valor de x no ha cambiado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#a31515">f&quot;x={x}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># aquí vamos de nuevo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se vuelve a empezar</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    x = 4 / 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># interceptamos la excepción más general</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se intercepta la excepción más general</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># error es la excepción interceptada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># se pueden capturar diferentes tipos de excepciones</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># la ejecución se detiene en el 1er [except] capaz de tratar la excepción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se pueden interceptar diferentes tipos de excepciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># la ejecución se detiene en el primer [except] capaz de gestionar la excepción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    x = 4 / 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ValueError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># esta excepción no se aplica en este caso</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># esta excepción no se produce aquí</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># interceptamos la excepción más general</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se intercepta la excepción más general</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : (Exception) {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ZeroDivisionError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># interceptamos un tipo específico</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se intercepta un tipo concreto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : (ZeroDivisionError) {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># empezar de nuevo, cambiando el orden </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># volvemos a empezar cambiando el orden </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    x = 4 / 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ValueError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># esta excepción no se aplica en este caso</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># esta excepción no se produce aquí</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ZeroDivisionError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># interceptamos un tipo específico</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se intercepta un tipo específico</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : (ZeroDivisionError) {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># interceptamos la excepción más general</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se intercepta la excepción más general</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : (Exception) {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># una cláusula except sin argumentos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
@@ -1579,24 +1579,24 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># no nos interesa la naturaleza de la excepción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : il y a eu un problème&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># otro tipo de excepción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># x no puede convertirse en un número entero</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># x no se puede convertir en un número entero</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    x = </span><span style="color:#2b91af">int</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ValueError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># error es la excepción interceptada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># una excepción transporta información en una tupla accesible al programa</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># una excepción transporta información en una tupla accesible para el programa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    x = </span><span style="color:#2b91af">int</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;x&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ValueError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># error es la excepción interceptada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur}, paramètres={erreur.args}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># se pueden lanzar excepciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
@@ -1604,32 +1604,32 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">ValueError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># error es la excepción interceptada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur}, paramètres={erreur.args}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># puede crear sus propias excepciones</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># deben derivar de la clase [BaseException]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se pueden crear excepciones propias</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># deben derivarse de la clase [BaseException]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000">(</span><span style="color:#2b91af">BaseException</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">pass</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lanza la excepción MyError</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se lanza la excepción MyError</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;info1&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;info2&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;info3&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># error es la excepción interceptada</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">#: el error es la excepción interceptada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur}, paramètres={erreur.args}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lanzar la excepción MyError con un mensaje de error</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se lanza la excepción MyError con un mensaje de error</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;mon msg d&#x27;erreur&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># error es la excepción interceptada</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># el error es la excepción interceptada</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : {erreur.args</span><span style="font-weight:bold;color:#a31515">[0]</span><span style="color:#a31515">}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># la cláusula finally se ejecuta siempre</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># si existe o no una excepción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># la cláusula finally siempre se ejecuta</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># haya o no una excepción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">x = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
@@ -1638,9 +1638,9 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># excepción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : exception&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># realizado en todos los casos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecutado en todos los casos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : finally x={x}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">x = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
@@ -1649,28 +1649,28 @@
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># excepción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : exception&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># realizado en todos los casos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecutado en todos los casos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : finally x={x}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># no tenemos que incluir una cláusula [except]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># no es obligatorio incluir una cláusula [except]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">essai += 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># provocamos un error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se produce un error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    x = 4 / 0</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># realizado en todos los casos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecutado en todos los casos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;essai n° {essai} : finally x={x}&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
 <p><strong>Notas</strong>:</p>
 <ul>
 <li>líneas 4-12: se gestiona una división por cero;</li>
-<li>línea 8: se intercepta la excepción concreta que se produce y se muestra;</li>
+<li>línea 8: se intercepta la excepción exacta que se produce y se muestra;</li>
 <li>línea 12: debido a la excepción que se ha producido, <em>x</em> no ha recibido ningún valor en la línea 7 y, por lo tanto, no ha cambiado de valor;</li>
-<li>líneas 14-21: se repite el mismo proceso, pero interceptando una excepción de nivel superior de tipo <em>BaseException</em>. Como la excepción <em>ZeroDivisionError</em> deriva de la clase <em>BaseException</em>, la cláusula <em>except</em> la detendrá;</li>
+<li>líneas 14-21: se repite el mismo proceso, pero interceptando una excepción de nivel superior de tipo <em>BaseException</em>. Dado que la excepción <em>ZeroDivisionError</em> deriva de la clase <em>BaseException</em>, la cláusula <em>except</em> la detendrá;</li>
 <li>líneas 23-36: se incluyen varias cláusulas <em>except</em> para gestionar varios tipos de excepción. Se ejecutará una sola cláusula <em>except</em> o ninguna si la excepción no cumple ninguna cláusula <em>except;</em></li>
 <li>líneas 38-50: se repite lo mismo cambiando el orden de las cláusulas <strong>[except]</strong> para mostrar la función de esta;</li>
-<li>líneas 52-58: la cláusula <em>«except»</em> puede no tener ningún argumento. En ese caso, detiene todas las excepciones;</li>
+<li>líneas 52-58: la cláusula <em>except</em> puede no tener ningún argumento. En ese caso, detiene todas las excepciones;</li>
 <li>líneas 60-67: introducen la excepción <em>ValueError;</em></li>
 <li>líneas 69-75: se recupera la información transportada por la excepción;</li>
 <li>líneas 77-83: introducen la forma de lanzar (raise) una excepción;</li>
@@ -1728,76 +1728,76 @@
 <h2 id="53-script-exceptions_03">5.3. <span style="color: #4f81bd"><strong>script</strong> [exceptions_03]</span></h2>
 <p>Este nuevo script ilustra la propagación de excepciones en la cadena de funciones llamantes:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># una excepción de propiedad</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># una excepción propia</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000">(</span><span style="color:#2b91af">BaseException</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">pass</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># tres funciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f1(</span><span style="color:#808080">x</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># las excepciones no se gestionan: se lanzan automáticamente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># no se gestionan las excepciones: se transmiten automáticamente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> f2(</span><span style="color:#808080">x</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f2(</span><span style="color:#808080">y</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># las excepciones no se gestionan: se lanzan automáticamente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># no se gestionan las excepciones: se transmiten automáticamente</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> f3(</span><span style="color:#808080">y</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f3(</span><span style="color:#808080">z</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> (</span><span style="color:#808080">z</span><span style="color:#000000"> % 2) == 0:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># si z es par, lanza una excepción</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># si z es par, se lanza una excepción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;exception dans f3&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> 2 * </span><span style="color:#808080">z</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ---------- mano</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># suben por la cadena de métodos llamados</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># hasta que un método lo intercepte. En este caso será main</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ---------- main</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># las excepciones se transmiten a lo largo de la cadena de métodos llamados</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># hasta que un método la intercepte. En este caso será main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(f1(4))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;type : {type(erreur)}, arguments : {erreur.args}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># otras tres funciones que mejoran las excepciones que rastrea</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># otras tres funciones que enriquecen las excepciones que remite</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f4(</span><span style="color:#808080">x</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> f5(</span><span style="color:#808080">x</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se enriquece la excepción y se vuelve a lanzar</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># enriquecemos la excepción y luego la relanzamos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;exception dans f4&quot;</span><span style="color:#000000">, erreur)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f5(</span><span style="color:#808080">y</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> f6(</span><span style="color:#808080">y</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se enriquece la excepción y se vuelve a lanzar</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># enriquecemos la excepción y luego la relanzamos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;exception dans f5&quot;</span><span style="color:#000000">, erreur)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> f6(</span><span style="color:#808080">z</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> (</span><span style="color:#808080">z</span><span style="color:#000000"> % 2) == 0:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># lanzar una excepción si z es par</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se lanza una excepción si z es par</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000">(</span><span style="color:#a31515">&quot;exception dans f6&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> 2 * </span><span style="color:#808080">z</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># ---------- mano</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ---------- main</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(f4(4))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyError</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de excepciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de la excepción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;type : {type(erreur)}, arguments : {erreur.args}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># podemos subir por la pila de excepciones</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se puede recorrer la pila de excepciones</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    err = erreur</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># aparece el mensaje de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el mensaje de error</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(err.args</span><span style="font-weight:bold;color:#000000">[0]</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ¿se encapsula una excepción?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ¿Está encapsulada una excepción?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">while</span><span style="color:#000000"> len(err.args) == 2 </span><span style="color:#0000ff">and</span><span style="color:#000000"> isinstance(err.args</span><span style="font-weight:bold;color:#000000">[1]</span><span style="color:#000000">, </span><span style="color:#2b91af">BaseException</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># cambio de excepción</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        err = err.args</span><span style="font-weight:bold;color:#000000">[1]</span></span></span>
@@ -1808,7 +1808,7 @@
 <p><strong>Notas</strong>:</p>
 <ul>
 <li>líneas 25-32, en la llamada <em>main --&gt; f1 --&gt; f2 --&gt; f3</em> (línea 30), la excepción <em>MyError</em> lanzada por <em>f3</em> se propagará hasta <em>main</em>. A continuación, será tratada por la cláusula <em>except</em> de la línea 31;</li>
-<li>líneas 61-75: en la llamada <em>main --&gt; f4 --&gt; f5 --&gt; f6</em> (línea 62), la excepción lanzada <em>MyError</em> por <em>f6</em> se propagará hasta <em>main</em>. A continuación, será tratada por la cláusula <em>except</em> de la línea 63. En esta ocasión, al remontar por la cadena de funciones llamantes, la excepción <em>MyError</em> que remonta está a su vez encapsulada en otra excepción;</li>
+<li>líneas 61-75: en la llamada <em>main --&gt; f4 --&gt; f5 --&gt; f6</em> (línea 62), la excepción lanzada <em>MyError</em> por <em>f6</em> se remontará hasta <em>main</em>. A continuación, será tratada por la cláusula <em>except</em> de la línea 63. En esta ocasión, al remontar por la cadena de funciones llamantes, la excepción <em>MyError</em> que se remonta está a su vez encapsulada en otra excepción;</li>
 <li>líneas 66-75: muestran cómo remontar la pila de excepciones;</li>
 <li>línea 71: la función <strong>[isinstance(instance, Classe)]</strong> devuelve True si el objeto <strong>[instance]</strong> es de tipo <strong>[Classe]</strong> o un derivado. Aquí hemos utilizado la excepción de nivel más alto <strong>[BaseException]</strong>, lo que nos garantiza recuperar todas las excepciones;</li>
 </ul>

@@ -724,10 +724,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#13211-definicion" class="md-nav__link">
+  <a href="#13211-definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        13.2.1.1. Definición
+        13.2.1.1. Définition
       
     </span>
   </a>
@@ -735,15 +735,15 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#13212-ejemplos" class="md-nav__link">
+  <a href="#13212-exemples" class="md-nav__link">
     <span class="md-ellipsis">
       
-        13.2.1.2. Ejemplos
+        13.2.1.2. Exemples
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="13.2.1.2. Ejemplos">
+    <nav class="md-nav" aria-label="13.2.1.2. Exemples">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -857,10 +857,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#13221-definicion" class="md-nav__link">
+  <a href="#13221-definition" class="md-nav__link">
     <span class="md-ellipsis">
       
-        13.2.2.1. Definición
+        13.2.2.1. Définition
       
     </span>
   </a>
@@ -868,10 +868,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#13222-ejemplos" class="md-nav__link">
+  <a href="#13222-exemples" class="md-nav__link">
     <span class="md-ellipsis">
       
-        13.2.2.2. Ejemplos
+        13.2.2.2. Exemples
       
     </span>
   </a>
@@ -1503,14 +1503,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1659,32 +1659,32 @@
 <h2 id="131-la-clase-myexception">13.1. <span style="color: #4f81bd">La clase MyException</span></h2>
 <p>La clase <strong>[MyException]</strong> (MyException.py) proporciona una clase de excepciones propia:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
-<span class="odt-code-line"><span class="odt-code-line-content"># una clase de excepción propietaria derivada de [BaseException]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold"># une classe d&#x27;exception propriétaire dérivant de [BaseException]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(</span><span style="color:#2b91af">BaseException</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># fabricante</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># constructeur</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(</span><span style="color:#808080">self</span><span style="color:#000000">: </span><span style="color:#2b91af">object</span><span style="color:#000000">, </span><span style="color:#808080">code</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">, </span><span style="color:#808080">message</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># padre</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># parent</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#2b91af">BaseException</span><span style="color:#000000">.__init__(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">message</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># código de error</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># code erreur</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#808080">self</span><span style="color:#000000">.code = </span><span style="color:#808080">code</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># toString</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __str__(</span><span style="color:#808080">self</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#a31515">f&quot;MyException</span><span style="font-weight:bold;color:#a31515">[{self.code}, {super().__str__()}]</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># captador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># getter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> code(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__code</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># colocador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">code</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">code</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">code</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el código de error debe ser un número entero positivo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># le code d&#x27;erreur doit être un entier positif</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> isinstance(</span><span style="color:#808080">code</span><span style="color:#000000">, </span><span style="color:#2b91af">int</span><span style="color:#000000">) </span><span style="color:#0000ff">and</span><span style="color:#000000"> </span><span style="color:#808080">code</span><span style="color:#000000"> &gt; 0:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__code = </span><span style="color:#808080">code</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># excepción</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># exception</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000">(</span><span style="color:#a31515">f&quot;code erreur {code} incorrect&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
 
@@ -1698,10 +1698,10 @@
 </li>
 <li>línea 6: se pasa el mensaje de error a la clase padre;</li>
 <li>líneas 14-27: el atributo <strong>[code]</strong> se maneja mediante un getter/setter;</li>
-<li>líneas 23-24: se comprueba la validez del atributo <strong>[code]</strong>: debe ser un entero &gt;0;
-<span id="toc48549015" name="toc48549015" class="odt-bookmark-anchor"></span>
-<span id="laclassebaseentity" name="laclassebaseentity" class="odt-bookmark-anchor"></span></li>
+<li>líneas 23-24: se comprueba la validez del atributo <strong>[code]</strong>: debe ser un entero &gt;0;</li>
 </ul>
+<p><span id="toc48549015" name="toc48549015" class="odt-bookmark-anchor"></span>
+<span id="laclassebaseentity" name="laclassebaseentity" class="odt-bookmark-anchor"></span></p>
 <h2 id="132-la-clase-baseentity">13.2. <span style="color: #4f81bd"><strong>La clase</strong> [BaseEntity]</span></h2>
 <p>La clase <strong>[BaseEntity]</strong> será la clase padre de la mayoría de las clases que crearemos para encapsular información sobre un objeto. A continuación utilizaremos principalmente dos tipos de clases:</p>
 <ul>
@@ -1713,56 +1713,56 @@
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">re</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseEntity</span><span style="color:#000000">(</span><span style="color:#2b91af">object</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades excluidas del estado de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    excluded_keys = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades de clase</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">staticmethod</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> get_allowed_keys() -&gt; </span><span style="color:#2b91af">list</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># id: identificador del objeto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;id&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># toString</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __str__(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.asjson()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># captador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># getter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> id(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__id</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">#  colocador</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">#  setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">id</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">id</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">id</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el id debe ser un entero &gt;=0</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">#: id debe ser un entero &gt;=0</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">id</span><span style="color:#000000"> = </span><span style="color:#2b91af">int</span><span style="color:#000000">(</span><span style="color:#808080">id</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            erreur = </span><span style="color:#808080">id</span><span style="color:#000000"> &lt; 0</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">except</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            erreur = </span><span style="color:#0000ff">True</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿Error?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿error?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(1, </span><span style="color:#a31515">f&quot;L&#x27;identifiant d&#x27;une entité {self.__class__} doit être un entier &gt;=0&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__id = </span><span style="color:#808080">id</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> fromdict(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">state</span><span style="color:#000000">: </span><span style="color:#2b91af">dict</span><span style="color:#000000">, </span><span style="color:#808080">silent</span><span style="color:#000000">=</span><span style="color:#0000ff">False</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> set_value(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">key</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">, </span><span style="color:#808080">value</span><span style="color:#000000">, </span><span style="color:#808080">new_attributes</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">dict</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> asdict(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">included_keys</span><span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000"> = </span><span style="color:#0000ff">None</span><span style="color:#000000">, </span><span style="color:#808080">excluded_keys</span><span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#000000">[]</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">dict</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> asjson(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">excluded_keys</span><span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#000000">[]</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> fromjson(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">json_state</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>…</span></span>
 </code></pre></div>
@@ -1786,31 +1786,31 @@
 <p>Vamos a detallar el código de la clase <strong>[BaseEntity]</strong>. Es bastante avanzado. El lector principiante puede limitarse a leer la función de cada método sin detenerse en su código.</p>
 <p><span id="toc48549016" name="toc48549016" class="odt-bookmark-anchor"></span></p>
 <h3 id="1321-el-metodo-baseentityfromdict">13.2.1. <span style="color: #4f81bd"><strong>El método</strong> [BaseEntity.fromdict]</span></h3>
-<h4 id="13211-definicion">13.2.1.1. <span style="color: #4f81bd">Definición</span></h4>
+<h4 id="13211-definition">13.2.1.1. <span style="color: #4f81bd">Définition</span></h4>
 <p>El método <strong>[fromdict]</strong> permite inicializar un objeto <strong>[BaseEntity]</strong> o derivado a partir de un diccionario:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> fromdict(<span style="color:#808080">self</span>, <span style="color:#808080">state</span>: <span style="color:#2b91af">dict</span>, <span style="color:#808080">silent</span>=<span style="color:#0000ff">False</span>):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # actualizamos el</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # llaves autorizadas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # se actualiza el objeto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # claves permitidas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        allowed_keys = <span style="color:#808080">self</span>.<span style="color:#2b91af">__class__</span>.get_allowed_keys()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        # recorre las claves de estado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">for</span> key, value <span style="color:#0000ff">in</span> <span style="color:#808080">state</span>.items():</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            # ¿está autorizada la llave?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            # ¿Está autorizada la clave?</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">if</span> key <span style="color:#0000ff">not</span> <span style="color:#0000ff">in</span> allowed_keys:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#0000ff">if</span> <span style="color:#0000ff">not</span> <span style="color:#808080">silent</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                    <span style="color:#0000ff">raise</span> <span style="color:#2b91af">MyException</span>(2, <span style="color:#a31515">f&quot;la clé {key} n&#x27;est pas autorisée&quot;</span>)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">else</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                # intentamos asignar el valor a la clave</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">                # dejamos subir cualquier excepción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                # se intenta asignar el valor a la clave</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">                # se permite que se propague la posible excepción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                setattr(<span style="color:#808080">self</span>, key, value)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # devolvemos el objeto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # se devuelve el objeto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> <span style="color:#808080">self</span></span></span>
 </code></pre></div>
 
 <p><strong>Comentarios</strong></p>
 <ul>
 <li>línea 1: la función recibe como parámetro el diccionario <strong>[state]</strong> a partir del cual se inicializará el objeto actual;</li>
-<li>línea 4: se invoca la función estática <strong>[get_allowed_keys]</strong> de la clase que ha llamado a la función <strong>[fromdict]</strong>. Si se trata de una clase derivada de <strong>[BaseEntity]</strong> y dicha clase derivada ha redefinido la función estática <strong>[get_allowed_keys]</strong>, entonces se invoca la función <strong>[get_allowed_keys]</strong>. Cada clase derivada redefine esta función estática para declarar en ella sus propiedades;</li>
+<li>línea 4: se invoca la función estática <strong>[get_allowed_keys]</strong> de la clase que llamó a la función <strong>[fromdict]</strong>. Si se trata de una clase derivada de <strong>[BaseEntity]</strong> y dicha clase derivada ha redefinido la función estática <strong>[get_allowed_keys]</strong>, entonces se llama a la función <strong>[get_allowed_keys]</strong>. Cada clase derivada redefine esta función estática para declarar en ella sus propiedades;</li>
 <li>línea 6: se recorren las claves y los valores del diccionario <strong>[state]</strong>;</li>
 <li>línea 8: si la clave <strong>[key]</strong> no forma parte de las propiedades de la clase, entonces:<ul>
 <li>se ignora;</li>
@@ -1820,7 +1820,7 @@
 <li>línea 14: si la clave forma parte de las propiedades del objeto, entonces se le asigna al objeto <strong>[self]</strong> mediante la función predefinida <strong>[setattr]</strong>;</li>
 <li>línea 16: la función devuelve el objeto inicializado;</li>
 </ul>
-<h4 id="13212-ejemplos">13.2.1.2. <span style="color: #4f81bd">Ejemplos</span></h4>
+<h4 id="13212-exemples">13.2.1.2. <span style="color: #4f81bd">Exemples</span></h4>
 <p><img src="images/10000000000001160000018995EC20FD.png" width="122" height="172" style="width:3.223cm;height:4.554cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001160000018995EC20FD.png" /></p>
 <h5 id="132121-la-clase-utils">13.2.1.2.1. <span style="color: #243f60"><strong>La clase</strong> [Utils]</span></h5>
 <p>La clase <strong>[Utils]</strong> (Utils.py) es la siguiente:</p>
@@ -1846,53 +1846,53 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">BaseEntity</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseEntity</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Utils</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># clase de persona</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># clase Persona</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span><span style="color:#000000">(</span><span style="color:#2b91af">BaseEntity</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades excluidas del estado de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    excluded_keys = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades de clase</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># Propiedades de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># id: identificador de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># apellido: apellido de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># edad: edad de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">staticmethod</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> get_allowed_keys() -&gt; </span><span style="color:#2b91af">list</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># id: identificador del objeto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseEntity</span><span style="color:#000000">.get_allowed_keys() + </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;nom&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;prénom&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;âge&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># captadores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># getters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> prénom(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__prénom</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> nom(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__nom</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> âge(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__âge</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># colocadores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># setters</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">prénom</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">prénom</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">prénom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el primer nombre no debe estar vacío</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el nombre no puede estar vacío</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span><span style="color:#000000">.is_string_ok(</span><span style="color:#808080">prénom</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__prénom = </span><span style="color:#808080">prénom</span><span style="color:#000000">.strip()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(11, </span><span style="color:#a31515">&quot;Le prénom doit être une chaîne de caractères non vide&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">nom</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">nom</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">nom</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el primer nombre no debe estar vacío</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el nombre no debe estar vacío</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span><span style="color:#000000">.is_string_ok(</span><span style="color:#808080">nom</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__nom = </span><span style="color:#808080">nom</span><span style="color:#000000">.strip()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(12, </span><span style="color:#a31515">&quot;Le nom doit être une chaîne de caractères non vide&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">âge</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">âge</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">âge</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la edad debe ser un número entero &gt;=0</span></span></span>
@@ -1904,7 +1904,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                erreur = </span><span style="color:#0000ff">True</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            erreur = </span><span style="color:#0000ff">True</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿Error?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># ¿error?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(13, </span><span style="color:#a31515">&quot;L&#x27;âge doit être un entier &gt;=0&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
@@ -1926,29 +1926,29 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Personne</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Utils</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Utils</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># clase Profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">Enseignant</span><span style="color:#000000">(</span><span style="color:#2b91af">Personne</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades excluidas del estado de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    excluded_keys = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades de clase</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># id: identificador de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># nombre: nombre de la persona</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># apellido: apellido de la persona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># edad: edad de la persona</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># asignatura: disciplina impartida</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># disciplina: disciplina impartida</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">staticmethod</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> get_allowed_keys() -&gt; </span><span style="color:#2b91af">list</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># id: identificador del objeto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#2b91af">Personne</span><span style="color:#000000">.get_allowed_keys() + </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;discipline&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># propiedades</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> discipline(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">str</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__discipline</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#808080">discipline</span><span style="color:#000000">.setter</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> </span><span style="color:#808080">discipline</span><span style="color:#000000">(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">discipline</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la disciplina debe ser una cadena no vacía</span></span></span>
@@ -1956,8 +1956,8 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__discipline = </span><span style="color:#808080">discipline</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(21, </span><span style="color:#a31515">&quot;La discipline doit être une chaîne de caractères non vide&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mostrar método</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># método show</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> show(</span><span style="color:#808080">self</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        print(</span><span style="color:#a31515">f&quot;Enseignant</span><span style="font-weight:bold;color:#a31515">[{self.id}, {self.prénom}, {self.nom}, {self.âge}]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
@@ -1972,21 +1972,21 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure():</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> os</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># carpeta de archivos de configuración</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># carpeta del archivo de configuración</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    script_dir = os.path.dirname(os.path.abspath(__file__))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># rutas absolutas de las carpetas para poner en el syspath</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># rutas absolutas de las carpetas que se deben incluir en el syspath</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    absolute_dependencies = <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># la clase BaseEntity</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># la clase BaseEntity</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">/entities&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># actualizar syspath</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># actualización de syspath</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> myutils <span style="color:#0000ff">import</span> set_syspath</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    set_syspath(absolute_dependencies)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># devolver la configuración</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se realiza la configuración</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {}</span></span>
 </code></pre></div>
 
@@ -1998,24 +1998,24 @@
 <h5 id="132125-el-script-fromdict_01">13.2.1.2.5. <span style="color: #243f60"><strong>El script</strong> [fromdict_01]</span></h5>
 <p>El script <strong>[fromdict_01]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado: ya se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Enseignant</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Enseignant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">enseignant1 = </span><span style="color:#2b91af">Enseignant</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;id&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;nom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;lourou&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;prénom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;paul&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;âge&quot;</span><span style="color:#000000">: 56})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant1.show()</span></span>
 </code></pre></div>
 
 <ul>
-<li>línea 10: se crea un objeto <strong>[Enseignant]</strong> a partir de un diccionario. Para ello, se utiliza el constructor por defecto de la clase para crear un objeto <strong>[Enseignant]</strong> al que se aplica el método <strong>[fromdict]</strong>. Hay que tener en cuenta que, en este caso, el método <strong>[fromdict]</strong> que se ejecuta es el de la clase padre <strong>[BaseEntity]</strong>. De hecho:<ul>
+<li>Línea 10: se crea un objeto <strong>[Enseignant]</strong> a partir de un diccionario. Para ello, se utiliza el constructor predeterminado de la clase para crear un objeto <strong>[Enseignant]</strong> al que se le aplica el método <strong>[fromdict]</strong>. Hay que tener en cuenta que, en este caso, el método <strong>[fromdict]</strong> que se ejecuta es el de la clase padre <strong>[BaseEntity]</strong>. De hecho:<ul>
 <li>el método <strong>[fromdict]</strong> se busca primero en la clase <strong>[Enseignant]</strong>. <strong>No existe</strong>;</li>
 <li>a continuación, se busca en la clase padre <strong>[Personne]</strong>. <strong>No existe</strong>;</li>
-<li>A continuación, se busca en la clase principal <strong>[BaseEntity]</strong>. <strong>Existe</strong>;</li>
+<li>luego se busca en la clase padre <strong>[BaseEntity]</strong>. <strong>Existe</strong>;</li>
 </ul>
 </li>
 <li>línea 11: se muestra el objeto <strong>[Enseignant]</strong>;</li>
@@ -2024,21 +2024,21 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/classes/02/fromdict_01.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Enseignant<span style="font-weight:bold">[1, paul, lourou, 56]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
 <h5 id="132126-el-script-fromdict_02">13.2.1.2.6. <span style="color: #243f60"><strong>El script</strong> [fromdict_02]</span></h5>
 <p>El script <strong>[fromdict_02]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># la ruta del sistema está configurada; se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Enseignant</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Enseignant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">enseignant1 = </span><span style="color:#2b91af">Enseignant</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;id&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;nom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;lourou&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;prénom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;âge&quot;</span><span style="color:#000000">: 56})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant1.show()</span></span>
@@ -2058,21 +2058,21 @@
 <span class="odt-code-line"><span class="odt-code-line-content">  File &quot;C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\classes\02/entities\Personne.py&quot;, line 42, in prénom</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    raise MyException(11, &quot;Le prénom doit être une chaîne de caractères non vide&quot;)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">MyException.MyException: MyException</span><span style="font-weight:bold">[11, Le prénom doit être une chaîne de caractères non vide]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 1</span></span>
 </code></pre></div>
 
 <h5 id="132127-el-script-fromdict_03">13.2.1.2.7. <span style="color: #243f60"><strong>El script</strong> [fromdict_03]</span></h5>
 <p>El script <strong>[fromdict_03]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado; se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Enseignant</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Enseignant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">enseignant1 = </span><span style="color:#2b91af">Enseignant</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;id&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;nom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;lourou&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;prénom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;albert&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;âge&quot;</span><span style="color:#000000">: 56, </span><span style="color:#a31515">&quot;sexe&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;M&quot;</span><span style="color:#000000">})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant1.show()</span></span>
@@ -2090,21 +2090,21 @@
 <span class="odt-code-line"><span class="odt-code-line-content">  File &quot;C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\classes\02/entities\BaseEntity.py&quot;, line 51, in fromdict</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    raise MyException(2, f&quot;la clé <span style="font-weight:bold">[{key}]</span> n&#x27;est pas autorisée&quot;)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc">MyException.MyException: MyException</span><span style="font-weight:bold">[2, la clé [sexe]</span><span style="background-color:#fff2cc"> n&#x27;est pas autorisée]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 1</span></span>
 </code></pre></div>
 
 <h5 id="132128-el-script-fromdict_04">13.2.1.2.8. <span style="color: #243f60"><strong>El script</strong> [fromdict_04]</span></h5>
 <p>El script <strong>[fromdict_04]</strong> es una copia de <strong>[fromdict_03]</strong> con una pequeña diferencia:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado; se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Enseignant</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Enseignant</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">enseignant1 = </span><span style="color:#2b91af">Enseignant</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;id&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;nom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;lourou&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;prénom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;albert&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;âge&quot;</span><span style="color:#000000">: 56, </span><span style="color:#a31515">&quot;sexe&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;M&quot;</span><span style="color:#000000">}, </span><span style="background-color:#fff2cc;color:#000000">silent=</span><span style="background-color:#fff2cc;color:#0000ff">True</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant1.show()</span></span>
@@ -2117,30 +2117,30 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/classes/02/fromdict_04.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Enseignant<span style="font-weight:bold">[1, albert, lourou, 56]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
 <p><span id="toc48549017" name="toc48549017" class="odt-bookmark-anchor"></span>
 <span id="lamethodebaseentityasdict" name="lamethodebaseentityasdict" class="odt-bookmark-anchor"></span></p>
 <h3 id="1322-el-metodo-baseentityasdict">13.2.2. <span style="color: #4f81bd"><strong>El método</strong> [BaseEntity.asdict]</span></h3>
-<h4 id="13221-definicion">13.2.2.1. <span style="color: #4f81bd">Definición</span></h4>
+<h4 id="13221-definition">13.2.2.1. <span style="color: #4f81bd">Définition</span></h4>
 <p>El método <strong>[BaseEntity.asdict]</strong> devuelve un diccionario cuyas claves son las propiedades del objeto:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> asdict(</span>self<span style="color:#000000">, </span>included_keys<span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000"> = </span><span style="color:#0000ff">None</span><span style="color:#000000">, </span>excluded_keys<span style="color:#000000">: </span><span style="color:#2b91af">list</span><span style="color:#000000"> =</span><span style="font-weight:bold;color:#000000">[]</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">dict</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># atributos del objeto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># attributs de l&#x27;objet</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        attributes = </span>self<span style="color:#000000">.__dict__</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># nuevos atributos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># les nouveaux attributs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        new_attributes = {}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># examinar los atributos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># on parcourt les attributs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">for</span><span style="color:#000000"> key, value </span><span style="color:#0000ff">in</span><span style="color:#000000"> attributes.items():</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># si la clave se solicita explícitamente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># si la clé est explicitement demandée</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span>included_keys<span style="color:#000000"> </span><span style="color:#0000ff">and</span><span style="color:#000000"> key </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span>included_keys<span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span>self<span style="color:#000000">.set_value(key, value, new_attributes)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># en caso contrario, si la clave no está excluida</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#000000"># sinon, si la clé n&#x27;est pas exclue</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">elif</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span>included_keys<span style="color:#000000"> </span><span style="color:#0000ff">and</span><span style="color:#000000"> key </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span>self<span style="color:#000000">.</span><span style="color:#2b91af">__class__</span><span style="color:#000000">.excluded_keys </span><span style="color:#0000ff">and</span><span style="color:#000000"> key </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span>excluded_keys<span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span>self<span style="color:#000000">.set_value(key, value, new_attributes)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># devolvemos el diccionario de atributos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># on rend le dictionnaire des attributs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> new_attributes</span></span></span>
 </code></pre></div>
 
@@ -2153,7 +2153,7 @@
 <li>línea 3: hay que entender aquí que si la función <strong>[asdict]</strong> se ejecuta dentro de una clase derivada de <strong>[BaseEntity]</strong>, la propiedad <strong>[self.__dict__]</strong> devuelve el diccionario de propiedades del <strong>objeto derivado</strong>;</li>
 <li>línea 5: el diccionario que vamos a construir;</li>
 <li>línea 7: se recorren los valores de <strong>[self.__dict__]</strong> en forma de (clave, valor);</li>
-<li>línea 9: si la clave actual pertenece a la lista de claves que se deben incluir, entonces se añade al diccionario <strong>[new_attributes]</strong> mediante la función <strong>[set_value]</strong> que describiremos a continuación;</li>
+<li>línea 9: si la clave actual figura en la lista de claves que deben incluirse, se añade al diccionario <strong>[new_attributes]</strong> mediante la función <strong>[set_value],</strong> que describiremos a continuación;</li>
 <li>línea 12: si el parámetro <strong>[included_keys]</strong> no está presente, se utiliza el parámetro <strong>[excluded_keys]</strong>. Si la propiedad no forma parte de las propiedades que deben excluirse, se añade al diccionario <strong>[new_attributes]</strong>;</li>
 <li>línea 12: hay varias formas de excluir una propiedad del diccionario:<ul>
 <li>se ha definido en el atributo de clase <strong>[excluded_keys]</strong>;</li>
@@ -2164,26 +2164,26 @@
 <li>línea 15: se devuelve el diccionario <strong>[new_attributes]</strong></li>
 </ul>
 <p>La función <strong>[set_value]</strong> de las líneas 10 y 13 es la siguiente:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
 <span class="odt-code-line"><span class="odt-code-line-content">    @staticmethod</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> set_value(key: str, value, new_attributes: dict):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># pueden ser de la forma __Class__key</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># las claves pueden tener el formato __Class__key</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        match = re.match(<span style="color:#a31515">&quot;^.*?__(.*?)$&quot;</span>, key)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> match:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># escriba la nueva clave</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se anota la nueva clave</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            newkey = match.groups()<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#098658">0</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">else</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># la clave no cambia</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># la clave permanece sin cambios</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            newkey = key</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># inserte la nueva clave en el diccionario [new_attributes]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># transformando el valor asociado en uno de los tipos</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># dict, lista, tipo simple</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se inserta la nueva clave en el diccionario [new_attributes]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># transformando, si es necesario, el valor asociado a uno de los tipos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># dict, list, tipo simple</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        new_attributes<span style="font-weight:bold">[newkey]</span> = BaseEntity.check_value(value)</span></span>
 </code></pre></div>
 
 <p><strong>Comentarios</strong></p>
 <ul>
-<li>línea 4: se comprueba si la clave tiene la forma __Class_key. Esta es la forma que tiene si pertenece a un objeto incluido en el objeto principal. En este caso, solo se quiere conservar la cadena <strong>[key]</strong>;</li>
+<li>línea 4: se comprueba si la clave tiene el formato __Class_key. Este es el formato que tiene si pertenece a un objeto incluido en el objeto principal. En este caso, solo se quiere conservar la cadena <strong>[key]</strong>;</li>
 <li>línea 7: solo se conserva la cadena que sigue a los dos últimos caracteres subrayados de la cadena;</li>
 <li>líneas 8-10: si la clave no tiene el formato __Class_key, se conserva tal cual; </li>
 <li>líneas 11-14: el valor asociado a la clave <strong>[newkey]</strong> se calcula mediante el método estático <strong>[BaseEntity.check_value]</strong>;</li>
@@ -2192,20 +2192,20 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">    @staticmethod</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> check_value(value):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># el valor puede ser de tipo BaseEntity, lista, dict o un tipo simple</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ¿es value una instancia de BaseEntity?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># el valor puede ser de tipo BaseEntity, lista, diccionario o un tipo simple</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ¿Es el valor una instancia de BaseEntity?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> isinstance(value, BaseEntity):</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            value2 = value.asdict()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># es de tipo lista</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># value de tipo lista?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">elif</span> isinstance(value, list):</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            value2 = BaseEntity.list2list(value)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ¿es el valor de tipo dict?</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">#es de tipo diccionario?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">elif</span> isinstance(value, dict):</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            value2 = BaseEntity.dict2dict(value)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># es un tipo simple</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">#es de tipo simple?</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">else</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            value2 = value</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># devolvemos el resultado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se devuelve el resultado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> value2</span></span>
 </code></pre></div>
 
@@ -2222,11 +2222,11 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">    @staticmethod</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> list2list(liste: list) -&gt; list:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># inspeccionar los elementos de la lista</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se inspeccionan los elementos de la lista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        newlist = <span style="font-weight:bold">[]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">for</span> value <span style="color:#0000ff">in</span> liste:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            newlist.append(BaseEntity.check_value(value))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># devolver la nueva lista</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se devuelve la nueva lista</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> newlist</span></span>
 </code></pre></div>
 
@@ -2238,11 +2238,11 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">    @staticmethod</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> dict2dict(dictionary: dict) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># inspeccionamos los elementos del diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se inspeccionan los elementos del diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        newdict = {}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">for</span> key, value <span style="color:#0000ff">in</span> dictionary.items():</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            newdict<span style="font-weight:bold">[key]</span> = BaseEntity.check_value(value)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se devuelve el nuevo diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se devuelve el nuevo diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> newdict</span></span>
 </code></pre></div>
 
@@ -2250,18 +2250,18 @@
 <li>línea 2: el método recibe un diccionario y devuelve un diccionario;</li>
 <li>líneas 5-6: se sustituye cada valor del diccionario recibido como parámetro por el valor devuelto por el método estático <strong>[BaseEntity.check_value]</strong>. Por lo tanto, se trata de una llamada recursiva. El método estático <strong>[BaseEntity.check_value]</strong> se invoca hasta que su parámetro <strong>[value]</strong> sea un tipo simple (no un tipo BaseEntity, ni una lista ni un diccionario);</li>
 </ul>
-<h4 id="13222-ejemplos">13.2.2.2. <span style="color: #4f81bd"><strong>Ejemplos</strong></span></h4>
+<h4 id="13222-exemples">13.2.2.2. <span style="color: #4f81bd"><strong>Exemples</strong></span></h4>
 <p>El script <strong>[asdict_01]</strong> muestra diversos usos del método <strong>[asdict]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span> config</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">config = config.configure()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado; ya se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> Enseignant <span style="color:#0000ff">import</span> Enseignant</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> BaseEntity <span style="color:#0000ff">import</span> BaseEntity</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant1 = Enseignant().fromdict({<span style="color:#a31515">&quot;id&quot;</span>: <span style="color:#098658">1</span>, <span style="color:#a31515">&quot;nom&quot;</span>: <span style="color:#a31515">&quot;lourou&quot;</span>, <span style="color:#a31515">&quot;prénom&quot;</span>: <span style="color:#a31515">&quot;paul&quot;</span>, <span style="color:#a31515">&quot;âge&quot;</span>: <span style="color:#098658">56</span>})</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">dict1 = enseignant1.asdict()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(type(dict1))</span></span>
@@ -2270,17 +2270,17 @@
 <span class="odt-code-line"><span class="odt-code-line-content">print(enseignant1.asdict(excluded_keys=<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;_Personne__âge&quot;</span><span style="font-weight:bold">]</span>))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Enseignant.excluded_keys = <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;_Personne__prénom&quot;</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(enseignant1)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># otro profesor</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># otro profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant2 = Enseignant().fromdict({<span style="color:#a31515">&quot;id&quot;</span>: <span style="color:#098658">2</span>, <span style="color:#a31515">&quot;nom&quot;</span>: <span style="color:#a31515">&quot;abélard&quot;</span>, <span style="color:#a31515">&quot;prénom&quot;</span>: <span style="color:#a31515">&quot;béatrice&quot;</span>, <span style="color:#a31515">&quot;âge&quot;</span>: <span style="color:#098658">57</span>})</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(enseignant2.asdict())</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(enseignant2.asdict(included_keys=<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;_Personne__nom&quot;</span><span style="font-weight:bold">]</span>))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># una lista de entidades dentro de una entidad</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># una lista de entidades en una entidad</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Enseignant.excluded_keys = <span style="font-weight:bold">[]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">entity1 = BaseEntity()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignants = <span style="font-weight:bold">[enseignant1, enseignant2]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">setattr(entity1, <span style="color:#a31515">&quot;enseignants&quot;</span>, enseignants)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(entity1.asdict())</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># un diccionario de entidades dentro de una entidad</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># un diccionario de entidades en una entidad</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">matières = {<span style="color:#a31515">&quot;maths&quot;</span>: enseignant1, <span style="color:#a31515">&quot;français&quot;</span>: enseignant2}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">setattr(entity1, <span style="color:#a31515">&quot;matières&quot;</span>, matières)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(entity1.asdict())</span></span>
@@ -2298,7 +2298,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">{&#x27;nom&#x27;: &#x27;abélard&#x27;}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{&#x27;enseignants&#x27;: <span style="font-weight:bold">[{&#x27;id&#x27;: 1, &#x27;nom&#x27;: &#x27;lourou&#x27;, &#x27;prénom&#x27;: &#x27;paul&#x27;, &#x27;âge&#x27;: 56}, {&#x27;id&#x27;: 2, &#x27;nom&#x27;: &#x27;abélard&#x27;, &#x27;prénom&#x27;: &#x27;béatrice&#x27;, &#x27;âge&#x27;: 57}]</span>}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{&#x27;enseignants&#x27;: <span style="font-weight:bold">[{&#x27;id&#x27;: 1, &#x27;nom&#x27;: &#x27;lourou&#x27;, &#x27;prénom&#x27;: &#x27;paul&#x27;, &#x27;âge&#x27;: 56}, {&#x27;id&#x27;: 2, &#x27;nom&#x27;: &#x27;abélard&#x27;, &#x27;prénom&#x27;: &#x27;béatrice&#x27;, &#x27;âge&#x27;: 57}]</span>, &#x27;matières&#x27;: {&#x27;maths&#x27;: {&#x27;id&#x27;: 1, &#x27;nom&#x27;: &#x27;lourou&#x27;, &#x27;prénom&#x27;: &#x27;paul&#x27;, &#x27;âge&#x27;: 56}, &#x27;français&#x27;: {&#x27;id&#x27;: 2, &#x27;nom&#x27;: &#x27;abélard&#x27;, &#x27;prénom&#x27;: &#x27;béatrice&#x27;, &#x27;âge&#x27;: 57}}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -2307,14 +2307,14 @@
 <li>hay varias formas de utilizar el método <strong>[asdict]</strong>:<ul>
 <li>si queremos todas las propiedades: utilizamos el método <strong>[asdict]</strong> sin parámetros;</li>
 <li>si solo queremos algunas propiedades:<ul>
-<li>hay más propiedades que incluir que excluir: se utilizará el único parámetro <strong>[excluded_keys]</strong>;</li>
-<li>hay menos propiedades que incluir que excluir: utilizaremos el único parámetro <strong>[included_keys]</strong>;
-<span id="toc48549018" name="toc48549018" class="odt-bookmark-anchor"></span></li>
+<li>hay más propiedades que incluir que excluir: se utilizará únicamente el parámetro <strong>[excluded_keys]</strong>;</li>
+<li>hay menos propiedades que incluir que excluir: se utilizará únicamente el parámetro <strong>[included_keys]</strong>;</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
+<p><span id="toc48549018" name="toc48549018" class="odt-bookmark-anchor"></span></p>
 <h3 id="1323-el-metodo-baseentityasjson">13.2.3. <span style="color: #4f81bd"><strong>El método</strong> [BaseEntity.asjson]</span></h3>
 <p>Este método permite obtener la cadena jSON de un objeto <strong>[BaseEntity]</strong> o derivado. Muestra la cadena jSON del diccionario devuelto por el método <strong>[asdict]</strong>. Su código es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
@@ -2328,31 +2328,31 @@
 </ul>
 <p>A continuación se muestra un ejemplo (asjson_01) que utiliza este método:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span> config</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">config = config.configure()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura el syspath; ya se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> Enseignant <span style="color:#0000ff">import</span> Enseignant</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> BaseEntity <span style="color:#0000ff">import</span> BaseEntity</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant1 = Enseignant().fromdict({<span style="color:#a31515">&quot;id&quot;</span>: <span style="color:#098658">1</span>, <span style="color:#a31515">&quot;nom&quot;</span>: <span style="color:#a31515">&quot;lourou&quot;</span>, <span style="color:#a31515">&quot;prénom&quot;</span>: <span style="color:#a31515">&quot;paul&quot;</span>, <span style="color:#a31515">&quot;âge&quot;</span>: <span style="color:#098658">56</span>})</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(type(enseignant1.asjson()))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(enseignant1.asjson(excluded_keys=<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;_Personne__âge&quot;</span><span style="font-weight:bold">]</span>))</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Enseignant.excluded_keys = <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;_Personne__prénom&quot;</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(enseignant1.asjson())</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># otro profesor</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># otro profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignant2 = Enseignant().fromdict({<span style="color:#a31515">&quot;id&quot;</span>: <span style="color:#098658">2</span>, <span style="color:#a31515">&quot;nom&quot;</span>: <span style="color:#a31515">&quot;abélard&quot;</span>, <span style="color:#a31515">&quot;prénom&quot;</span>: <span style="color:#a31515">&quot;béatrice&quot;</span>, <span style="color:#a31515">&quot;âge&quot;</span>: <span style="color:#098658">57</span>})</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(enseignant2.asjson())</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(enseignant2.asjson(included_keys=<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&quot;_Personne__nom&quot;</span><span style="font-weight:bold">]</span>))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># una lista de entidades dentro de una entidad</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># una lista de entidades en una entidad</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Enseignant.excluded_keys = <span style="font-weight:bold">[]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">entity1 = BaseEntity()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">enseignants = <span style="font-weight:bold">[enseignant1, enseignant2]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">setattr(entity1, <span style="color:#a31515">&quot;enseignants&quot;</span>, enseignants)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(entity1.asjson())</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># un diccionario de entidades dentro de una entidad</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># un diccionario de entidades en una entidad</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">matières = {<span style="color:#a31515">&quot;maths&quot;</span>: enseignant1, <span style="color:#a31515">&quot;français&quot;</span>: enseignant2}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">setattr(entity1, <span style="color:#a31515">&quot;matières&quot;</span>, matières)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(entity1.asjson())</span></span>
@@ -2368,7 +2368,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">{&quot;nom&quot;: &quot;abélard&quot;}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{&quot;enseignants&quot;: <span style="font-weight:bold">[{&quot;id&quot;: 1, &quot;nom&quot;: &quot;lourou&quot;, &quot;prénom&quot;: &quot;paul&quot;, &quot;âge&quot;: 56}, {&quot;id&quot;: 2, &quot;nom&quot;: &quot;abélard&quot;, &quot;prénom&quot;: &quot;béatrice&quot;, &quot;âge&quot;: 57}]</span>}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{&quot;enseignants&quot;: <span style="font-weight:bold">[{&quot;id&quot;: 1, &quot;nom&quot;: &quot;lourou&quot;, &quot;prénom&quot;: &quot;paul&quot;, &quot;âge&quot;: 56}, {&quot;id&quot;: 2, &quot;nom&quot;: &quot;abélard&quot;, &quot;prénom&quot;: &quot;béatrice&quot;, &quot;âge&quot;: 57}]</span>, &quot;matières&quot;: {&quot;maths&quot;: {&quot;id&quot;: 1, &quot;nom&quot;: &quot;lourou&quot;, &quot;prénom&quot;: &quot;paul&quot;, &quot;âge&quot;: 56}, &quot;français&quot;: {&quot;id&quot;: 2, &quot;nom&quot;: &quot;abélard&quot;, &quot;prénom&quot;: &quot;béatrice&quot;, &quot;âge&quot;: 57}}}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -2384,7 +2384,7 @@
 <p>El método <strong>[BaseEntity.fromjson]</strong> permite inicializar un objeto de tipo <strong>[BaseEntity]</strong> o derivado a partir de un diccionario jSON. Su código es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> fromjson(<span style="color:#808080">self</span>, <span style="color:#808080">json_state</span>: <span style="color:#2b91af">str</span>, <span style="color:#808080">silent</span>: <span style="color:#2b91af">bool</span> = <span style="color:#0000ff">False</span>):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # actualizamos el estado del objeto a partir de la cadena jSON</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # se actualiza el estado del objeto a partir de la cadena jSON</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> <span style="color:#808080">self</span>.fromdict(<span style="color:#6f008a">json</span>.loads(<span style="color:#808080">json_state</span>), silent=<span style="color:#808080">silent</span>)</span></span>
 </code></pre></div>
 
@@ -2398,15 +2398,15 @@
 </ul>
 <p>He aquí un ejemplo (fromjson_01):</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la ruta del sistema (syspath); ya se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">Enseignant</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">Enseignant</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">json</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># un profesor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">json1 = </span><span style="color:#6f008a">json</span><span style="color:#000000">.dumps({</span><span style="color:#a31515">&quot;id&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;nom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;lourou&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;prénom&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;paul&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;âge&quot;</span><span style="color:#000000">: 56})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">enseignant1 = </span><span style="color:#2b91af">Enseignant</span><span style="color:#000000">().fromjson(json1)</span></span></span>
@@ -2422,7 +2422,7 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/classes/02/fromjson_01.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Enseignant<span style="font-weight:bold">[1, paul, lourou, 56]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -2430,81 +2430,81 @@
 <h3 id="1325-el-script-main">13.2.5. <span style="color: #4f81bd"><strong>El script</strong> [main]</span></h3>
 <p>El script <strong>[main]</strong> resume los diferentes métodos encontrados:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># la ruta del sistema está configurada; se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">BaseEntity</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseEntity</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># una clase</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> </span><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">(</span><span style="color:#2b91af">BaseEntity</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># atributos excluidos del estado de la clase</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    excluded_keys = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">staticmethod</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> get_allowed_keys():</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;att1&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;att2&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;att3&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;att4&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    @</span><span style="color:#2b91af">property</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> att1(</span><span style="color:#808080">self</span><span style="color:#000000">) -&gt; </span><span style="color:#2b91af">int</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="color:#808080">self</span><span style="color:#000000">.__att1</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    @att1.setter</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> att1(</span><span style="color:#808080">self</span><span style="color:#000000">, </span><span style="color:#808080">value</span><span style="color:#000000">: </span><span style="color:#2b91af">int</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> 10 &gt;= </span><span style="color:#808080">value</span><span style="color:#000000"> &gt;= 1:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#808080">self</span><span style="color:#000000">.__att1 = </span><span style="color:#808080">value</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000">(1, </span><span style="color:#a31515">f&quot;L&#x27;attribut </span><span style="font-weight:bold;color:#a31515">[att1]</span><span style="color:#a31515"> attend une valeur dans l&#x27;intervalle </span><span style="font-weight:bold;color:#a31515">[1,10]</span><span style="color:#a31515"> ({value})&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># configuración ChildEntity</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">.excluded_keys = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># instancia ChildEntity</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">child = </span><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;att1&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;att2&quot;</span><span style="color:#000000">: 2})</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># preste atención a los nombres de las propiedades</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># estos son los nombres utilizados en [excluded_keys] y [included_keys]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># atención a los nombres de las propiedades</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># Estos son los nombres que se utilizan en [excluded_keys] y [included_keys]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(child.__dict__)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># propiedades no prefijadas por su clase</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># propiedades sin prefijo de su clase</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(child)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># instancia ChildEntity</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    child = </span><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;att1&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;att5&quot;</span><span style="color:#000000">: 5})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(child)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># instancia ChildEntity</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">child = </span><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;att1&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;att2&quot;</span><span style="color:#000000">: 2, </span><span style="color:#a31515">&quot;att3&quot;</span><span style="color:#000000">: 3, </span><span style="color:#a31515">&quot;att4&quot;</span><span style="color:#000000">: 4})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(child)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># exclusión de determinadas claves del estado de instancia</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># exclusiones de determinadas claves del estado de las instancias</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">.excluded_keys = </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;att3&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(child)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># una tecla se excluye explícitamente de la visualización</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># se añade a los excluidos globalmente a nivel de clase</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se excluye explícitamente una clave de la visualización</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se añade a las excluidas globalmente a nivel de clase</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(child.asdict(excluded_keys=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;_ChildEntity__att1&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">))</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(child.asjson(excluded_keys=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;att2&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">))</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># interés de clase en el diccionario</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># puede comprobar la validez de su contenido</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># interés de la clase con respecto al diccionario</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># puede verificar la validez de su contenido</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    child = </span><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;att1&quot;</span><span style="color:#000000">: 20})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">MyException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    print(erreur)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># instancia ChildEntity</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">child1 = </span><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;att1&quot;</span><span style="color:#000000">: 1, </span><span style="color:#a31515">&quot;att2&quot;</span><span style="color:#000000">: 2, </span><span style="color:#a31515">&quot;att3&quot;</span><span style="color:#000000">: 3, </span><span style="color:#a31515">&quot;att4&quot;</span><span style="color:#000000">: 4})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># instancia ChildEntity que contiene otra instancia ChildEntity</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">child2 = </span><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">().fromdict({</span><span style="color:#a31515">&quot;att1&quot;</span><span style="color:#000000">: 10, </span><span style="color:#a31515">&quot;att2&quot;</span><span style="color:#000000">: 20, </span><span style="color:#a31515">&quot;att3&quot;</span><span style="color:#000000">: 30, </span><span style="color:#a31515">&quot;att4&quot;</span><span style="color:#000000">: child1})</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(child2)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># included_keys tiene prioridad sobre excluded_keys, que se ignora</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># included_keys tiene prioridad sobre excluded_keys, que entonces se ignoran</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2b91af">ChildEntity</span><span style="color:#000000">.excluded_keys = </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;_ChildEntity__att1&#x27;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&#x27;att2&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(child.asdict(included_keys=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;_ChildEntity__att1&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;att3&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">, excluded_keys=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;att3&quot;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&quot;att4&quot;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">))</span></span></span>
 </code></pre></div>
@@ -2522,7 +2522,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">MyException<span style="font-weight:bold">[1, L&#x27;attribut [att1]</span> attend une valeur dans l&#x27;intervalle <span style="font-weight:bold">[1,10]</span> (20)]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{&quot;att1&quot;: 10, &quot;att2&quot;: 20, &quot;att4&quot;: {&quot;att1&quot;: 1, &quot;att2&quot;: 2, &quot;att4&quot;: 4}}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{&#x27;att1&#x27;: 1, &#x27;att3&#x27;: 3}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 

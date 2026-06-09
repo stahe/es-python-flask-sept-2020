@@ -1325,14 +1325,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1478,37 +1478,37 @@
 <p><span id="refheading382642423505" name="refheading382642423505" class="odt-bookmark-anchor"></span>
 <span id="toc48548957" name="toc48548957" class="odt-bookmark-anchor"></span></p>
 <h2 id="71-script-fic_01-lecturaescritura-de-un-archivo-de-texto">7.1. <span style="color: #4f81bd"><strong>Script</strong> [fic_01]<strong>: lectura/escritura de un archivo de texto</strong></span></h2>
-<p>El siguiente script muestra un ejemplo de uso de archivos de texto:</p>
+<p>El siguiente script ilustra un ejemplo de uso de archivos de texto:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># creación y tratamiento secuencial de un fichero de texto</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># se trata de un conjunto de líneas de la forma login:pwd:uid:gid:infos:dir:shell</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># cada línea se introduce en un diccionario de la forma login =&gt; uid:gid:infos:dir:shell</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># creación y posterior procesamiento secuencial de un archivo de texto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># este es un conjunto de líneas con el formato login:pwd:uid:gid:infos:dir:shell</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># cada línea se introduce en un diccionario con el formato login =&gt; uid:gid:infos:dir:shell</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># --------------------------------------------------------------------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> affiche_infos(</span><span style="color:#808080">dico</span><span style="color:#000000">: </span><span style="color:#2b91af">dict</span><span style="color:#000000">, </span><span style="color:#808080">clé</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># muestra el valor asociado a key en el diccionario dico si existe</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># muestra el valor asociado a la clave en el diccionario «dico» si existe</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#808080">clé</span><span style="color:#000000"> </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#808080">dico.keys()</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># muestra el valor asociado a la clave</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se muestra el valor asociado a la clave</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        print(</span><span style="color:#a31515">f&quot;{clé} : {dico</span><span style="font-weight:bold;color:#a31515">[clé]</span><span style="color:#a31515">}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la clave no es una clave de diccionario dico</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># la clave no es una clave del diccionario dico</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        print(</span><span style="color:#a31515">f&quot;la clé </span><span style="font-weight:bold;color:#a31515">[{clé}]</span><span style="color:#a31515"> n&#x27;existe pas&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># main -----------------------------------------------</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># establecer el nombre del archivo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se establece el nombre del archivo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">FILE_NAME = </span><span style="color:#a31515">&quot;./data/infos.txt&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># crear y rellenar el fichero de texto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># creación y rellenado del archivo de texto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">fic = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># abrir archivo para escritura (w=write)</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># apertura del archivo en modo escritura (w=write)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    fic = open(FILE_NAME, </span><span style="color:#a31515">&quot;w&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># generar contenidos arbitrarios</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se genera un contenido arbitrario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">for</span><span style="color:#000000"> i </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#2b91af">range</span><span style="color:#000000">(1, 101):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># una línea</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        ligne = </span><span style="color:#a31515">f&quot;login{i}:pwd{i}:uid{i}:gid{i}:infos{i}:dir{i}:shell{i}&quot;</span></span></span>
@@ -1518,41 +1518,41 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;Erreur d&#x27;exploitation du fichier {FILE_NAME} : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cerrar el archivo si se ha abierto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se cierra el archivo si se ha abierto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> fic:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        fic.close()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># abrir para leer</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se abre en modo de lectura</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">fic = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># abrir archivo para lectura</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># apertura del archivo en modo de lectura</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    fic = open(FILE_NAME, </span><span style="color:#a31515">&quot;r&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># diccionario vacío al inicio</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    dico = {}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cada línea se introduce en el diccionario [dico] de la forma login =&gt; uid:gid:infos:dir:shell</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># leer la 1ª línea, eliminando los espacios al principio y al final de la línea</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cada línea se introduce en el diccionario [dico] en el formato login =&gt; uid:gid:infos:dir:shell</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># lectura de la primera línea eliminando los espacios al principio y al final de la línea</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ligne = fic.readline().strip()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># siempre que la línea no esté vacía</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">while</span><span style="color:#000000"> ligne != </span><span style="color:#a31515">&#x27;&#x27;</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># poner la línea en una tabla</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se coloca la línea en una matriz</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        infos = ligne.split(</span><span style="color:#a31515">&quot;:&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># recuperar el login</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se recupera el nombre de usuario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        login = infos</span><span style="font-weight:bold;color:#000000">[0]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># el pwd se descuida</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se omite la contraseña</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        infos</span><span style="font-weight:bold;color:#000000">[0:2]</span><span style="color:#000000"> = </span><span style="font-weight:bold;color:#000000">[]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># crear una entrada en el diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># se crea una entrada en el diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        dico</span><span style="font-weight:bold;color:#000000">[login]</span><span style="color:#000000"> = infos</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># leer la línea siguiente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000"># lectura de la siguiente línea</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        ligne = fic.readline().strip()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> IOError </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;Erreur d&#x27;exploitation du fichier {FILE_NAME} : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cerrar el archivo si se ha abierto</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se cierra el archivo si estaba abierto</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> fic:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        fic.close()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># utilizar el diccionario dico</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># explotación del diccionario</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">affiche_infos(dico, </span><span style="color:#a31515">&quot;login10&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">affiche_infos(dico, </span><span style="color:#a31515">&quot;X&quot;</span><span style="color:#000000">)</span></span></span>
 </code></pre></div>
@@ -1567,7 +1567,7 @@
 <li>líneas 38-41: en cualquier caso, haya error o no, se cierra el archivo si está abierto;</li>
 <li>línea 47: apertura del archivo en modo lectura (r=read);</li>
 <li>línea 49: definición de un diccionario vacío;</li>
-<li>línea 52: el método <strong>[readline]</strong> lee una línea de texto, incluido el carácter de fin de línea. El método <strong>[strip]</strong> elimina los «espacios» al principio y al final de la cadena. Por «espacio» se entiende carácter en blanco, carácter de fin de línea, salto de página, tabulación y algunos otros. Por lo tanto, en este caso, <strong>[ligne]</strong> no tendrá los caracteres de fin de línea de <strong>[\r\n]</strong> (Windows) ni de <strong>[\n]</strong> (Unix);</li>
+<li>línea 52: el método <strong>[readline]</strong> lee una línea de texto, incluido el carácter de fin de línea. El método <strong>[strip]</strong> elimina los «espacios» al principio y al final de la cadena. Por «espacio» se entiende carácter en blanco, carácter de fin de línea, salto de página, tabulación y algunos otros. Por lo tanto, aquí, <strong>[ligne]</strong> no tendrá los caracteres de fin de línea <strong>[\r\n]</strong> (Windows) o <strong>[\n]</strong> (Unix);</li>
 <li>línea 54: se procesa el archivo hasta que no se encuentre una línea vacía;</li>
 <li>líneas 54-64: el archivo de texto se transfiere al diccionario <strong>[dico]</strong>. La clave es el campo <strong>[login]</strong>, el valor son los campos <strong>[uid:gid:infos:dir:shell]</strong>;</li>
 <li>líneas 65-67: gestión de la posible excepción;</li>
@@ -1592,14 +1592,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content">C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\venv\Scripts\python.exe C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/fichiers/fic_01.py</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">login10 : <span style="font-weight:bold">[&#x27;uid10&#x27;, &#x27;gid10&#x27;, &#x27;infos10&#x27;, &#x27;dir10&#x27;, &#x27;shell10&#x27;]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">la clé <span style="font-weight:bold">[X]</span> n&#x27;existe pas</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
 <p><span id="refheadingtoc2521232924280206" name="refheadingtoc2521232924280206" class="odt-bookmark-anchor"></span>
 <span id="toc48548958" name="toc48548958" class="odt-bookmark-anchor"></span></p>
 <h2 id="72-script-fic_02-gestion-de-archivos-de-texto-codificados-en-utf-8">7.2. <span style="color: #4f81bd"><strong>Script</strong> [fic_02]<strong>: gestión de archivos de texto codificados en UTF-8</strong></span></h2>
-<p>En el resto del documento, vamos a gestionar archivos de texto codificados únicamente en UTF-8. En primer lugar, vamos a configurar PyCharm:</p>
+<p>En el resto del documento, gestionaremos archivos de texto codificados únicamente en UTF-8. En primer lugar, configuraremos PyCharm:</p>
 <p><img src="images/1000000100000427000001397C0E777D.png" width="614" height="181" style="width:16.24cm;height:4.782cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000427000001397C0E777D.png" /></p>
 <ul>
 <li>en <strong>[5-6]</strong>: elegir la codificación UTF-8 para los archivos del proyecto;</li>
@@ -1608,8 +1608,8 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># escribir utf8 en un archivo de texto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># escritura en UTF-8 en un archivo de texto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># no se gestionan las excepciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">file=</span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span>&quot;./data/utf8.txt&quot;<span style="color:#000000">,</span>&quot;w&quot;<span style="color:#000000">,</span>&quot;utf8&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">file.write(</span>&quot;Hélène est partie à Bâle pendant l&#x27;été chez sa grand-mère&quot;<span style="color:#000000">)</span></span></span>
@@ -1632,8 +1632,8 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># iso-8859-1 escribir en un archivo de texto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># escritura en iso-8859-1 en un archivo de texto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># no se gestionan las excepciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">file=</span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span>&quot;./data/iso-8859-1.txt&quot;<span style="color:#000000">,</span>&quot;w&quot;<span style="color:#000000">,</span>&quot;<span style="background-color:#fff2cc">iso-8859-1</span>&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">file.write(</span>&quot;Hélène est partie à Bâle pendant l&#x27;été chez sa grand-mère&quot;<span style="color:#000000">)</span></span></span>
@@ -1642,7 +1642,7 @@
 
 <p>Al abrir el archivo <strong>[data/iso-8859-1]</strong> creado en la línea 6, se obtiene el siguiente resultado:</p>
 <p><img src="images/100000010000040A000000588352856D.png" width="595" height="51" style="width:15.739cm;height:1.339cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000010000040A000000588352856D.png" /></p>
-<p>Como hemos configurado el proyecto para que funcione con archivos UTF-8, PyCharm intentó abrir el archivo <strong>[iso-8859-1.txt]</strong> en UTF-8. Es capaz de detectar que el archivo <strong>[1]</strong> no es el UTF-8. A continuación, propone <strong>[2]</strong> para volver a cargar el archivo con otra codificación:</p>
+<p>Como hemos configurado el proyecto para que funcione con archivos UTF-8, PyCharm intentó abrir el archivo <strong>[iso-8859-1.txt]</strong> en UTF-8. Es capaz de detectar que el archivo <strong>[1]</strong> no es UTF-8. A continuación, propone <strong>[2]</strong> para volver a cargar el archivo con otra codificación:</p>
 <p><img src="images/1000000100000427000000AE9A720C3E.png" width="677" height="111" style="width:17.919cm;height:2.933cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000427000000AE9A720C3E.png" /></p>
 <ul>
 <li>en <strong>[3-5]</strong>: se vuelve a cargar el archivo utilizando una codificación ISO-8859-1;</li>
@@ -1654,10 +1654,10 @@
 <p>Si volvemos a la configuración del proyecto:</p>
 <p><img src="images/10000001000002D10000016B0249FD35.png" width="462" height="233" style="width:12.233cm;height:6.158cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000001000002D10000016B0249FD35.png" /></p>
 <ul>
-<li>vemos que en <strong>[6-7]</strong>, Pycharm ha anotado que el archivo <strong>[iso-8859-1.txt]</strong> debía abrirse con una codificación ISO-8859-1. Se trata, por tanto, de una excepción a la regla <strong>[5]</strong>;
-<span id="refheadingtoc2521272924280206" name="refheadingtoc2521272924280206" class="odt-bookmark-anchor"></span>
-<span id="toc48548960" name="toc48548960" class="odt-bookmark-anchor"></span></li>
+<li>vemos que en <strong>[6-7]</strong>, Pycharm ha señalado que el archivo <strong>[iso-8859-1.txt]</strong> debía abrirse con una codificación ISO-8859-1. Se trata, por tanto, de una excepción a la regla <strong>[5]</strong>;</li>
 </ul>
+<p><span id="refheadingtoc2521272924280206" name="refheadingtoc2521272924280206" class="odt-bookmark-anchor"></span>
+<span id="toc48548960" name="toc48548960" class="odt-bookmark-anchor"></span></p>
 <h2 id="74-script-json_01-gestion-de-un-archivo-json">7.4. <span style="color: #4f81bd"><strong>Script</strong> [json_01]<strong>: gestión de un archivo jSON</strong></span></h2>
 <p>JSON significa <strong>JavaScript</strong> Object Notation. Como su nombre indica, es un modo de representación textual de los objetos del lenguaje Javascript. Lo utilizaremos aquí con objetos Python.</p>
 <p>El archivo jSON gestionado por <strong>[data/in.json]</strong> será el siguiente:</p>
@@ -1671,29 +1671,29 @@
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># leer/escribir un fichero jSON</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># lectura/escritura de un archivo jSON</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">inFile=<span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">outFile=<span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">try<span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># abrir el archivo jSON para lectura</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># apertura del archivo jSON en modo lectura</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    inFile = </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span>&quot;./data/in.json&quot;<span style="color:#000000">, </span>&quot;r&quot;<span style="color:#000000">, </span>&quot;utf8&quot;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferir contenidos a un diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia del contenido a un diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    data = <span style="color:#6f008a">json</span>.load(inFile)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización de los datos leídos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span>f&quot;data={data}, type(data)={type(data)}&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    limites = data<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;limites&#x27;</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span>f&quot;limites={limites}, type(limites)={type(limites)}&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span>f&quot;limites<span style="font-weight:bold">[1]</span>={limites<span style="font-weight:bold">[1]</span>}, type(limites<span style="font-weight:bold">[1]</span>)={type(limites<span style="font-weight:bold">[1]</span>)}&quot;<span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferir el diccionario [data] a un archivo json</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia del diccionario [data] a un archivo json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    outFile = </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span>&quot;./data/out.json&quot;<span style="color:#000000">, </span>&quot;w&quot;<span style="color:#000000">, </span>&quot;utf8&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#6f008a">json</span>.dump(data, outFile)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span>BaseException<span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mostrar el error y salir</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error y se sale</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span>f&quot;L&#x27;erreur suivante s&#x27;est produite : {erreur}&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#6f008a">sys</span>.exit()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">finally<span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cerrar archivos si están abiertos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cierre de los archivos si están abiertos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> inFile:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        inFile.close()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">if</span> outFile:</span></span>
@@ -1704,7 +1704,7 @@
 <ul>
 <li>línea 3: para gestionar JSON, se importa el módulo <strong>[json]</strong>;</li>
 <li>línea 11: vamos a gestionar archivos jSON codificados en UTF-8. Aquí abrimos el archivo <strong>[data/in.json]</strong> con el módulo <strong>[codecs]</strong>;</li>
-<li>línea 13: el método <strong>[json.load]</strong> lee el contenido del archivo jSON y lo asigna a la variable <strong>[data]</strong>. El tipo de esta variable será aquí un diccionario;</li>
+<li>línea 13: el método <strong>[json.load]</strong> lee el contenido del archivo jSON y lo almacena en la variable <strong>[data]</strong>. El tipo de esta variable será aquí un diccionario;</li>
 <li>líneas 15-18: para demostrar que efectivamente se ha obtenido un diccionario de Python, se muestran algunos de sus elementos;</li>
 <li>líneas 20-21: realizamos la operación inversa: el diccionario <strong>[data]</strong> se guarda en un archivo codificado como UTF-8 mediante el método <strong>[json.dump]</strong>;</li>
 <li>líneas 22-25: gestión de posibles excepciones;</li>
@@ -1716,7 +1716,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">data={&#x27;limites&#x27;: <span style="font-weight:bold">[9964, 27519, 73779, 156244, 0]</span>, &#x27;coeffR&#x27;: <span style="font-weight:bold">[0, 0.14, 0.3, 0.41, 0.45]</span>, &#x27;coeffN&#x27;: <span style="font-weight:bold">[0, 1394.96, 5798, 13913.69, 20163.45]</span>, &#x27;PLAFOND_QF_DEMI_PART&#x27;: 1551, &#x27;PLAFOND_REVENUS_CELIBATAIRE_POUR_REDUCTION&#x27;: 21037, &#x27;PLAFOND_REVENUS_COUPLE_POUR_REDUCTION&#x27;: 42074, &#x27;VALEUR_REDUC_DEMI_PART&#x27;: 3797, &#x27;PLAFOND_DECOTE_CELIBATAIRE&#x27;: 1196, &#x27;PLAFOND_DECOTE_COUPLE&#x27;: 1970, &#x27;PLAFOND_IMPOT_COUPLE_POUR_DECOTE&#x27;: 2627, &#x27;PLAFOND_IMPOT_CELIBATAIRE_POUR_DECOTE&#x27;: 1595, &#x27;ABATTEMENT_DIXPOURCENT_MAX&#x27;: 12502, &#x27;ABATTEMENT_DIXPOURCENT_MIN&#x27;: 437}, <span style="background-color:#fff2cc">type(data)=&lt;class &#x27;dict&#x27;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">limites=<span style="font-weight:bold">[9964, 27519, 73779, 156244, 0]</span>, <span style="background-color:#fff2cc">type(limites)=&lt;class &#x27;list&#x27;&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">limites<span style="font-weight:bold">[1]</span>=27519, type(limites<span style="font-weight:bold">[1]</span>)=<span style="background-color:#fff2cc">&lt;class &#x27;int&#x27;&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
@@ -1736,26 +1736,26 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># diccionario</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">data = {</span><span style="color:#a31515">&#x27;marié&#x27;</span><span style="color:#000000">: </span><span style="color:#a31515">&#x27;oui&#x27;</span><span style="color:#000000">, </span><span style="color:#a31515">&#x27;impôt&#x27;</span><span style="color:#000000">: 1340}</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># escribir un archivo jSON</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># escritura de un archivo jSON</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">out_file1 = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">out_file2 = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferir el diccionario [data] a un archivo json</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia del diccionario [data] a un archivo json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    out_file1 = </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span><span style="color:#a31515">&quot;./data/out1.json&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;w&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;utf8&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="background-color:#fff2cc;color:#6f008a">json</span><span style="background-color:#fff2cc;color:#000000">.dump</span><span style="color:#000000">(data, out_file1, ensure_ascii=</span><span style="color:#0000ff">True</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferir el diccionario [data] a un archivo json</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia del diccionario [data] a un archivo json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    out_file2 = </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span><span style="color:#a31515">&quot;./data/out2.json&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;w&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;utf8&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">json</span><span style="color:#000000">.dump(data, out_file2, ensure_ascii=</span><span style="color:#0000ff">False</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mostrar el error y salir</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error y se sale</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur suivante s&#x27;est produite : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cerrar archivos si están abiertos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cierre de los archivos si están abiertos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> out_file1:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        out_file1.close()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> out_file2:</span></span></span>
@@ -1772,8 +1772,8 @@
 <p>Estos son los dos archivos obtenidos:</p>
 <p><img src="images/1000000100000378000000B9490980DB.png" width="585" height="122" style="width:15.49cm;height:3.226cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000378000000B9490980DB.png" /></p>
 <ul>
-<li>En el archivo <strong>[out1.json]</strong>, los caracteres acentuados se han sustituido por una serie de <strong>caracteres</strong> que representan su código UTF-8. A veces se dice que se han «escapado». Técnicamente, en el binario de <strong>[out1.json]</strong>, para el carácter é de <strong>[marié]</strong> se encuentran sucesivamente los códigos binarios UTF-8 de los 6 caracteres <strong>[\u00e9]</strong>;</li>
-<li>en el archivo <strong>[out2.json]</strong>, los caracteres acentuados se han dejado tal cual. Esto significa que en el binario de <strong>[out2.json]</strong> estos caracteres están representados por su código <strong>binario</strong> UTF-8 (por lo tanto, un solo código UTF-8 en lugar de 6 para out1). Para el carácter é de <strong>[marié]</strong>, se encontrará así el código binario <strong>[00e9]</strong> en 4 bytes;</li>
+<li>en el archivo <strong>[out1.json]</strong>, los caracteres acentuados se han sustituido por una serie de <strong>caracteres</strong> que representan su código UTF-8. A veces se dice que han sido «escapados». Técnicamente, en el binario de <strong>[out1.json]</strong>, encontramos para el carácter é de <strong>[marié]</strong> sucesivamente los códigos binarios UTF-8 de los 6 caracteres <strong>[\u00e9]</strong>;</li>
+<li>en el archivo <strong>[out2.json]</strong>, los caracteres acentuados se han dejado tal cual. Esto significa que en el binario de <strong>[out2.json]</strong> estos caracteres están representados por su código <strong>binario</strong> UTF-8 (por lo tanto, un solo código UTF-8 en lugar de 6 para out1). Para el carácter é de <strong>[marié]</strong>, encontraremos así el código binario <strong>[00e9]</strong> en 4 bytes;</li>
 <li>es el valor del parámetro <strong>[ensure_ascii]</strong> del método <strong>[json.dump]</strong> el que determina el formato utilizado;</li>
 </ul>
 <p>Algunas aplicaciones utilizan UTF-8 «escapado» para sus archivos jSON. En ese caso, se debe utilizar el valor <strong>[ensure_ascii=True]</strong>. Este valor es, de hecho, el valor por defecto. Por lo tanto, si no se utiliza el parámetro <strong>[ensure_ascii],</strong> se trabajará con archivos jSON y UTF-8 «escapados».</p>
@@ -1783,32 +1783,32 @@
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># diccionario</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">data = {<span style="color:#a31515">&#x27;marié&#x27;</span>: <span style="color:#a31515">&#x27;oui&#x27;</span>, <span style="color:#a31515">&#x27;impôt&#x27;</span>: 1340}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># relectura de archivos jSON</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># revisión de los archivos jSON</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">in_file1 = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">in_file2 = </span><span style="color:#0000ff">None</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferir el archivo jSON 1 a un diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia del archivo jSON 1 a un diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    in_file1 = </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span><span style="color:#a31515">&quot;./data/out1.json&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;r&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;utf8&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    dico1 = </span><span style="color:#6f008a">json</span><span style="color:#000000">.load(in_file1)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mostrar</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;dico1={dico1}&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferir el archivo jSON 2 a un diccionario</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># transferencia del archivo jSON 2 a un diccionario</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    in_file2 = </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(</span><span style="color:#a31515">&quot;./data/out2.json&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;r&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;utf8&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    dico2 = </span><span style="color:#6f008a">json</span><span style="color:#000000">.load(in_file2)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mostrar</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># visualización</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;dico2={dico2}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mostrar el error y salir</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se muestra el error y se sale</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur suivante s&#x27;est produite : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.exit()</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">finally</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cerrar archivos si están abiertos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># cierre de los archivos si están abiertos</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> in_file1:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        in_file1.close()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> in_file2:</span></span></span>

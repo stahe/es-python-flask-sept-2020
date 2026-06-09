@@ -1386,14 +1386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1557,7 +1557,7 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># se ejecuta un módulo importado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">imported</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># uso de la variable x en el módulo importado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># uso de la variable x del módulo importado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">print(</span><span style="color:#6f008a">imported</span><span style="color:#000000">.x)</span></span></span>
 </code></pre></div>
 
@@ -1570,13 +1570,13 @@
 <li>línea 4: se utiliza la variable x del módulo importado;</li>
 </ul>
 <p>En PyCharm, se señala un error:</p>
-<p>En <strong>[1]</strong>, PyCharm indica que no reconoce el módulo <strong>[imported]</strong>. En términos técnicos, esto significa que la carpeta que contiene el módulo <strong>[imported]</strong> no se encuentra en el Python Path de PyCharm. Python Path es el conjunto de carpetas en las que se buscan los módulos importados. Para resolver este problema, basta con declarar <strong>[Sources root] como</strong> la carpeta en la que se encuentra el módulo <strong>[imported]</strong>, en este caso la carpeta <strong>[import/01]</strong>:</p>
+<p>En <strong>[1]</strong>, PyCharm indica que no reconoce el módulo <strong>[imported]</strong>. En términos técnicos, esto significa que la carpeta que contiene el módulo <strong>[imported]</strong> no se encuentra en el Python Path de PyCharm. El Python Path es el conjunto de carpetas en las que se buscan los módulos importados. Para resolver este problema, basta con declarar <strong>[Sources root] como</strong> la carpeta en la que se encuentra el módulo <strong>[imported]</strong>, en este caso la carpeta <strong>[import/01]</strong>:</p>
 <p><img src="images/1000000000000383000000F22A24F5ED.png" width="316" height="85" style="width:8.37cm;height:2.252cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000383000000F22A24F5ED.png" /></p>
 <p><img src="images/1000000000000216000002A7BAF59978.png" width="233" height="297" style="width:6.172cm;height:7.848cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000216000002A7BAF59978.png" /></p>
 <p>Tras esta operación, la carpeta <strong>[import/01]</strong> se incluye en el Python Path de Pycharm y el error desaparece:</p>
 <p><img src="images/1000000000000375000000E9BB9A2FCE.png" width="386" height="102" style="width:10.209cm;height:2.688cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000375000000E9BB9A2FCE.png" /></p>
 <ul>
-<li>En <strong>[1]</strong>, la carpeta <strong>[01]</strong> ha cambiado de color;</li>
+<li>en <strong>[1]</strong>, la carpeta <strong>[01]</strong> ha cambiado de color;</li>
 <li>en <strong>[2-3]</strong>, ya no hay ningún error;</li>
 </ul>
 <p>Los resultados de la ejecución son los siguientes:</p>
@@ -1598,9 +1598,9 @@
 <p>De este ejemplo se desprende el importante concepto de que un módulo (o un script) importado se <strong>ejecuta</strong>.</p>
 <p>El script <strong>[main_02]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importar la variable x del módulo importado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se importa la variable x del módulo importado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">imported</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> x</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># se visualiza</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se muestra</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(x)</span></span>
 </code></pre></div>
 
@@ -1621,9 +1621,9 @@
 </code></pre></div></td></tr></table></div>
 <p>El script <strong>[main_03]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importamos todo lo que es visible desde el módulo importado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se importa todo lo que es visible del módulo importado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">imported</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> *</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># utilizar la variable x en el módulo importado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se utiliza la variable x del módulo importado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(x)</span></span>
 </code></pre></div>
 
@@ -1641,10 +1641,10 @@
 </code></pre></div></td></tr></table></div>
 <p>El script <strong>[main_04]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importar la variable x del módulo importado</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># y cambiarle el nombre a y</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se importa la variable x del módulo importado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># y se renombra como y</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">imported</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> x </span><span style="color:#0000ff">as</span><span style="color:#000000"> y</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># visualizar la variable y</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se muestra la variable y</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">print(y) </span></span>
 </code></pre></div>
 
@@ -1662,9 +1662,9 @@
 <p>El módulo importado define una función, algo muy habitual.</p>
 <p>El script <strong>[main_01]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importar</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># import</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">module1</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># rendimiento f1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución f1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">module1</span><span style="color:#000000">.f1()</span></span></span>
 </code></pre></div>
 
@@ -1683,12 +1683,12 @@
 </code></pre></div></td></tr></table></div>
 <p><strong>Nota</strong>: Para evitar que PyCharm señale un error en la importación de la línea 2, hay que colocar la carpeta que contiene <strong>[module1]</strong> dentro de <strong>[Sources Root]</strong> de PyCharm:</p>
 <p><img src="images/1000000000000130000000FE1D0C40DC.png" width="105" height="88" style="width:2.79cm;height:2.332cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000130000000FE1D0C40DC.png" /></p>
-<p>En <strong>[1]</strong>, la carpeta <strong>[02]</strong> colocada dentro de <strong>[Sources Root]</strong> se ha vuelto azul. Cabe señalar que el error señalado no impide aquí la correcta ejecución de los scripts. De hecho, al ejecutar el script <strong>[main_0x]</strong>, la carpeta del script se coloca automáticamente en el Python Path. De este modo, se encuentra <strong>[module1]</strong>. A partir de ahora, cuando en una captura de pantalla una carpeta aparece en azul, significa que se ha colocado en <strong>[Sources Root]</strong> de PyCharm.</p>
+<p>En <strong>[1]</strong>, la carpeta <strong>[02],</strong> que se encuentra dentro de <strong>[Sources Root],</strong> aparece en azul. Cabe señalar que el error señalado no impide aquí la correcta ejecución de los scripts. De hecho, al ejecutar el script <strong>[main_0x]</strong>, la carpeta del script se coloca automáticamente en el Python Path. De este modo, se encuentra <strong>[module1]</strong>. A partir de ahora, cuando en una captura de pantalla una carpeta aparece en azul, significa que se ha colocado en los <strong>[Sources Root]</strong> de PyCharm.</p>
 <p>El script <strong>[main_02]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importar</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">module1</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> f1</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># rendimiento f1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución f1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f1()</span></span>
 </code></pre></div>
 
@@ -1700,7 +1700,7 @@
 <p><span id="toc48548985" name="toc48548985" class="odt-bookmark-anchor"></span></p>
 <h2 id="93-scripts-import_03">9.3. <span style="color: #4f81bd"><strong>Scripts</strong> [import_03]</span></h2>
 <p><img src="images/1000000000000127000001374B92EB8C.png" width="102" height="108" style="width:2.709cm;height:2.858cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000127000001374B92EB8C.png" /></p>
-<p><strong>Nota</strong>: <strong>[03]</strong> se encuentra en <strong>[Sources Root]</strong> del proyecto.</p>
+<p><strong>Nota</strong>: <strong>[03]</strong> se encuentra en los <strong>[Sources Root]</strong> del proyecto.</p>
 <p>Los nuevos scripts importarán el módulo <strong>[module2],</strong> que no se encuentra en la misma carpeta que ellos.</p>
 <p>El script <strong>[module2]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
@@ -1714,7 +1714,7 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importación del módulo Class2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">dir1</span><span style="color:#000000">.</span><span style="color:#6f008a">module2</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># rendimiento f2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">dir1</span><span style="color:#000000">.module2.f2()</span></span></span>
 </code></pre></div>
 
@@ -1734,22 +1734,22 @@
 <p>Línea 2, el resultado de la función <strong>[f2]</strong>.</p>
 <p>El script <strong>[main_02]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importar el módulo dir1.module2 y renombrarlo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># importación del módulo dir1.module2, al que se le cambia el nombre</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">dir1</span><span style="color:#000000">.</span><span style="color:#6f008a">module2</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> </span><span style="color:#6f008a">module2</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># rendimiento f2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución de f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">module2</span><span style="color:#000000">.f2()</span></span></span>
 </code></pre></div>
 
 <p>Línea 2: se renombra el módulo <strong>[dir1.module]</strong> para simplificar la escritura de la línea 4.</p>
 <p>El script <strong>[main_03]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importar la función f2 del módulo dir1.module2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># importación de la función f2 del módulo dir1.module2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">dir1</span><span style="color:#000000">.</span><span style="color:#6f008a">module2</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> f2</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># rendimiento f2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución de f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f2()</span></span>
 </code></pre></div>
 
-<p>Esta vez, en la línea 2, solo importamos la función <strong>[f2],</strong> que pasa a ser una función del script <strong>[main_03]</strong> (línea 4).</p>
+<p>Esta vez, en la línea 2, solo se importa la función <strong>[f2],</strong> que pasa a ser una función del script <strong>[main_03]</strong> (línea 4).</p>
 <p>Todos estos scripts funcionan tanto en el contexto PyCharm como en el de una consola de Python. La razón es que, en ambos casos, la carpeta del script ejecutado, en este caso la carpeta <strong>[03],</strong> forma parte del Python Path. Por lo tanto, se encuentra la carpeta <strong>[dir1/module2]</strong>.</p>
 <p><span id="toc48548986" name="toc48548986" class="odt-bookmark-anchor"></span></p>
 <h2 id="94-scripts-import_04">9.4. <span style="color: #4f81bd"><strong>Scripts</strong> [import_04]</span></h2>
@@ -1765,7 +1765,7 @@
 <p>El segundo módulo importado es <strong>[module4]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">from<span style="color:#000000"> </span><span style="color:#6f008a">module3</span><span style="color:#000000"> </span>import<span style="color:#000000"> f3</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># una función</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">def<span style="color:#000000"> f4():</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    f3()</span></span>
@@ -1778,14 +1778,14 @@
 </ul>
 <p>El script principal <strong>[main_01]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importar módulo4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se importa el módulo 4</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">module4</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> f4</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># rendimiento f4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución f4</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f4()</span></span>
 </code></pre></div>
 
 <ul>
-<li>En la línea 2, se importa el módulo <strong>[module4]</strong>. Este es visible porque se ha colocado su carpeta <strong>[dir2]</strong> dentro de <strong>[Sources Root]</strong> de PyCharm;</li>
+<li>En la línea 2, se importa el módulo <strong>[module4]</strong>. Este es visible porque se ha colocado su carpeta <strong>[dir2]</strong> en <strong>[Sources Root]</strong> de PyCharm;</li>
 <li>línea 4: ejecución de la función <strong>[f4]</strong> de <strong>[module4]</strong>;</li>
 </ul>
 <p>Los resultados de la ejecución de <strong>[main_01]</strong> en PyCharm son los siguientes:</p>
@@ -1827,22 +1827,22 @@
 <li>en <strong>[import/04/dir1]</strong> y <strong>[import/05/dir1]</strong> para <strong>[module3]</strong>;</li>
 <li>en <strong>[import/04/dir2]</strong> y <strong>[import/05/dir2]</strong> para <strong>[module4]</strong>;</li>
 </ul>
-<p>Entonces se pueden extraer <strong>[import/04/dir1]</strong> y <strong>[import/04/dir2]</strong> de <strong>[Sources Root]</strong> del proyecto PyCharm. Resulta que, en este caso, <strong>[import/05/dir1]</strong> es una copia de <strong>[import/04/dir1]</strong> (lo mismo ocurre con <strong>[dir2]</strong>) y, por lo tanto, no hay ningún problema. No obstante, cabe señalar que, dentro del propio PyCharm, hay que prestar atención a la lista de carpetas de <strong>[Sources Root]</strong> para evitar conflictos.</p>
+<p>Entonces se pueden extraer <strong>[import/04/dir1]</strong> y <strong>[import/04/dir2]</strong> de <strong>los [Sources Root]</strong> del proyecto PyCharm. Resulta que, en este caso, <strong>[import/05/dir1]</strong> es una copia de <strong>[import/04/dir1]</strong> (lo mismo ocurre con <strong>[dir2]</strong>) y, por lo tanto, no hay ningún problema. No obstante, cabe señalar que, dentro del propio PyCharm, hay que prestar atención a la lista de carpetas de <strong>[Sources Root]</strong> para evitar conflictos.</p>
 <p>El script <strong>[main_01]</strong> queda así:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># modificar el sys.path para incluir las carpetas</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># que contiene las clases que deben importarse</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se modifica el sys.path para incluir las carpetas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># que contienen las clases que se van a importar</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">sys</span><span style="color:#000000">.path.append(</span><span style="color:#a31515">&quot;.&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">sys</span><span style="color:#000000">.path.append(</span><span style="color:#a31515">&quot;./dir1&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">sys</span><span style="color:#000000">.path.append(</span><span style="color:#a31515">&quot;./dir2&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># importar módulo4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se importa el módulo 4</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">from<span style="color:#000000"> </span><span style="color:#6f008a">module4</span><span style="color:#000000"> </span>import<span style="color:#000000"> f4</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># rendimiento f4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución f4</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f4()</span></span>
 </code></pre></div>
 
-<p>Intentamos resolver el problema del Python Path. Queremos uno que funcione tan bien en PyCharm como en un terminal de Python. Para ello, lo arreglaremos nosotros mismos.</p>
+<p>Estamos tratando de resolver el problema del Python Path. Queremos uno que funcione igual de bien en PyCharm que en un terminal de Python. Para ello, lo vamos a arreglar nosotros mismos.</p>
 <ul>
 <li>Líneas 4-6: añadimos las carpetas <strong>[., ./dir1, ./dir2]</strong> en el Python Path. Para que esto funcione, es necesario que la carpeta actual en el momento de la ejecución sea la carpeta <strong>[import/05]</strong>. Esto será así en PyCharm, pero no necesariamente en un terminal de Python, como veremos;</li>
 <li>línea 8: importamos <strong>[module4]</strong>. Tras lo que acabamos de hacer, debería encontrarse en <strong>[./dir2]</strong>;</li>
@@ -1869,7 +1869,7 @@
 <p>Ahora subamos un nivel en el árbol de <strong>[import/05]</strong>:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content">(venv) C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\import\05&gt;<span style="background-color:#fff2cc">cd ..</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">(venv) C:\Data\st-2020\dev\python\cours-2020\python3-flask-2020\<span style="background-color:#fff2cc">import</span>&gt;python <span style="background-color:#fff2cc">05/main_01.py</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Traceback (most recent call last):</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  File &quot;05/main_01.py&quot;, line 8, in &lt;module&gt;</span></span>
@@ -1878,7 +1878,7 @@
 </code></pre></div>
 
 <ul>
-<li>línea 2, cuando se ejecuta <strong>[main_01]</strong> ya no estamos en la carpeta <strong>[import/05],</strong> sino en <strong>[import]</strong>. Sin embargo, hemos escrito:</li>
+<li>Línea 2: cuando se ejecuta <strong>[main_01]</strong>, ya no estamos en la carpeta <strong>[import/05],</strong> sino en <strong>[import]</strong>. Sin embargo, hemos escrito:</li>
 </ul>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">sys</span>.path.append(<span style="color:#a31515">&quot;.&quot;</span>)</span></span>
@@ -1904,22 +1904,22 @@
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">codecs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"># archivo de configuración</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">config_filename=</span><span style="color:#a31515">&quot;C:/Data/st-2020/dev/python/cours-2020/python3-flask-2020/import/05/config.json&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># leer el fichero de configuración json</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># lectura del archivo de configuración json</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">with<span style="color:#000000"> </span><span style="color:#6f008a">codecs</span><span style="color:#000000">.open(config_filename, </span><span style="color:#a31515">&quot;r&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;utf-8&quot;</span><span style="color:#000000">) </span>as<span style="color:#000000"> file:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    config = </span><span style="color:#6f008a">json</span><span style="color:#000000">.load(file)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># modificación de sys.path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># modificación del sistema path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">for<span style="color:#000000"> directory </span>in<span style="color:#000000"> config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;dependencies&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#6f008a">sys</span><span style="color:#000000">.path.append(directory)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># importar módulo4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se importa el módulo 4</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">from<span style="color:#000000"> </span><span style="color:#6f008a">module4</span><span style="color:#000000"> </span>import<span style="color:#000000"> f4</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># rendimiento f4</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># ejecución de F4</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f4()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 </code></pre></div>
 
 <ul>
@@ -1964,36 +1964,36 @@
 <li>rutas absolutas, líneas 7-8;</li>
 <li>rutas relativas, líneas 3-6. Son relativas a la raíz de la línea 2. Así, cuando el proyecto cambie de ubicación, solo habrá que modificar esta línea;</li>
 </ul>
-<p>El script <strong>[utils.py]</strong> utiliza el archivo <strong>[config.json]</strong> y genera el Python Path:</p>
+<p>El script <strong>[utils.py]</strong> utiliza el archivo <strong>[config.json]</strong> y genera el archivo Python Path:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span> codecs</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> json</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> os</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import<span style="color:#000000"> sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># configuración de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># configuración de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> config_app(config_filename: str) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># config_filename: nombre del fichero de configuración</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># dejamos que suban las excepciones</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># utilizando el archivo de configuración</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># config_filename: nombre del archivo de configuración</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se permite que se propaguen las excepciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># procesamiento del archivo de configuración</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">with</span> codecs.open(config_filename, <span style="color:#a31515">&quot;r&quot;</span>, <span style="color:#a31515">&quot;utf-8&quot;</span>) <span style="color:#0000ff">as</span> file:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        config = json.load(file)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># añadir dependencias a sys.path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se añaden las dependencias al sys.path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    rootDir = config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;rootDir&#x27;</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># añadir las dependencias relativas del proyecto al syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se añaden las dependencias relativas del proyecto a la ruta del sistema</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">for</span> directory <span style="color:#0000ff">in</span> config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;relativeDependencies&#x27;</span><span style="font-weight:bold">]</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># añadir la dependencia al principio del syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se añade la dependencia al principio de la ruta del sistema</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        sys.path.insert(<span style="color:#098658">0</span>, <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{rootDir}<span style="color:#a31515">/</span>{directory}<span style="color:#a31515">&quot;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># añadir las dependencias absolutas del proyecto al syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se añaden las dependencias absolutas del proyecto a la ruta del sistema</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">for</span> directory <span style="color:#0000ff">in</span> config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;absoluteDependencies&#x27;</span><span style="font-weight:bold">]</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># añadir la dependencia al principio del syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se añade la dependencia al principio de la ruta del sistema</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        sys.path.insert(<span style="color:#098658">0</span>, directory)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># devuelve el diccionario de configuración</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se genera el diccionario de configuración</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> config</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># del script ejecutado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># carpeta del script ejecutado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> get_scriptdir():</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> os.path.dirname(os.path.abspath(__file__))</span></span>
 </code></pre></div>
@@ -2001,9 +2001,9 @@
 <ul>
 <li>línea 8: la función <strong>[config_app]</strong> recibe como parámetro el nombre del archivo de configuración;</li>
 <li>líneas 12-14: el archivo de configuración se utiliza para crear el diccionario <strong>[config]</strong>;</li>
-<li>línea 20: <strong>[sys.path]</strong> es la lista de carpetas de Python Path;</li>
-<li>líneas 17-20: las dependencias relativas del archivo de configuración se añaden al archivo Python Path. Se añaden al principio de la tabla <strong>[sys.path]</strong>, línea 20. De hecho, cuando Python busca un módulo, explora las carpetas del <strong>[sys.path]</strong> en orden. Sin embargo, en este documento, los módulos con los mismos nombres se encontrarán en carpetas diferentes del <strong>[sys.path]</strong>. Al colocar las dependencias de la aplicación al principio de la tabla <strong>[sys.path]</strong>, nos aseguramos de que estas se exploren antes que otras carpetas de <strong>[sys.path]</strong> que podrían contener módulos con los mismos nombres;</li>
-<li>líneas 21-24: se añaden las dependencias absolutas del archivo de configuración al Python Path;</li>
+<li>línea 20: <strong>[sys.path]</strong> es la lista de carpetas del Python Path;</li>
+<li>líneas 17-20: las dependencias relativas del archivo de configuración se añaden al Python Path. Se añaden al principio de la tabla <strong>[sys.path]</strong>, línea 20. De hecho, cuando Python busca un módulo, explora las carpetas de <strong>[sys.path]</strong> en orden. Sin embargo, en este documento, los módulos con los mismos nombres se encontrarán en carpetas diferentes de <strong>[sys.path]</strong>. Al colocar las dependencias de la aplicación al principio de la tabla <strong>[sys.path]</strong>, nos aseguramos de que estas se explorarán antes que otras carpetas de <strong>[sys.path]</strong> que podrían contener módulos con los mismos nombres;</li>
+<li>líneas 21-24: las dependencias absolutas del archivo de configuración se añaden al Python Path;</li>
 <li>línea 26: se devuelve la configuración de la aplicación;</li>
 <li>líneas 29-30: la función <strong>[get_scriptdir]</strong> devuelve el nombre absoluto de la carpeta del script que se está ejecutando (aquella en la que se encuentra la llamada a la función);</li>
 </ul>
@@ -2011,27 +2011,27 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">utils</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> config_app</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> affiche_path(</span><span style="color:#808080">msg</span><span style="color:#000000">: </span><span style="color:#2b91af">str</span><span style="color:#000000">):</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># mensaje</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;{msg}------------------------------&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># sys.path</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">for</span><span style="color:#000000"> path </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span><span style="color:#000000">.path:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        print(path)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mano -------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># main -------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># el sys.path está configurado</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># sys.path está configurado</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    affiche_path(</span><span style="color:#a31515">&quot;avant....&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    config = config_app(</span><span style="color:#a31515">f&quot;{get_scriptdir()}/config.json&quot;</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    affiche_path(</span><span style="color:#a31515">&quot;après....&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># importar módulo4</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># se importa el módulo 4</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">module4</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> f4</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># rendimiento f4</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000"># ejecución f4</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    f4()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    print(</span><span style="color:#a31515">f&quot;L&#x27;erreur suivante s&#x27;est produite : {erreur}&quot;</span><span style="color:#000000">)</span></span></span>
@@ -2043,7 +2043,7 @@
 <li>línea 4: se importa la función <strong>[config_app]</strong>. Cabe señalar que, dado que <strong>[utils]</strong> y <strong>[main]</strong> se encuentran en la misma carpeta, este <strong>[import]</strong> funciona siempre. De hecho, la carpeta del script principal se añade automáticamente al Python Path;</li>
 <li>líneas 7-12: la función <strong>[affiche_path]</strong> muestra la lista de carpetas del Python Path;</li>
 <li>línea 19: se configura la aplicación. Tenga en cuenta que se pasa a la función <strong>[config_app]</strong> el nombre absoluto del archivo de configuración. Tras esta instrucción, se ha reconstruido el Python Path;</li>
-<li>línea 22: se importa <strong>[module4]</strong>. Gracias a la reconstrucción del Python Path, se encontrará este módulo;</li>
+<li>línea 22: se importa <strong>[module4]</strong>. Gracias a la reconstrucción de Python Path, se encontrará este módulo;</li>
 <li>línea 24: se ejecuta la función  <strong>[f4]</strong>;</li>
 </ul>
 <p>En el contexto PyCharm, los resultados de la ejecución son los siguientes:</p>
@@ -2078,13 +2078,13 @@
 <span class="odt-code-line"><span class="odt-code-line-content">f3</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f4</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">done</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">Process finished with exit code 0</span></span>
 </code></pre></div>
 
 <p><strong>Comentarios</strong></p>
 <ul>
-<li>líneas 2-13: el Python Path de PyCharm. En él se encuentran todas las carpetas incluidas en los <strong>[Sources Root]</strong> del proyecto;</li>
+<li>líneas 2-13: el Python Path de PyCharm. En él se encuentran todas las carpetas incluidas en el <strong>[Sources Root]</strong> del proyecto;</li>
 <li>líneas 14-29: el Python Path creado por la función <strong>[config_app]</strong>. En las líneas 15-16 se encuentran las dos dependencias que hemos añadido;</li>
 <li>líneas 22-27: las carpetas del sistema del intérprete de Python que ha ejecutado el script;</li>
 <li>líneas 28-29: la ejecución se desarrolla con normalidad;</li>
@@ -2125,10 +2125,10 @@
 <p>Mejoramos la solución anterior de dos maneras:</p>
 <ul>
 <li>sustituimos el archivo de configuración <strong>[config.json]</strong> por un script <strong>[config.py]</strong>. De hecho, el archivo jSON plantea un problema importante: no se puede comentar. El diccionario <strong>[config.json]</strong> puede sustituirse por un diccionario de Python, que tiene la ventaja de que se le pueden añadir comentarios;</li>
-<li>utilizamos un módulo visible para todos los proyectos de Python de la máquina;
-<span id="toc48548990" name="toc48548990" class="odt-bookmark-anchor"></span>
-<span id="installationdunmodule" name="installationdunmodule" class="odt-bookmark-anchor"></span></li>
+<li>utilizamos un módulo visible para todos los proyectos de Python de la máquina;</li>
 </ul>
+<p><span id="toc48548990" name="toc48548990" class="odt-bookmark-anchor"></span>
+<span id="installationdunmodule" name="installationdunmodule" class="odt-bookmark-anchor"></span></p>
 <h3 id="971-instalacion-de-un-modulo-de-ambito-de-maquina">9.7.1. <span style="color: #4f81bd">Instalación de un módulo de ámbito de máquina</span></h3>
 <p><img src="images/1000000100000128000000D56ECC7998.png" width="105" height="75" style="width:2.769cm;height:1.993cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000100000128000000D56ECC7998.png" /></p>
 <p>Arriba, creamos una carpeta <strong>[packages/myutils]</strong> en el proyecto PyCharm (los nombres no importan).</p>
@@ -2137,37 +2137,37 @@
 <span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">sys</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">os</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> set_syspath(absolute_dependencies: list):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># absolute_dependencies: una lista de nombres absolutos de carpetas</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># añadir las dependencias absolutas del proyecto al syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># absolute_dependencies: una lista de nombres absolutos de carpetas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se añaden al syspath las dependencias absolutas del proyecto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">for</span> directory <span style="color:#0000ff">in</span> absolute_dependencies:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># comprobamos que el archivo existe</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se comprueba la existencia de la carpeta</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        existe = os.path.exists(directory) <span style="color:#0000ff">and</span> os.path.isdir(directory)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> <span style="color:#0000ff">not</span> existe:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se levanta una excepción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se lanza una excepción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> BaseException(</span><span style="color:#0000ff">f</span>&quot;<span style="font-weight:bold">[set_syspath]</span> le dossier du Python Path <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#000000">{directory}</span><span style="font-weight:bold">]</span> n&#x27;existe pas&quot;<span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">else</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># añadir la carpeta al principio del syspath</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># se añade la carpeta al principio de la ruta del sistema</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            sys.path.insert(<span style="color:#098658">0</span>, directory)</span></span>
 </code></pre></div>
 
 <ul>
-<li>líneas 6-18: la función <strong>[set_syspath]</strong> crea un Python Path con la lista de carpetas que se le pasan como parámetro;</li>
+<li>líneas 6-18: la función <strong>[set_syspath]</strong> crea un archivo Python Path con la lista de carpetas que se le pasan como parámetro;</li>
 <li>líneas 12-15: se comprueba que existe la carpeta que se va a incluir en el Python Path;</li>
 </ul>
-<p>El script <strong>[__init.py__]</strong> (dos guiones bajos delante y detrás del nombre. Este es obligatorio) es el siguiente:</p>
+<p>El script <strong>[__init.py__]</strong> (dos guiones bajos delante y detrás del nombre; este es obligatorio) es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> .<span style="color:#6f008a">myutils</span> <span style="color:#0000ff">import</span> set_syspath</span></span>
 </code></pre></div>
 
-<p>Se importa la función <strong>[set_syspath]</strong> del script <strong>[myutils]</strong>. La notación <strong>[.myutils]</strong> designa la ruta <strong>[./myutils]</strong>, es decir, el script <strong>[myutils]</strong> que se encuentra en la misma carpeta que <strong>[__init.py]</strong>. Se podría haber utilizado la notación <strong>[myutils]</strong>. Sin embargo, vamos a crear un módulo <strong>[myutils]</strong> de ámbito de máquina. Por lo tanto, la notación <strong>[from myutils import set_syspath]</strong> resultaría ambigua. ¿Se trata de importar el script <strong>[myutils]</strong> de la carpeta actual o el script <strong>[myutils]</strong> de ámbito de máquina? La notación <strong>[.myutils]</strong> elimina esta ambigüedad.</p>
+<p>Se importa la función <strong>[set_syspath]</strong> del script <strong>[myutils]</strong>. La notación <strong>[.myutils]</strong> designa la ruta <strong>[./myutils]</strong>, por lo que el script <strong>[myutils]</strong> se encuentra en la misma carpeta que <strong>[__init.py]</strong>. Se podría haber utilizado la notación <strong>[myutils]</strong>. Sin embargo, vamos a crear un módulo <strong>[myutils]</strong> de ámbito de máquina. Por lo tanto, la notación <strong>[from myutils import set_syspath]</strong> resultaría ambigua. ¿Se trata de importar el script <strong>[myutils]</strong> de la carpeta actual o el script <strong>[myutils]</strong> de ámbito de máquina? La notación <strong>[.myutils]</strong> elimina esta ambigüedad.</p>
 <p>El script <strong>[setup.py]</strong> (también en este caso el nombre viene impuesto) es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> setuptools <span style="color:#0000ff">import</span> setup</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">setup(name=<span style="color:#a31515">&#x27;myutils&#x27;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      version=<span style="color:#a31515">&#x27;0.1&#x27;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">      description=<span style="color:#a31515">&#x27;Utilitaire fixant le Python Path&#x27;</span>,</span></span>
@@ -2210,20 +2210,20 @@
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span> configure():</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">import</span> os</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># nombre absoluto de la carpeta del script de configuración</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># nombre absoluto de la carpeta del script de configuración</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    script_dir = os.path.dirname(os.path.abspath(__file__))</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># rutas absolutas de las carpetas para poner en el syspath</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># rutas absolutas de las carpetas que se deben incluir en el syspath</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    absolute_dependencies = <span style="font-weight:bold">[</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># archivos locales</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#008000"># carpetas locales</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">/dir1&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">        </span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{script_dir}</span><span style="font-weight:bold;color:#a31515">/dir2&quot;</span><span style="font-weight:bold">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    ]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># actualizar syspath</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># actualización de syspath</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">from</span> myutils <span style="color:#0000ff">import</span> set_syspath</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    set_syspath(absolute_dependencies)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># devuelve el config</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000"># se devuelve el config</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">return</span> {}</span></span>
 </code></pre></div>
 
@@ -2232,21 +2232,21 @@
 <li>líneas 7-10: el diccionario que antes estaba en <strong>[config.json]</strong>;</li>
 <li>líneas 9-10: como estamos en un script, podemos obtener directamente los nombres absolutos de las carpetas <strong>[dir1, dir2]</strong>;</li>
 <li>líneas 12-14: utilizamos la función <strong>[set_syspath]</strong> del módulo <strong>[myutils]</strong> que acabamos de crear para definir el Python Path de la configuración;</li>
-<li>línea 20: devolvemos el diccionario de la configuración de la aplicación. En este caso, está vacío;
-<span id="toc48548992" name="toc48548992" class="odt-bookmark-anchor"></span></li>
+<li>línea 20: devolvemos el diccionario de la configuración de la aplicación. En este caso, está vacío;</li>
 </ul>
+<p><span id="toc48548992" name="toc48548992" class="odt-bookmark-anchor"></span></p>
 <h3 id="973-el-script-mainpy">9.7.3. <span style="color: #4f81bd"><strong>El script</strong> [main.py]</span></h3>
 <p>El script principal <strong>[main]</strong> es el siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># configurar la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># se configura la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> </span><span style="color:#6f008a">config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#6f008a">config</span><span style="color:#000000"> = </span><span style="color:#6f008a">config</span><span style="color:#000000">.configure()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado - se pueden realizar importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el syspath está configurado; ya se pueden realizar las importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#6f008a">module4</span><span style="color:#000000"> </span><span style="color:#0000ff">import</span><span style="color:#000000"> f4</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mano -------------</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># main -------------</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">try</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    f4()</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">except</span><span style="color:#000000"> </span><span style="color:#2b91af">BaseException</span><span style="color:#000000"> </span><span style="color:#0000ff">as</span><span style="color:#000000"> erreur:</span></span></span>
@@ -2285,8 +2285,8 @@
 <p>A partir de ahora, siempre seguiremos el mismo procedimiento para configurar una aplicación:</p>
 <ul>
 <li>presencia de un script <strong>[config.py]</strong> en la carpeta del script principal. Este script contiene una función <strong>[configure]</strong> que tiene dos objetivos:<ul>
-<li>construir el Python Path para la aplicación. Para ello, <strong>[config.py]</strong> declara todas las carpetas que contienen los módulos utilizados por la aplicación y construye el Python Path con sus nombres absolutos;</li>
-<li>compilar el diccionario <strong>[config]</strong> de la configuración de la aplicación;</li>
+<li>compilar el Python Path para la aplicación. Para ello, <strong>[config.py]</strong> declara todas las carpetas que contienen los módulos utilizados por la aplicación y compila el Python Path con sus nombres absolutos;</li>
+<li>construir el diccionario <strong>[config]</strong> de la configuración de la aplicación;</li>
 </ul>
 </li>
 </ul>

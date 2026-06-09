@@ -18,7 +18,7 @@
         <link rel="prev" href="ejercicio-practico-version-13.html">
       
       
-        <link rel="next" href="ejercicio-de-aplicacion-version-15.html">
+        <link rel="next" href="ejercicio-practico-version-15.html">
       
       
         
@@ -1386,14 +1386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ejercicio-de-aplicacion-version-15.html" class="md-nav__link">
+      <a href="ejercicio-practico-version-15.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    35. Ejercicio de aplicación: version 15
+    35. Ejercicio práctico: version 15
   
 
     
@@ -1534,7 +1534,7 @@
 <p><span id="toc48549313" name="toc48549313" class="odt-bookmark-anchor"></span>
 <span id="exercicedapplication10" name="exercicedapplication10" class="odt-bookmark-anchor"></span></p>
 <h1 id="34-ejercicio-de-aplicacion-version-14">34. <span style="color: #365f91"><strong>Ejercicio de aplicación: version 14</strong></span></h1>
-<p>El archivo <strong>[http-servers/09]</strong> de version 14 se obtiene copiando el archivo <strong>[http-servers/08]</strong> de version 13.</p>
+<p>El archivo <strong>[http-servers/09]</strong> de la version 14 se obtiene copiando el archivo <strong>[http-servers/08]</strong> de la version 13.</p>
 <p><span id="toc48549314" name="toc48549314" class="odt-bookmark-anchor"></span></p>
 <h2 id="341-introduccion">34.1. <span style="color: #4f81bd">Introducción</span></h2>
 <p>CSRF (Cross Site Request Forgery) es una técnica de robo de sesión. Se explica así en Wikipedia (<a href="https://fr.wikipedia.org/wiki/Cross-site_request_forgery"><u><span style="color: #0563c1">https://fr.wikipedia.org/wiki/Cross-site_request_forgery</span></u></a>):</p>
@@ -1547,7 +1547,7 @@
   </li>
   <li><div style="margin:0; background-color:#fff2cc; padding:0.35em 0.6em">Alice debe tener una sesión abierta en su navegador para el sitio web al que apunta Malorie. Es un requisito imprescindible para que el ataque tenga éxito de forma silenciosa, sin requerir una solicitud de autenticación que alertara a Alice. Esta sesión debe disponer de los derechos necesarios para ejecutar la solicitud destructiva de Malorie. No es necesario que haya una pestaña del navegador abierta en el sitio web de destino ni siquiera que el navegador esté iniciado. Basta con que la sesión esté activa.</div>
   </li>
-  <li><div style="margin:0; background-color:#fff2cc; padding:0.35em 0.6em">Alice lee el mensaje de Malorie; su navegador utiliza la sesión abierta de Alice y no solicita autenticación interactiva. Intenta recuperar el contenido de la imagen. Al hacerlo, el navegador activa el enlace y elimina el mensaje, recuperando una página web de texto como contenido de la imagen. Al no reconocer el tipo de imagen asociado, no muestra ninguna imagen y Alice no sabe que Malorie acaba de hacer que borre un mensaje en contra de su voluntad.</div>
+  <li><div style="margin:0; background-color:#fff2cc; padding:0.35em 0.6em">Alice lee el mensaje de Malorie; su navegador utiliza la sesión abierta de Alice y no solicita autenticación interactiva. Intenta recuperar el contenido de la imagen. Al hacerlo, el navegador activa el enlace y borra el mensaje, y recupera una página web de texto como contenido de la imagen. Al no reconocer el tipo de imagen asociado, no muestra ninguna imagen y Alice no sabe que Malorie acaba de hacer que borre un mensaje en contra de su voluntad.</div>
   </li>
 </ol>
 
@@ -1564,7 +1564,7 @@
 
 <p>Para contrarrestar este tipo de ataque, el sitio A puede proceder de la siguiente manera:</p>
 <ul>
-  <li>en cada intercambio <b>[1-2] </b>con Alice, el sitio A envía una clave, denominada a partir de ahora token (ficha) CSRF, que Alice debe devolverle en la siguiente solicitud. Así, Alice debe enviar en cada solicitud dos datos:
+  <li>en cada intercambio <b>[1-2] </b>con Alice, el sitio A envía una clave, denominada a partir de entonces token (ficha) CSRF, que Alice debe devolverle en la siguiente solicitud. Así, Alice debe enviar en cada solicitud dos datos:
     <ul>
       <li>la cookie de sesión;
       </li>
@@ -1577,13 +1577,14 @@
 <p>Ahí está la protección: si el navegador reenvía automáticamente al sitio A la cookie de sesión, no lo hace con el token CSRF. Por este motivo, el intercambio 6-7 realizado por el script de ataque será rechazado, ya que la solicitud 6 no habrá enviado el token CSRF;</p>
 <p>El sitio A puede enviar a Alice el token CSRF de diversas formas para una aplicación HTML:</p>
 <ul>
-  <li>puede enviar en cada solicitud una página HTML en la que todos los enlaces tengan el token CSRF, por ejemplo, <b>[http://siteA/chemin/csrf_token]</b>. En la siguiente solicitud, cuando Alice haga clic en uno de estos enlaces, el sitio A solo tendrá que recuperar el token CSRF del URL de la solicitud y comprobar que es correcto. Esto es lo que se hará aquí;
+  <li>puede enviar en cada solicitud una página HTML en la que todos los enlaces tendrán el token CSRF, por ejemplo, <b>[http://siteA/chemin/csrf_token]</b>. En la siguiente solicitud, cuando Alice haga clic en uno de estos enlaces, el sitio A solo tendrá que recuperar el token CSRF del URL de la solicitud y comprobar que es correcto. Esto es lo que se hará aquí;
   </li>
   <li>en el caso de las páginas HTML que contengan un formulario, puede enviar este último con un campo oculto <b>[input type=’hidden’] </b>que contenga el token CSRF. Este se enviará automáticamente con el formulario cuando Alice valide la página. El sitio A recuperará el token CSRF en el cuerpo (body) de la solicitud;
   </li>
   <li>se pueden utilizar otras técnicas;
   </li>
 </ul>
+
 <p><span id="toc48549315" name="toc48549315" class="odt-bookmark-anchor"></span></p>
 <h2 id="342-configuracion">34.2. <span style="color: #4f81bd">Configuración</span></h2>
 <p><img src="images/1000000000000127000000E642E6C9B2.png" width="129" height="100" style="width:3.41cm;height:2.658cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000127000000E642E6C9B2.png" /></p>
@@ -1595,16 +1596,16 @@
   </li>
 </ul>
 
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># tiempo de pausa del hilo en segundos</span></span>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># tiempo de pausa del hilo en segundos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#a31515">&quot;sleep_time&quot;</span><span style="color:#000000">: </span><span style="color:#098658">0</span><span style="color:#000000">,</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># servidor Redis</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># servidor Redis</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#a31515">&quot;with_redissession&quot;</span><span style="color:#000000">: </span><span style="color:#0000ff">True</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#a31515">&quot;redis&quot;</span><span style="color:#000000">: {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#a31515">&quot;host&quot;</span><span style="color:#000000">: </span><span style="color:#a31515">&quot;127.0.0.1&quot;</span><span style="color:#000000">,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#a31515">&quot;port&quot;</span><span style="color:#000000">: </span><span style="color:#098658">6379</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ficha csrf</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># token CSRF</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#a31515">&quot;with_csrftoken&quot;</span><span style="color:#000000">: </span><span style="color:#0000ff">False</span><span style="color:#000000">,</span></span></span>
 </code></pre></div>
 
@@ -1615,7 +1616,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold">&#x27;parameters&#x27;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 </code></pre></div>
 
-<p>equivale a <strong>[True]</strong>, la aplicación envía al navegador del cliente páginas web cuyos enlaces contendrán un token CSRF.</p>
+<p>sea igual a <strong>[True]</strong>, la aplicación envíe al navegador del cliente páginas web cuyos enlaces contengan un token CSRF.</p>
 <p><span id="toc48549317" name="toc48549317" class="odt-bookmark-anchor"></span></p>
 <h3 id="3431-el-modulo-flask_wtf">34.3.1. <span style="color: #4f81bd"><strong>El módulo</strong> [flask_wtf]</span></h3>
 <p>La implementación del token CSRF se realizará con el módulo <strong>[flask_wtf]</strong> que instalamos en un terminal PyCharm:</p>
@@ -1632,21 +1633,21 @@
 <p>La clase <strong>[AbstractBaseModelForView]</strong> es la siguiente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> abc <span style="color:#0000ff">import</span> abstractmethod</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask <span style="color:#0000ff">import</span> Request</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> flask_wtf.csrf <span style="color:#0000ff">import</span> generate_csrf</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> werkzeug.local <span style="color:#0000ff">import</span> LocalProxy</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span> InterfaceModelForView <span style="color:#0000ff">import</span> InterfaceModelForView</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> AbstractBaseModelForView(<span style="background-color:#fff2cc">InterfaceModelForView</span>):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    @abstractmethod</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> <span style="background-color:#fff2cc">get_model_for_view</span>(self, request: Request, session: LocalProxy, config: dict, résultat: dict) -&gt; dict:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">pass</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> <span style="background-color:#fff2cc">get_csrftoken</span>(self, config: dict):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># csrf_token</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># csrf_token</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">if</span> config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold">]</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">return</span> <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;/</span>{generate_csrf()}<span style="color:#a31515">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">else</span>:</span></span>
@@ -1665,16 +1666,16 @@
 <p>Todas las plantillas M de la vista V incluirán el token CSRF de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span> ModelForAuthentificationView(<span style="background-color:#fff2cc">AbstractBaseModelForView</span>):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> get_model_for_view(self, request: Request, session: LocalProxy, config: dict, résultat: dict) -&gt; dict:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># encapsulamos los datos de la página en el modelo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># on encapsule les données de la pagé dans modèle</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        modèle = {}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000">…</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ficha csrf</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># jeton csrf</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        modèle<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;csrf_token&#x27;</span><span style="font-weight:bold">]</span> = super().get_csrftoken(config)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># renderizamos el modelo</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># on rend le modèle</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">return</span> modèle</span></span>
 </code></pre></div>
 
@@ -1690,15 +1691,15 @@
 <p>Por lo que acabamos de ver, todas las vistas V tendrán en su modelo M el token CSRF. Por lo tanto, podrán utilizarlo en los enlaces que contengan. Veamos algunos ejemplos:</p>
 <p><u><strong>El fragmento de autenticación</strong> </u><strong>[v_authentification.html]</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- formulario HTML - publicar sus valores con la acción [authentifier-utilisateur] --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- formulario HTML - se envían sus valores con la acción [authentifier-utilisateur] --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800000">&lt;form</span><span style="color:#000000"> </span><span style="color:#ff0000">method</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;post&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">action</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;/authentifier-utilisateur</span><span style="background-color:#fff2cc;color:#0000ff">{{modèle.csrf_token}}</span><span style="color:#0000ff">&quot;</span><span style="color:#800000">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;!-- título --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;!-- título --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800000">&lt;div</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;alert alert-primary&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">role</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;alert&quot;</span><span style="color:#800000">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#800000">&lt;h4&gt;</span><span style="color:#000000">Veuillez vous authentifier</span><span style="color:#800000">&lt;/h4&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800000">&lt;/div&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/form&gt;</span></span>
 </code></pre></div>
 
@@ -1717,9 +1718,9 @@
 <p>dependiendo de si la aplicación se ha configurado para utilizar o no tokens CSRF;</p>
 <p><u><strong>El fragmento de cálculo del impuesto</strong> </u><strong>[v-calcul-impot.html]</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- formulario HTML publicado --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- formulario HTML enviado --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800000">&lt;form</span><span style="color:#000000"> </span><span style="color:#ff0000">method</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;post&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">action</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;/calculer-impot</span><span style="background-color:#fff2cc;color:#0000ff">{{modèle.csrf_token}}</span><span style="color:#0000ff">&quot;</span><span style="color:#800000">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;!-- mensaje a 12 columnas sobre fondo azul --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;!-- mensaje en 12 columnas sobre fondo azul --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800000">&lt;div</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;col-md-12&quot;</span><span style="color:#800000">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#800000">&lt;div</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;alert alert-primary&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">role</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;alert&quot;</span><span style="color:#800000">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#800000">&lt;h4&gt;</span><span style="color:#000000">Remplissez le formulaire ci-dessous puis validez-le</span><span style="color:#800000">&lt;/h4&gt;</span></span></span>
@@ -1732,37 +1733,37 @@
 <p><u><strong>El fragmento de simulaciones</strong> </u><strong>[v-liste-simulations.html]</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content">{% if modèle.simulations is undefined or modèle.simulations|length==0 %}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- mensaje sobre fondo azul --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- mensaje sobre fondo azul --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800000">&lt;div</span> <span style="color:#ff0000">class</span>=<span style="color:#0000ff">&quot;alert alert-primary&quot;</span> <span style="color:#ff0000">role</span>=<span style="color:#0000ff">&quot;alert&quot;</span><span style="color:#800000">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#800000">&lt;h4&gt;</span>Votre liste de simulations est vide<span style="color:#800000">&lt;/h4&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/div&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{% endif %}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">{% if modèle.simulations is defined and modèle.simulations|length!=0 %}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- mensaje sobre fondo azul --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- mensaje sobre fondo azul --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800000">&lt;div</span> <span style="color:#ff0000">class</span>=<span style="color:#0000ff">&quot;alert alert-primary&quot;</span> <span style="color:#ff0000">role</span>=<span style="color:#0000ff">&quot;alert&quot;</span><span style="color:#800000">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#800000">&lt;h4&gt;</span>Liste de vos simulations<span style="color:#800000">&lt;/h4&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;/div&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- tabla de simulación --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- tabla de simulaciones --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800000">&lt;table</span> <span style="color:#ff0000">class</span>=<span style="color:#0000ff">&quot;table table-sm table-hover table-striped&quot;</span><span style="color:#800000">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">…</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- cuerpo de la tabla (datos mostrados) --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- cuerpo de la tabla (datos mostrados) --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#800000">&lt;tbody&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- visualizar cada simulación navegando por la tabla de simulaciones --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- se muestra cada simulación recorriendo la tabla de simulaciones --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {% for simulation in modèle.simulations %}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- mostrar una fila de tabla con 6 columnas - &lt;tr&gt; tag --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 1: encabezado de fila (nº de simulación) - &lt;th scope=&#x27;row&#x27; tag --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 2: valor del parámetro [marié] - etiqueta &lt;td&gt; --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 3: valor del parámetro [enfants] - etiqueta &lt;td&gt; --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 4: valor del parámetro [salaire] - etiqueta &lt;td&gt; --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 5: valor del parámetro [impôt] (impuesto) - etiqueta &lt;td&gt; --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 6: valor del parámetro [surcôte] - etiqueta &lt;td&gt; --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 7: valor del parámetro [décôte] - etiqueta &lt;td&gt; --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 8: valor del parámetro [réduction] - etiqueta &lt;td&gt; --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 9: valor del parámetro [taux] (impuesto) - etiqueta &lt;td&gt; --&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 10: enlace para borrar la simulación - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- visualización de una fila de la tabla con 6 columnas - etiqueta &lt;tr&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 1: encabezado de fila (n.º de simulación) - etiqueta &lt;th scope=&#x27;row&#x27; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 2: valor del parámetro [marié] - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 3: valor del parámetro [enfants] - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 4: valor del parámetro [salaire] - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 5: valor del parámetro [impôt] (del impuesto) - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 6: valor del parámetro [surcôte] - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 7: valor del parámetro [décôte] - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 8: valor del parámetro [réduction] - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 9: valor del parámetro [taux] (del impuesto) - etiqueta &lt;td&gt; --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#008000">&lt;!-- columna 10: enlace para eliminar la simulación - etiqueta &lt;td&gt; --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#800000">&lt;tr&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#800000">&lt;th</span> <span style="color:#ff0000">scope</span>=<span style="color:#0000ff">&quot;row&quot;</span><span style="color:#800000">&gt;</span>{{simulation.id}}<span style="color:#800000">&lt;/th&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#800000">&lt;td&gt;</span>{{simulation.marié}}<span style="color:#800000">&lt;/td&gt;</span></span></span>
@@ -1784,9 +1785,9 @@
 
 <p><u><strong>El fragmento del menú</strong> </u><strong>[v-menu.html]</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- menú Bootstrap --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- menú Bootstrap --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#800000">&lt;nav</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;nav flex-column&quot;</span><span style="color:#800000">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;!-- mostrar una lista de enlaces HTML --&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span>&lt;!-- visualización de una lista de enlaces HTML --&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {% for optionMenu in modèle.optionsMenu %}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#800000">&lt;a</span><span style="color:#000000"> </span><span style="color:#ff0000">class</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;nav-link&quot;</span><span style="color:#000000"> </span><span style="color:#ff0000">href</span><span style="color:#000000">=</span><span style="color:#0000ff">&quot;{{optionMenu.url}}</span><span style="background-color:#fff2cc;color:#0000ff">{{modèle.csrf_token}}</span><span style="color:#0000ff">&quot;</span><span style="color:#800000">&gt;</span><span style="color:#000000">{{optionMenu.text}}</span><span style="color:#800000">&lt;/a&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    {% endfor %}</span></span>
@@ -1806,93 +1807,93 @@
 
 <p>En <strong>[routes_with_csrftoken]</strong>, las rutas tienen ahora un parámetro adicional, el token CSRF:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># el controlador frontal</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el controlador frontal</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> front_controller() -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># la solicitud se envía al controlador principal</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se reenvía la solicitud al controlador principal</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    main_controller = config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;mvc&#x27;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&#x27;controllers&#x27;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&#x27;main-controller&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> main_controller.execute(request, session, config)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> index() -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># redirección a /init-session/html</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># redirección a /init-session/html</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> redirect(url_for(</span><span style="color:#a31515">&quot;init_session&quot;</span><span style="color:#000000">, type_response=</span><span style="color:#a31515">&quot;html&quot;</span><span style="color:#000000">, </span><span style="background-color:#fff2cc;color:#000000">csrf_token=generate_csrf()</span><span style="color:#000000">), status.HTTP_302_FOUND)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># init-session</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># init-session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/init-session/&lt;string:type_response</span><span style="background-color:#fff2cc;color:#a31515">&gt;/&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> init_session(type_response: str, </span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># autentificar-usuario</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># autenticar-usuario</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/authentifier-utilisateur</span><span style="background-color:#fff2cc;color:#a31515">/&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;POST&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> authentifier_utilisateur(</span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># calcular-impuestos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># calcular-impuesto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/calculer-impot</span><span style="background-color:#fff2cc;color:#a31515">/&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;POST&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> calculer_impot(</span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># cálculo de impuestos por lotes</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># cálculo del impuesto por lotes</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/calculer-impots/</span><span style="background-color:#fff2cc;color:#a31515">&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;POST&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> calculer_impots(</span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># lister-simulaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># listar simulaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/lister-simulations</span><span style="background-color:#fff2cc;color:#a31515">/&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> lister_simulations(</span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># borrar-simulación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># eliminar-simulación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/supprimer-simulation/&lt;int:numero</span><span style="background-color:#fff2cc;color:#a31515">&gt;/&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> supprimer_simulation(numero: int, </span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># fin de la sesión</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># fin-sesión</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/fin-session</span><span style="background-color:#fff2cc;color:#a31515">/&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> fin_session(</span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-cálculo-impuestos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># mostrar-cálculo-impuestos</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/afficher-calcul-impot</span><span style="background-color:#fff2cc;color:#a31515">/&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> afficher_calcul_impot(</span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># get-admindata</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># get-admindata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/get-admindata</span><span style="background-color:#fff2cc;color:#a31515">/&lt;string:csrf_token&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> get_admindata(</span><span style="background-color:#fff2cc;color:#000000">csrf_token: str</span><span style="color:#000000">) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
 </code></pre></div>
 
-<p>Todas las rutas tienen ahora el token CSRF en sus parámetros, incluso la ruta <strong>[/init-session]</strong>. Esto significa que el cliente no puede iniciar la aplicación escribiendo directamente URL <strong>[/init-session/html],</strong> ya que le faltará el token CSRF. Ahora debe pasar obligatoriamente por URL <strong>[/]</strong> de las líneas 7-10.</p>
+<p>Todas las rutas tienen ahora el token CSRF en sus parámetros, incluso la ruta <strong>[/init-session]</strong>. Esto significa que el cliente no puede iniciar la aplicación escribiendo directamente URL <strong>[/init-session/html],</strong> ya que le faltará el token CSRF. Ahora debe pasar obligatoriamente por URL y <strong>[/]</strong> de las líneas 7-10.</p>
 <p>La elección de las rutas se realiza en el script principal <strong>[main]</strong>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># el hilo principal ya no necesita el registrador</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># el hilo principal ya no necesita el registrador</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">logger.close()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># si ha habido un error, paramos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># si se ha producido un error, se detiene</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> erreur:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    sys.exit(</span><span style="color:#098658">2</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># importar rutas desde la aplicación web</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># importación de las rutas de la aplicación web</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">if</span><span style="color:#000000"> config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">import</span><span style="color:#000000"> routes_with_csrftoken </span><span style="color:#0000ff">as</span><span style="color:#000000"> routes</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">else</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">import</span><span style="color:#000000"> routes_without_csrftoken </span><span style="color:#0000ff">as</span><span style="color:#000000"> routes</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># configuración de rutas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># Configuración de las rutas</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">routes.config = config</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># iniciar aplicación Flask</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicio de la aplicación Flask</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">routes.execute(__name__)</span></span>
 </code></pre></div>
 
@@ -1900,59 +1901,60 @@
   <li>líneas 9-13: selección de rutas según si la aplicación utiliza o no tokens CSRF;
   </li>
 </ul>
+
 <p><span id="toc48549321" name="toc48549321" class="odt-bookmark-anchor"></span></p>
 <h3 id="3435-el-controlador-maincontroller">34.3.5. <span style="color: #4f81bd"><strong>El controlador</strong> [MainController]</span></h3>
 <p>En cada solicitud, el servidor debe comprobar la presencia del token CSRF. Lo haremos en el controlador principal <strong>[MainController],</strong> por el que pasan todas las solicitudes:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="background-color:#fff2cc;color:#0000ff">from</span><span style="background-color:#fff2cc"> flask_wtf.csrf </span><span style="background-color:#fff2cc;color:#0000ff">import</span><span style="background-color:#fff2cc"> generate_csrf, validate_csrf</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">       # se tramita la solicitud</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">       # se procesa la solicitud</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">try</span>:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            # registrador</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            # registrador</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            logger = Logger(config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;parameters&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;logsFilename&#x27;</span><span style="font-weight:bold">]</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            …</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            # recuperar los elementos de path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            # se recuperan los elementos de path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            params = request.path.split(<span style="color:#a31515">&#x27;/&#x27;</span>)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            # la acción es el 1er elemento</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            # la acción es el primer elemento</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            action = params<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#098658">1</span><span style="font-weight:bold">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            …</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="background-color:#fff2cc;color:#000000">config</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">[</span><span style="font-weight:bold;background-color:#fff2cc">&#x27;parameters&#x27;</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">][</span><span style="font-weight:bold;background-color:#fff2cc">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">]</span><span style="color:#000000">:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># el csrf_token es el último elemento del path</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># el csrf_token es el último elemento del path</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                csrf_token = params.pop()</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># comprobamos la validez del token</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># se lanzará una excepción si el csrf_token no es el esperado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># se comprueba la validez del token</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span># se lanzará una excepción si el csrf_token no es el esperado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="background-color:#fff2cc">validate_csrf</span>(csrf_token)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            …</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">except</span> <span style="background-color:#fff2cc">ValidationError</span> <span style="color:#0000ff">as</span> exception:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            # csrf token inválido</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            # token CSRF no válido</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            résultat = {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">121</span>, <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{exception}</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">]</span>}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            status_code = status.HTTP_400_BAD_REQUEST</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">except</span> BaseException <span style="color:#0000ff">as</span> exception:</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            # otras excepciones (inesperadas)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            # otras excepciones (inesperadas)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            résultat = {<span style="color:#a31515">&quot;action&quot;</span>: action, <span style="color:#a31515">&quot;état&quot;</span>: <span style="color:#098658">131</span>, <span style="color:#a31515">&quot;réponse&quot;</span>: <span style="font-weight:bold">[</span><span style="font-weight:bold;color:#0000ff">f</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">{exception}</span><span style="font-weight:bold;color:#a31515">&quot;</span><span style="font-weight:bold">]</span>}</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            status_code = status.HTTP_400_BAD_REQUEST</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">finally</span>:</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#0000ff">pass</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # añadir el csrf_token al resultado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # se añade csrf_token al resultado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="background-color:#fff2cc">résultat</span><span style="font-weight:bold;background-color:#fff2cc">[</span><span style="font-weight:bold;background-color:#fff2cc;color:#a31515">&#x27;csrf_token&#x27;</span><span style="font-weight:bold;background-color:#fff2cc">]</span><span style="background-color:#fff2cc"> = generate_csrf()</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        # registramos el resultado enviado al cliente</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        # se registra el resultado enviado al cliente</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        log = <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[MainController]</span><span style="color:#a31515"> </span>{résultat}\n<span style="color:#a31515">&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        logger.write(log)</span></span>
 </code></pre></div>
 
 <ul>
-  <li>línea 20: se recupera el token CSRF del URL de la solicitud de tipo <b>[http://machine :port/chemin/action/param1/param2/…/csrf_token]</b>. El token de sesión es siempre el último elemento del URL;
+  <li>línea 20: recuperamos el token CSRF del URL de la solicitud de tipo <b>[http://machine :port/chemin/action/param1/param2/…/csrf_token]</b>. El token de sesión es siempre el último elemento del URL;
   </li>
   <li>línea 23: se comprueba la validez del token CSRF recuperado en el URL con el token CSRF de la sesión. Si no es válido, la función <b>[validate_csrf] </b>lanza una excepción de tipo <b>[ValidationError] </b>(línea 27);
   </li>
@@ -1991,16 +1993,16 @@
 <p>La carpeta <strong>[impots/http-clients/09]</strong> se obtiene inicialmente copiando la carpeta <strong>[impots/http-clients/07]</strong>. A continuación, se modifica.</p>
 <p>Volvamos a las rutas que inicializan una sesión:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># raíz de la aplicación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># raíz de la aplicación</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> index() -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># redirección a /init-session/html</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># redirección a /init-session/html</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> redirect(url_for(</span><span style="color:#a31515">&quot;init_session&quot;</span><span style="color:#000000">, type_response=</span><span style="color:#a31515">&quot;html&quot;</span><span style="color:#000000">, csrf_token=generate_csrf()), status.HTTP_302_FOUND)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"># init-session-with-csrf-token</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># init-session-with-csrf-token</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;/init-session/&lt;string:type_response&gt;/&lt;string:csrf_token&gt;&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> init_session(type_response: str, csrf_token: str) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ejecutar el controlador asociado a la acción</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># se ejecuta el controlador asociado a la acción</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> front_controller()</span></span></span>
 </code></pre></div>
 
@@ -2014,17 +2016,17 @@
 
 <p>Decidimos añadir una nueva ruta al servidor:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># init-session-without-csrftoken</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># inicio de sesión sin token CSRF</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">@app.route(</span><span style="color:#a31515">&#x27;</span><span style="background-color:#fff2cc;color:#a31515">/init-session-without-csrftoken/&lt;string:type_response&gt;</span><span style="color:#a31515">&#x27;</span><span style="color:#000000">, methods=</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;GET&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">def</span><span style="color:#000000"> init_session_without_csrftoken(type_response: str) -&gt; tuple:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># redirigir a /init-session/type_response</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># redirección a /init-session/type_response</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">return</span><span style="color:#000000"> </span><span style="background-color:#fff2cc;color:#000000">redirect</span><span style="color:#000000">(url_for(</span><span style="color:#a31515">&quot;init_session&quot;</span><span style="color:#000000">, type_response=type_response, </span><span style="background-color:#fff2cc;color:#000000">csrf_token=generate_csrf()</span><span style="color:#000000">), status.HTTP_302_FOUND)</span></span></span>
 </code></pre></div>
 
 <ul>
   <li>línea 2: la nueva ruta. No espera ningún token CSRF. Así, hemos vuelto a la ruta <b>[/init-session] </b>de la anterior version;
   </li>
-  <li>líneas 4-5: se redirige al cliente (jSON, XML, HTML) hacia la ruta <b>[/init-session] </b>que tiene el token CSRF en sus parámetros;
+  <li>líneas 4-5: se redirige al cliente (jSON, XML, HTML) a la ruta <b>[/init-session] </b>que tiene el token CSRF en sus parámetros;
   </li>
 </ul>
 
@@ -2035,7 +2037,7 @@
 <ul>
   <li>en <b>[1]</b>, el servidor ha sido redirigido a la ruta <b>[/init-session] </b>con el token CSRF en el URL;
   </li>
-  <li>En <b>[2]</b>, el token CSRF se encuentra en el diccionario jSON enviado por el servidor asociado a la clave <b>[csrf_token]</b>;
+  <li>en <b>[2]</b>, el token CSRF se encuentra en el diccionario jSON enviado por el servidor asociado a la clave <b>[csrf_token]</b>;
   </li>
 </ul>
 
@@ -2044,15 +2046,15 @@
 <p>Modificamos la configuración <strong>[config]</strong> de la siguiente manera:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-sql">
 <span class="odt-code-line"><span class="odt-code-line-content">   config.update({</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># expediente del contribuyente</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># fichier des contribuables</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;taxpayersFilename&quot;</span>: <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../data/input/taxpayersdata.txt&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># archivo de resultados</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># fichier des résultats</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;resultsFilename&quot;</span>: <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../data/output/résultats.json&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># fichero de errores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># fichier des erreurs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;errorsFilename&quot;</span>: <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../data/output/errors.txt&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># archivo de registro</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># fichier de logs</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;logsFilename&quot;</span>: <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{script_dir}<span style="color:#a31515">/../data/logs/logs.txt&quot;</span>,</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># el servidor de cálculo de impuestos</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># le serveur de calcul de l&#x27;impôt</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;server&quot;</span>: {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;urlServer&quot;</span>: <span style="color:#a31515">&quot;http://127.0.0.1:5000&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            <span style="color:#a31515">&quot;user&quot;</span>: {</span></span>
@@ -2070,14 +2072,14 @@
 <span class="odt-code-line"><span class="odt-code-line-content">                <span style="color:#a31515">&quot;delete-simulation&quot;</span>: <span style="color:#a31515">&quot;/supprimer-simulation&quot;</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        },</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># modo debug</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># mode debug</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#a31515">&quot;debug&quot;</span>: <span style="color:#0000ff">True</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># csrf_token</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="background-color:#fff2cc;color:#a31515">&quot;with_csrftoken&quot;</span><span style="background-color:#fff2cc">: </span><span style="background-color:#fff2cc;color:#0000ff">True</span>,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    )</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># ruta init-session</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># route init-session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    url_services = config<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;server&#x27;</span><span style="font-weight:bold">][</span><span style="font-weight:bold;color:#a31515">&#x27;url_services&#x27;</span><span style="font-weight:bold">]</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">if</span><span style="color:#000000"> config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        url_services</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold">&#x27;init-session&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000"> = </span>&#x27;/init-session-without-csrftoken&#x27;</span></span>
@@ -2088,9 +2090,9 @@
 <ul>
   <li>línea 31: un valor booleano indicará al cliente si el servidor al que se dirige trabaja o no con tokens CSRF;
   </li>
-  <li>líneas 37-40: se establece el servicio URL de la acción <b>[init-session]</b>:
+  <li>líneas 37-40: se establece el URL de servicio de la acción <b>[init-session]</b>:
     <ul>
-      <li>si el servidor utiliza tokens CSRF, entonces el token de servicio URL es <b>[/init-session-without-csrftoken]</b>;
+      <li>si el servidor utiliza tokens CSRF, entonces el URL de servicio es <b>[/init-session-without-csrftoken]</b>;
       </li>
       <li>de lo contrario, el servicio URL es <b>[/init-session]</b>;
       </li>
@@ -2102,111 +2104,111 @@
 <p>A continuación, modificamos la clase <strong>[ImpôtsDaoWithHttpSession]</strong> que implementa la capa <strong>[dao]</strong> del cliente:</p>
 <p><img src="images/100000000000023A0000012AE88F5267.png" width="248" height="130" style="width:6.57cm;height:3.434cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000023A0000012AE88F5267.png" /></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
-<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"># importaciones</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> json</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> requests</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> xmltodict</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> flask_api </span><span style="color:#0000ff">import</span><span style="color:#000000"> status</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> AbstractImpôtsDao </span><span style="color:#0000ff">import</span><span style="color:#000000"> AbstractImpôtsDao</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> AdminData </span><span style="color:#0000ff">import</span><span style="color:#000000"> AdminData</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> ImpôtsError </span><span style="color:#0000ff">import</span><span style="color:#000000"> ImpôtsError</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> InterfaceImpôtsDaoWithHttpSession </span><span style="color:#0000ff">import</span><span style="color:#000000"> InterfaceImpôtsDaoWithHttpSession</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">from</span><span style="color:#000000"> TaxPayer </span><span style="color:#0000ff">import</span><span style="color:#000000"> TaxPayer</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">class</span><span style="color:#000000"> ImpôtsDaoWithHttpSession(InterfaceImpôtsDaoWithHttpSession):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># fabricante</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># constructor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> __init__(self, config: dict):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># inicialización de los padres</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># inicialización del padre</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        AbstractImpôtsDao.__init__(</span><span style="color:#0000ff">self</span><span style="color:#000000">, config)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># guardar elementos de configuración</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># config general</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># almacenamiento de elementos de configuración</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># config general</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.__config = config</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># servidor</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># servidor</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.__config_server = config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;server&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># servicios</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># servicios</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.__config_services = config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;server&quot;</span><span style="font-weight:bold;color:#000000">][</span><span style="font-weight:bold;color:#a31515">&#x27;url_services&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># modo debug</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># modo debug</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.__debug = config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&quot;debug&quot;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># registrador</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># registrador</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.__logger = </span><span style="color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># galletas</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># cookies</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.__cookies = </span><span style="color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># tipo de sesión (json, xml)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># tipo de sesión (json, xml)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.__session_type = </span><span style="color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ficha CSRF</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># token CSRF</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="background-color:#fff2cc;color:#0000ff">self</span><span style="background-color:#fff2cc;color:#000000">.__csrf_token = </span><span style="background-color:#fff2cc;color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># fase de solicitud / respuesta</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span># etapa de solicitud/respuesta</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> get_response(self, method: str, url_service: str, data_value: dict = </span><span style="color:#0000ff">None</span><span style="color:#000000">, json_value=</span><span style="color:#0000ff">None</span><span style="color:#000000">):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [method]: HTTP GET o POST método</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [url_service] : URL de servicio</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [data]: parámetros POST en x-www-form-urlencoded</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [json]: parámetros de POST a json</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [cookies]: cookies a incluir en la petición</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># debe tener una sesión XML o JSON, de lo contrario no podrá gestionar la respuesta</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [method]: método HTTP GET o POST</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [url_service]: URL de servicio</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [data]: parámetros del POST en x-www-form-urlencoded</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [json]: parámetros de POST en json</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># [cookies]: cookies que se deben incluir en la solicitud</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span>#: debe haber una sesión XML o JSON; de lo contrario, no se podrá gestionar la respuesta</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">self</span><span style="color:#000000">.__session_type </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#0000ff">in</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;json&#x27;</span><span style="font-weight:bold;color:#000000">, </span><span style="font-weight:bold;color:#a31515">&#x27;xml&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> ImpôtsError(</span><span style="color:#098658">73</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;il n&#x27;y a pas de session valide en cours&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># el token CSRF se añade al token de servicio URL</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se añade el token CSRF al URL de servicio</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="background-color:#fff2cc;color:#0000ff">if</span><span style="background-color:#fff2cc;color:#000000"> </span><span style="background-color:#fff2cc;color:#0000ff">self</span><span style="background-color:#fff2cc;color:#000000">.__csrf_token</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            url_service = </span><span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span><span style="color:#000000">{url_service}</span><span style="color:#a31515">/</span><span style="color:#000000">{</span><span style="color:#0000ff">self</span><span style="color:#000000">.__csrf_token}</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ejecución de la solicitud</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ejecución de la solicitud</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        response = </span><span style="background-color:#fff2cc;color:#000000">requests.request</span><span style="color:#000000">(method,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                                    url_service,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                                    data=data_value,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                                    json=json_value,</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                                    cookies=</span><span style="color:#0000ff">self</span><span style="color:#000000">.__cookies,</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                                    </span><span style="background-color:#fff2cc;color:#000000">allow_redirects=</span><span style="background-color:#fff2cc;color:#0000ff">True</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># modo debug ?</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ¿modo debug?</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">self</span><span style="color:#000000">.__debug:</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># registrador</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># registrador</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">not</span><span style="color:#000000"> </span><span style="color:#0000ff">self</span><span style="color:#000000">.__logger:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">                </span><span style="color:#0000ff">self</span><span style="color:#000000">.__logger = </span><span style="color:#0000ff">self</span><span style="color:#000000">.__config</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;logger&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># registramos</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span># iniciando sesión</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">self</span><span style="color:#000000">.__logger.write(</span><span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span><span style="color:#000000">{response.text}\n</span><span style="color:#a31515">&quot;</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># resultado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># resultado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> </span><span style="color:#0000ff">self</span><span style="color:#000000">.__session_type == </span><span style="color:#a31515">&quot;json&quot;</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            résultat = json.loads(response.text)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        else:  # xml</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        else:  # xml</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            résultat = xmltodict.parse(response.text</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#098658">39</span><span style="font-weight:bold;color:#000000">:]</span><span style="color:#000000">)</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;root&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># recuperar las cookies de la respuesta, si las hay</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se recuperan las cookies de la respuesta si las hay</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> response.cookies:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">self</span><span style="color:#000000">.__cookies = response.cookies</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># recuperamos el token CSRF</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se recupera el token CSRF</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="background-color:#fff2cc;color:#0000ff">if</span><span style="background-color:#fff2cc;color:#000000"> </span><span style="background-color:#fff2cc;color:#0000ff">self</span><span style="background-color:#fff2cc;color:#000000">.__config</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">[</span><span style="font-weight:bold;background-color:#fff2cc;color:#a31515">&#x27;with_csrftoken&#x27;</span><span style="font-weight:bold;background-color:#fff2cc;color:#000000">]</span><span style="color:#000000">:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">self</span><span style="color:#000000">.__csrf_token = résultat.get(</span><span style="color:#a31515">&#x27;csrf_token&#x27;</span><span style="color:#000000">, </span><span style="color:#0000ff">None</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># código de situación</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># código de estado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        status_code = response.status_code</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># si el código de estado es distinto de 200 OK</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># si el código de estado es distinto de 200 OK</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">if</span><span style="color:#000000"> status_code != status.HTTP_200_OK:</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000ff">raise</span><span style="color:#000000"> ImpôtsError(</span><span style="color:#098658">35</span><span style="color:#000000">, résultat</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;réponse&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">)</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># devolvemos el resultado</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se devuelve el resultado</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">return</span><span style="color:#000000"> résultat</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;réponse&#x27;</span><span style="font-weight:bold;color:#000000">]</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000ff">def</span><span style="color:#000000"> init_session(self, session_type: str):</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># anote el tipo de sesión</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se anota el tipo de sesión</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.__session_type = session_type</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># eliminar el testigo CSRF de las llamadas anteriores</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se elimina el token CSRF de las llamadas anteriores</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="background-color:#fff2cc;color:#0000ff">self</span><span style="background-color:#fff2cc;color:#000000">.__csrf_token</span><span style="color:#000000"> = </span><span style="color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se solicita el URL de la acción init-session</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># se solicita el URL de la acción init-session</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        url_service = </span><span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span><span style="color:#000000">{</span><span style="color:#0000ff">self</span><span style="color:#000000">.__config_server</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;urlServer&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">}{</span><span style="color:#0000ff">self</span><span style="color:#000000">.__config_services</span><span style="font-weight:bold;color:#000000">[</span><span style="font-weight:bold;color:#a31515">&#x27;init-session&#x27;</span><span style="font-weight:bold;color:#000000">]</span><span style="color:#000000">}</span><span style="color:#a31515">/</span><span style="color:#000000">{session_type}</span><span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># solicitud de ejecución</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span># ejecución de la solicitud</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000ff">self</span><span style="color:#000000">.get_response(</span><span style="color:#a31515">&quot;GET&quot;</span><span style="color:#000000">, url_service)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">…</span></span>
 </code></pre></div>
@@ -2220,11 +2222,11 @@
 
 <p>Cuando se está en modo <strong>[with_csrftoken=True]</strong>:</p>
 <ul>
-  <li>los clients inician su diálogo con el servidor llamando a la ruta <b>[/init-session_without_csftoken/type_response]</b>;
+  <li>los clients inician su diálogo con el servidor mediante la llamada a la ruta <b>[/init-session_without_csftoken/type_response]</b>;
   </li>
-  <li>el servidor responde a esta solicitud con una redirección a la ruta <b>[/init-session/type_response/csrf_token]</b>;
+  <li>El servidor responde a esta solicitud con una redirección a la ruta <b>[/init-session/type_response/csrf_token]</b>;
   </li>
-  <li>debido al parámetro <b>[allow_redirects=True]</b>, esta redirección será seguida por el cliente <b>[requests]</b>;
+  <li>debido al parámetro <b>[allow_redirects=True]</b>, el cliente <b>[requests]</b> seguirá esta redirección;
   </li>
   <li>el token CSRF se encontrará en el resultado recuperado en las líneas 72 y 74 asociado a la clave <b>[csrf_token]</b>;
   </li>
@@ -2234,7 +2236,7 @@
 <ul>
   <li>(continuación)
     <ul>
-      <li>los clients inician su diálogo con el servidor llamando a la ruta <b>[/init-session /type_response]</b>;
+      <li>los clients inician su diálogo con el servidor mediante la llamada a la ruta <b>[/init-session /type_response]</b>;
       </li>
       <li>el servidor responde a esta solicitud con una redirección a la ruta <b>[/init-session/type_response]</b>;
       </li>
@@ -2254,18 +2256,18 @@
 </ul>
 
 <p>Por otra parte, el método <strong>[init_session]</strong> evoluciona ligeramente:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-markdown">
 <span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#0000ff">def</span> init_session(self, session_type: str):</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># anote el tipo de sesión</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se anota el tipo de sesión</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">self</span>.__session_type = session_type</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># eliminar el testigo CSRF de las llamadas anteriores</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se elimina el token CSRF de las llamadas anteriores</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="background-color:#fff2cc;color:#0000ff">self</span><span style="background-color:#fff2cc">.__csrf_token = </span><span style="background-color:#fff2cc;color:#0000ff">None</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se solicita el URL de la acción init-session</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># se solicita el URL de la acción init-session</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        url_service = <span style="color:#0000ff">f</span><span style="color:#a31515">&quot;</span>{<span style="color:#0000ff">self</span>.__config_server<span style="font-weight:bold">[</span><span style="font-weight:bold;color:#a31515">&#x27;urlServer&#x27;</span><span style="font-weight:bold">]</span>}{<span style="background-color:#fff2cc;color:#0000ff">self</span><span style="background-color:#fff2cc">.__config_services</span><span style="font-weight:bold;background-color:#fff2cc">[</span><span style="font-weight:bold;background-color:#fff2cc;color:#a31515">&#x27;init-session&#x27;</span><span style="font-weight:bold;background-color:#fff2cc">]</span><span style="background-color:#fff2cc">}</span><span style="color:#a31515">/</span>{session_type}<span style="color:#a31515">&quot;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># solicitud de ejecución</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#008000"># ejecución de la consulta</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#0000ff">self</span>.get_response(<span style="color:#a31515">&quot;GET&quot;</span>, url_service)</span></span>
 </code></pre></div>
 
